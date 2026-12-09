@@ -35,7 +35,7 @@ json5==0.17.3
 jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
 license-expression==30.4.4
-markdown-it-py==4.2.0
+markdown-it-py==4.3.0
 mdurl==0.1.2
 msgpack==1.2.4
 packageurl-python==0.17.6
