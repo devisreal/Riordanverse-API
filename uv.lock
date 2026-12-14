@@ -255,14 +255,14 @@ wheels = [
 
 [[package]]
 name = "django-cotton"
-version = "2.9.0"
+version = "2.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/75/51/6b858f9d83f59f0e78cc395bc721b393836b0776b5f3e7c1e8817e5cd5fd/django_cotton-2.9.0.tar.gz", hash = "sha256:58d4f76bb2acff4b8b937be257b81b8c9a21877edc95cb1e8decd16c0f0bca84", size = 39865, upload-time = "2026-11-08T19:20:19.538Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5c/c8/848f62999522d5c30a0abbb840afb91fad0aa67152c6e625942971c944e4/django_cotton-2.10.0.tar.gz", hash = "sha256:1bccaeaa2999776e9abed0ee8527c9ae8395b0420d1967724ad6288152d3fd28", size = 40715, upload-time = "2026-12-07T14:54:50.607Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/56/bd/208fbd20828530c81da3d990d902b4d0af7251a0ee5756bc7edc54151964/django_cotton-2.9.0-py3-none-any.whl", hash = "sha256:b3ed75d4fd05a8b5cd8f36acfe8d4931280b66be9c6aa0ad75f696dc906fac78", size = 38927, upload-time = "2026-11-08T19:20:20.588Z" },
+    { url = "https://files.pythonhosted.org/packages/77/dd/ed19ac2dfcb7da974659404adc37147ac77da330dc02576d18e8c623aefb/django_cotton-2.10.0-py3-none-any.whl", hash = "sha256:01006d6c1ef6f367522b10d1a02b841015f7f6a598547ef1b44d1d7193b04e49", size = 39716, upload-time = "2026-12-07T14:54:51.456Z" },
 ]
 
 [[package]]
