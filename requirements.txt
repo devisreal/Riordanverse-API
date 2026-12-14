@@ -29,7 +29,7 @@ filelock==4.2.10
 gunicorn==27.0.1
 honcho==2.0.0
 idna==3.20
-inflection==0.5.1
+inflection==0.6.1
 jsbeautifier==2.0.3
 json5==0.17.3
 jsonschema==4.26.0
