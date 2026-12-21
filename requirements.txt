@@ -54,7 +54,7 @@ pytailwindcss==0.4.2
 pyyaml==6.0.3
 redis==8.1.0
 referencing==0.37.0
-regex==2026.11.8
+regex==2026.12.10
 requests==2.34.2
 rich==15.0.0
 rpds-py==2026.9.1
