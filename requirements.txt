@@ -22,10 +22,10 @@ django-tailwind==4.6.0
 django-watson==1.6.3
 djangorestframework==3.18.3
 djangorestframework-api-key==3.1.0
-djlint==1.54.8
+djlint==1.54.9
 drf-spectacular==0.30.0
 editorconfig==0.17.1
-filelock==4.5.0
+filelock==4.6.2
 gunicorn==27.0.1
 honcho==2.0.0
 idna==3.20
@@ -49,12 +49,12 @@ platformdirs==4.14.9
 psycopg2-binary==2.9.13
 py-serializable==2.2.0
 pygments==2.21.0
-pyparsing==3.3.3
+pyparsing==3.3.4
 pytailwindcss==0.4.2
 pyyaml==6.0.3
 redis==8.1.0
 referencing==0.37.0
-regex==2026.11.8
+regex==2026.12.10
 requests==2.34.2
 rich==15.0.0
 rpds-py==2026.9.1
