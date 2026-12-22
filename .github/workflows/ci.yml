@@ -86,6 +86,9 @@ jobs:
       - name: Django system check
         run: uv run python manage.py check --settings=config.settings.test
 
+      - name: Validate seed data
+        run: uv run python manage.py validate_seed_data --settings=config.settings.test
+
       - name: Check for missing migrations
         run: uv run python manage.py makemigrations --check --dry-run --settings=config.settings.test
 

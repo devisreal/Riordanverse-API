@@ -45,9 +45,7 @@ class SeedEventsCommandTests(TestCase):
             86,
         )
         output = outputs[-1]
-        self.assertEqual(output.count('[WARN]'), 2)
-        self.assertIn("Unresolved titan participant 'coeus'", output)
-        self.assertIn("Unresolved titan participant 'crius'", output)
+        self.assertNotIn('[WARN]', output)
         self.assertNotIn("Unresolved location 'land-without-rain'", output)
         self.assertFalse(any('[WARN]' in value for value in outputs[:-1]))
 
@@ -55,6 +53,8 @@ class SeedEventsCommandTests(TestCase):
         self.assertEqual(titanomachy.in_universe_timeframe, 'Ancient Mythological Era')
         self.assertEqual(titanomachy.date_precision, 'mythological_era')
         self.assertEqual(titanomachy.chronology_order, 10)
+        self.assertIn('koios', titanomachy.participant_titans.values_list('slug', flat=True))
+        self.assertIn('krios', titanomachy.participant_titans.values_list('slug', flat=True))
         self.assertIn('kampe', titanomachy.participant_monsters.values_list('slug', flat=True))
         kampe_casualty = titanomachy.casualty_records.get(casualty_monster__slug='kampe')
         self.assertEqual(kampe_casualty.casualty_monster.name, 'Kampê')
