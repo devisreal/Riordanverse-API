@@ -147,17 +147,46 @@ class SeedBookRelationshipsCommandTests(TestCase):
             entries = json.load(data_file)
 
         by_book = {entry['book_slug']: entry for entry in entries}
-        self.assertEqual(len(entries), 12)
+        self.assertEqual(len(entries), 17)
+        hoo_narrators = {
+            'the-lost-hero': ['jason-grace', 'piper-mclean', 'leo-valdez'],
+            'the-son-of-neptune': ['percy-jackson', 'hazel-levesque', 'frank-zhang'],
+            'the-mark-of-athena': ['annabeth-chase', 'leo-valdez', 'piper-mclean', 'percy-jackson'],
+            'the-house-of-hades': [
+                'hazel-levesque',
+                'annabeth-chase',
+                'leo-valdez',
+                'percy-jackson',
+                'frank-zhang',
+                'jason-grace',
+                'piper-mclean',
+            ],
+            'the-blood-of-olympus': [
+                'jason-grace',
+                'reyna-avila-ramirez-arellano',
+                'leo-valdez',
+                'nico-di-angelo',
+                'piper-mclean',
+            ],
+        }
+        character_records = {
+            record.get('expected_slug', record.get('slug')): record
+            for record in json.loads(
+                (DATA_FILE.parent / 'characters.json').read_text(encoding='utf-8')
+            )
+        }
         for entry in entries:
-            self.assertEqual(entry['narrator_slugs'], ['percy-jackson'])
+            expected = hoo_narrators.get(entry['book_slug'], ['percy-jackson'])
+            self.assertEqual(entry['narrator_slugs'], expected)
             self.assertEqual(
                 entry['narrators'],
                 [
                     {
                         'type': 'character',
-                        'slug': 'percy-jackson',
-                        'name': 'Percy Jackson',
+                        'slug': slug,
+                        'name': character_records[slug]['name'],
                     }
+                    for slug in expected
                 ],
             )
             self.assertNotIn('narrator_slug', entry)

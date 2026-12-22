@@ -10,7 +10,7 @@ class SeedBooksCommandTests(TestCase):
     def test_seed_creates_canonical_books_and_collection_links(self):
         call_command('seed_books', stdout=StringIO())
 
-        self.assertEqual(Book.objects.count(), 12)
+        self.assertEqual(Book.objects.count(), 17)
         collection = Book.objects.get(slug='the-demigod-files')
         self.assertEqual(collection.book_type, 'short_story_collection')
         self.assertEqual(collection.included_stories.count(), 3)
@@ -31,6 +31,17 @@ class SeedBooksCommandTests(TestCase):
             'https://riordan.fandom.com/wiki/Percy_Jackson_and_the_Singer_of_Apollo',
         )
         self.assertEqual(Book.objects.filter(wiki_url__isnull=False).count(), 9)
+        hoo_books = list(Book.objects.filter(series='heroes_of_olympus').order_by('book_number'))
+        self.assertEqual(
+            [book.slug for book in hoo_books],
+            [
+                'the-lost-hero',
+                'the-son-of-neptune',
+                'the-mark-of-athena',
+                'the-house-of-hades',
+                'the-blood-of-olympus',
+            ],
+        )
 
     def test_seed_preserves_existing_url_when_source_url_is_missing(self):
         book = Book.objects.create(
@@ -53,7 +64,7 @@ class SeedBooksCommandTests(TestCase):
         call_command('seed_books', stdout=StringIO())
         call_command('seed_books', stdout=StringIO())
 
-        self.assertEqual(Book.objects.count(), 12)
+        self.assertEqual(Book.objects.count(), 17)
         self.assertEqual(
             Book.objects.filter(parent_collection__slug='the-demigod-files').count(),
             3,

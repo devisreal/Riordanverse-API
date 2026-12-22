@@ -258,5 +258,196 @@
     "is_book_specific": false,
     "first_demonstrated_book": "percy-jackson-and-the-singer-of-apollo",
     "display_order": 0
+  },
+  {
+    "character_slug": "jason-grace",
+    "name": "Aerokinesis and Flight",
+    "wiki_url": null,
+    "power_type": "utility",
+    "source": "divine_parent",
+    "divine_parent_slug": "zeus",
+    "description": "Ability to manipulate air currents, ride wind drafts to fly, and generate concentrated pressure gusts.",
+    "scope": [
+      "flight",
+      "wind",
+      "air_currents"
+    ],
+    "limitations": "Requires intense physical focus and causes severe exhaustion over long distances.",
+    "is_passive": false,
+    "is_book_specific": false,
+    "first_demonstrated_book": "the-lost-hero",
+    "display_order": 0
+  },
+  {
+    "character_slug": "jason-grace",
+    "name": "Atmokinesis and Lightning Summoning",
+    "wiki_url": null,
+    "power_type": "offensive",
+    "source": "divine_parent",
+    "divine_parent_slug": "zeus",
+    "description": "Summons lightning strikes from the sky or storm clouds to strike foes.",
+    "scope": [
+      "lightning",
+      "electricity",
+      "storms"
+    ],
+    "limitations": "Drains physical stamina rapidly; overuse can lead to unconsciousness.",
+    "is_passive": false,
+    "is_book_specific": false,
+    "first_demonstrated_book": "the-lost-hero",
+    "display_order": 1
+  },
+  {
+    "character_slug": "piper-mclean",
+    "name": "Charmspeak",
+    "wiki_url": null,
+    "power_type": "communication",
+    "source": "divine_parent",
+    "divine_parent_slug": "aphrodite",
+    "description": "Vocal persuasion that compels targets to follow instructions, alter feelings, or believe illusions.",
+    "scope": [
+      "voice",
+      "persuasion",
+      "mind_influence"
+    ],
+    "limitations": "Less effective on strong-willed beings or targets aware of the magic.",
+    "is_passive": false,
+    "is_book_specific": false,
+    "first_demonstrated_book": "the-lost-hero",
+    "display_order": 0
+  },
+  {
+    "character_slug": "leo-valdez",
+    "name": "Pyrokinesis",
+    "wiki_url": null,
+    "power_type": "offensive",
+    "source": "divine_parent",
+    "divine_parent_slug": "hephaestus",
+    "description": "Ability to generate, project, and shape flames from hands and body, combined with immunity to fire and extreme heat.",
+    "scope": [
+      "fire",
+      "flames",
+      "heat_immunity"
+    ],
+    "limitations": "Can flare uncontrollably during intense grief or emotional distress.",
+    "is_passive": false,
+    "is_book_specific": false,
+    "first_demonstrated_book": "the-lost-hero",
+    "display_order": 0
+  },
+  {
+    "character_slug": "leo-valdez",
+    "name": "Technokinesis and Mechanical Aptitude",
+    "wiki_url": null,
+    "power_type": "utility",
+    "source": "divine_parent",
+    "divine_parent_slug": "hephaestus",
+    "description": "Instinctive comprehension of machinery, architectural blueprints, lock mechanisms, and complex engineering.",
+    "scope": [
+      "machinery",
+      "engineering",
+      "construction"
+    ],
+    "limitations": "Requires physical components, materials, and tools to construct physical mechanisms.",
+    "is_passive": true,
+    "is_book_specific": false,
+    "first_demonstrated_book": "the-lost-hero",
+    "display_order": 1
+  },
+  {
+    "character_slug": "frank-zhang",
+    "name": "Ancestral Shape-shifting",
+    "wiki_url": null,
+    "power_type": "transformation",
+    "source": "blessing",
+    "divine_parent_slug": null,
+    "description": "Ability inherited from Poseidon's bloodline via Periclymenus to morph into any animal, beast, or mythological creature.",
+    "scope": [
+      "shapeshifting",
+      "animals",
+      "beasts"
+    ],
+    "limitations": "Requires clear mental visualization of the target animal shape.",
+    "is_passive": false,
+    "is_book_specific": false,
+    "first_demonstrated_book": "the-son-of-neptune",
+    "display_order": 0
+  },
+  {
+    "character_slug": "frank-zhang",
+    "name": "Tactical Prowess and Archery",
+    "wiki_url": null,
+    "power_type": "offensive",
+    "source": "divine_parent",
+    "divine_parent_slug": "ares",
+    "description": "Innate mastery of military tactics, battle strategy, and archery precision granted by Mars.",
+    "scope": [
+      "archery",
+      "tactics",
+      "combat"
+    ],
+    "limitations": null,
+    "is_passive": true,
+    "is_book_specific": false,
+    "first_demonstrated_book": "the-son-of-neptune",
+    "display_order": 1
+  },
+  {
+    "character_slug": "hazel-levesque",
+    "name": "Geokinesis and Gem Summoning",
+    "wiki_url": null,
+    "power_type": "summoning",
+    "source": "divine_parent",
+    "divine_parent_slug": "hades",
+    "description": "Summons subterranean precious metals and gems, controls underground passages, and causes earth tremors.",
+    "scope": [
+      "earth",
+      "gems",
+      "minerals",
+      "tunnels"
+    ],
+    "limitations": "Summoned precious gems carry an ancient curse causing ill fortune to mortal spenders.",
+    "is_passive": false,
+    "is_book_specific": false,
+    "first_demonstrated_book": "the-son-of-neptune",
+    "display_order": 0
+  },
+  {
+    "character_slug": "hazel-levesque",
+    "name": "Mist Manipulation",
+    "wiki_url": null,
+    "power_type": "utility",
+    "source": "training",
+    "divine_parent_slug": null,
+    "description": "Weaves illusions, reshapes physical perception, and creates false sensory realities using the Mist.",
+    "scope": [
+      "mist",
+      "illusions",
+      "perception"
+    ],
+    "limitations": "Requires deep concentration and magical training tutored by Hecate.",
+    "is_passive": false,
+    "is_book_specific": false,
+    "first_demonstrated_book": "the-house-of-hades",
+    "display_order": 1
+  },
+  {
+    "character_slug": "reyna-avila-ramirez-arellano",
+    "name": "Strength and Morale Transfer",
+    "wiki_url": null,
+    "power_type": "utility",
+    "source": "divine_parent",
+    "divine_parent_slug": "bellona",
+    "description": "Lends her internal strength, fortitude, and courage to allies and legionnaires under her leadership.",
+    "scope": [
+      "morale",
+      "strength",
+      "leadership"
+    ],
+    "limitations": "Drains Reyna's physical and mental energy in direct proportion to the strength imparted.",
+    "is_passive": false,
+    "is_book_specific": false,
+    "first_demonstrated_book": "the-blood-of-olympus",
+    "display_order": 0
   }
 ]

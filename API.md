@@ -123,7 +123,7 @@ A running record of project decisions. Some earlier rows were proposals and are 
 
 The Riordanverse API is an implemented, unofficial, read-only REST API serving canonical Riordanverse reference data, with the ambition of covering the entire Riordanverse. The v1 API exposes books, characters, divinities, monsters, creatures, weapons, locations, quests, prophecies, events, organizations, images, and search through typed relations. The repository includes a Django-rendered developer website and API documentation; external web and mobile applications consume the API.
 
-**Current V1 data scope:** the Greek/Roman-focused canonical JSON seed corpus currently contains 12 Book records, including core books and child companion-story records, plus seeded characters, Gods, Titans, Monsters, Creatures, Weapons, Locations, Quests, Prophecies, Events, Cabins, and Factions. See Section 23 for implemented API routes and Section 10 for current seed-file counts. This is the current corpus, not a promise that every Riordanverse entity has been added.
+**Current V1 data scope:** the Greek/Roman-focused canonical JSON seed corpus currently contains 17 Book records, including the five *Heroes of Olympus* novels, core books, and child companion-story records, plus seeded characters, Gods, Titans, Monsters, Creatures, Weapons, Locations, Quests, Prophecies, Events, Cabins, and Factions. HOO lore is partial and is being added in phases. See Section 23 for implemented API routes and Section 10 for current seed-file counts. This is the current corpus, not a promise that every Riordanverse entity has been added.
 
 ---
 
@@ -135,7 +135,6 @@ The actual supported scope is the canonical data present in `data/*.json`; the c
 
 ### Version 2 — Expanded Universe
 
-- The Heroes of Olympus (5 books)
 - The Kane Chronicles (3 books) — Egyptian mythology system
 - The Demigod Diaries
 - Crossover short stories (Demigods & Magicians)
@@ -1642,9 +1641,9 @@ Counts below are record counts in the current root-level `data/*.json` files, no
 
 | Seed file / model | Current records |
 | --- | ---: |
-| `books.json` / Books | 12 |
-| `characters.json` / Characters | 96 |
-| `gods.json` / Gods | 41 |
+| `books.json` / Books | 17 |
+| `characters.json` / Characters | 98 |
+| `gods.json` / Gods | 42 |
 | `titans.json` / Titans | 23 |
 | `monsters.json` / Monsters | 29 |
 | `creatures.json` / Creatures | 18 |
@@ -1655,10 +1654,10 @@ Counts below are record counts in the current root-level `data/*.json` files, no
 | `events.json` / Events | 23 |
 | `cabins.json` / Cabins | 20 |
 | `factions.json` / Factions | 8 |
-| `family_relationships.json` / typed family edges | 383 |
-| `book_character_relationships.json` / Book relationship records | 12 |
+| `family_relationships.json` / typed family edges | 389 |
+| `book_character_relationships.json` / Book relationship records | 17 |
 | `monster_defeats.json` / defeat events | 27 |
-| `powers.json` / Powers | 14 |
+| `powers.json` / Powers | 24 |
 | `images.json` / wiki Image references | 2,787 refs from 330 pages; 2,651 unique Image rows |
 
 ---
@@ -2990,13 +2989,13 @@ God, Titan, Character, Monster, and Creature detail responses each contain the r
 
 Each shallow entity reference is `{ "name", "type", "slug" }`; the four arrays are always present and empty groups are `[]`. The graph is stored in `DivineRelationship`, with explicit typed FKs for exactly one God, Titan, Character, Monster, or Creature on each side. The relationship kinds are `parent_of`, `sibling_of`, and `consort_of`; parent edges are directional, while sibling and consort edges are stored once and queried symmetrically. There is no raw relationship-row endpoint.
 
-The idempotent `seed_divine_relationships` command reads `data/family_relationships.json` after the entity seeds. Missing entity references warn and skip the affected relationship. The current file contains 383 rows.
+The idempotent `seed_divine_relationships` command reads `data/family_relationships.json` after the entity seeds. Missing entity references warn and skip the affected relationship. The current file contains 389 rows.
 
 #### Book-character and typed Book roles
 
 `Book` details expose `narrators`, `main_characters`, and `antagonists` as typed `{ "type", "slug", "name" }` references. Supported types are Character, God, Titan, Monster, and Creature. Compatibility slug fields remain on the serializer. `narrator_slug` is null when multiple typed narrator records are present; `narrator_slugs` contains Character narrator slugs. The `/books/<slug>/characters/` subresource returns `CharacterListSerializer` records, and `/books/<slug>/gods/` returns God records linked through each God’s `books_appeared_in` relation.
 
-Book roles are seeded from `data/book_character_relationships.json` with `seed_book_relationships`; it contains 12 book relationship records. There is no standalone role-relationship endpoint.
+Book roles are seeded from `data/book_character_relationships.json` with `seed_book_relationships`; it contains 17 book relationship records. There is no standalone role-relationship endpoint.
 
 #### Other typed links
 

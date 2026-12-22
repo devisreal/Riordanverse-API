@@ -14,7 +14,7 @@ from apps.divinities.family import serialize_family
 from apps.divinities.models import DivineRelationship, God, Titan
 from apps.divinities.serializers import TitanDetailSerializer
 from apps.items.models import Weapon
-from apps.narrative.models import Book
+from apps.narrative.models import Book, Prophecy
 from tests.makers import make_book, make_god, make_titan
 
 
@@ -30,13 +30,15 @@ class DivinitySeedCommandTests(TestCase):
             'seed_monsters',
             'seed_creatures',
             'seed_divine_relationships',
+            'seed_book_relationships',
+            'seed_prophecies',
         ):
             output = StringIO()
             call_command(command, stdout=output)
             outputs.append(output.getvalue())
 
-        self.assertEqual(Book.objects.count(), 12)
-        self.assertEqual(God.objects.count(), 41)
+        self.assertEqual(Book.objects.count(), 17)
+        self.assertEqual(God.objects.count(), 42)
         self.assertEqual(God.objects.filter(wiki_url__isnull=False).count(), 40)
         self.assertEqual(
             God.objects.get(slug='tartarus').wiki_url,
@@ -52,8 +54,15 @@ class DivinitySeedCommandTests(TestCase):
             Titan.objects.get(slug='kronos').wiki_url,
             'https://riordan.fandom.com/wiki/Kronos',
         )
-        self.assertEqual(DivineRelationship.objects.count(), 383)
-        self.assertEqual(Character.objects.count(), 96)
+        self.assertEqual(DivineRelationship.objects.count(), 389)
+        self.assertEqual(Character.objects.count(), 98)
+        reyna = Character.objects.get(slug='reyna-avila-ramirez-arellano')
+        self.assertIn(
+            'bellona',
+            [parent['slug'] for parent in serialize_family(reyna)['parents']],
+        )
+        prophecy = Prophecy.objects.get(slug='the-prophecy-of-the-seven')
+        self.assertEqual(prophecy.fulfilled_in.slug, 'the-blood-of-olympus')
         self.assertEqual(Monster.objects.count(), 29)
         self.assertEqual(Creature.objects.count(), 18)
         helios = Titan.objects.get(slug='helios')
@@ -62,6 +71,15 @@ class DivinitySeedCommandTests(TestCase):
         poseidon = God.objects.get(slug='poseidon')
         kronos = Titan.objects.get(slug='kronos')
         gaea = God.objects.get(slug='gaea')
+        self.assertTrue(
+            {
+                'the-lost-hero',
+                'the-son-of-neptune',
+                'the-mark-of-athena',
+                'the-house-of-hades',
+                'the-blood-of-olympus',
+            }.issubset(set(gaea.books_appeared_in.values_list('slug', flat=True)))
+        )
         phaethon = Character.objects.get(slug='phaethon')
         circe = God.objects.get(slug='circe')
         self.assertEqual(serialize_family(phaethon)['parents'][0]['slug'], 'helios')
@@ -164,7 +182,7 @@ class DivinitySeedCommandTests(TestCase):
         rerun_relationships = StringIO()
         call_command('seed_divine_relationships', stdout=rerun_relationships)
 
-        self.assertEqual(DivineRelationship.objects.count(), 383)
+        self.assertEqual(DivineRelationship.objects.count(), 389)
         self.assertIn('Exists:', rerun_relationships.getvalue())
 
     def test_seed_titan_preserves_existing_url_when_source_url_is_missing(self):

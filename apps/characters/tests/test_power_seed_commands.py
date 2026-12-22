@@ -30,7 +30,7 @@ class PowerSeedCommandTests(TestCase):
             call_command(command, stdout=output)
             outputs.append(output.getvalue())
 
-        self.assertEqual(Power.objects.count(), 14)
+        self.assertEqual(Power.objects.count(), 24)
         self.assertEqual(Power.objects.filter(wiki_url__isnull=False).count(), 8)
         self.assertFalse(any('[WARN]' in output for output in outputs), '\n'.join(outputs))
 
@@ -52,8 +52,8 @@ class PowerSeedCommandTests(TestCase):
 
         rerun = StringIO()
         call_command('seed_powers', stdout=rerun)
-        self.assertEqual(Power.objects.count(), 14)
-        self.assertIn('14 updated', rerun.getvalue())
+        self.assertEqual(Power.objects.count(), 24)
+        self.assertIn('24 updated', rerun.getvalue())
 
     def test_null_wiki_url_does_not_clear_existing_power_url(self):
         percy = make_character(name='Percy Jackson')

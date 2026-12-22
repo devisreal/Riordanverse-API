@@ -110,6 +110,7 @@ GREEK_OR_ROMAN_CHOICES = (
 # ---------------------------------------------------------------------------
 AFFILIATION_CHOICES = (
     ('camp_half_blood', 'Camp Half-Blood'),
+    ('camp_jupiter', 'Camp Jupiter'),
     ('hunters_of_artemis', 'Hunters of Artemis'),
     ('olympian_council', 'Olympian Council'),
     ('titan_army', 'Titan Army'),

@@ -41,7 +41,7 @@ class SeedPropheciesCommandTests(TestCase):
         self.assertTrue(titan_curse.subject_records.filter(subject_titan__slug='atlas').exists())
 
         seven = Prophecy.objects.get(slug='the-prophecy-of-the-seven')
-        self.assertIsNone(seven.fulfilled_in)
+        self.assertEqual(seven.fulfilled_in.slug, 'the-blood-of-olympus')
         self.assertEqual(seven.subject_records.filter(subject_character__isnull=False).count(), 7)
         for slug in ('jason-grace', 'piper-mclean', 'leo-valdez', 'frank-zhang', 'hazel-levesque'):
             self.assertTrue(seven.subject_records.filter(subject_character__slug=slug).exists())

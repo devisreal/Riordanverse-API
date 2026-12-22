@@ -151,5 +151,65 @@
     "book_type": "short_story",
     "parent_collection_slug": null,
     "camp_bead_description": null
+  },
+  {
+    "title": "The Lost Hero",
+    "expected_slug": "the-lost-hero",
+    "series": "heroes_of_olympus",
+    "book_number": 1,
+    "published_date": "2010-10-12",
+    "synopsis": "Jason Grace awakens with amnesia aboard a Wilderness School bus alongside Piper McLean and Leo Valdez. Brought to Camp Half-Blood, they learn Jason is a Roman demigod and set out on a quest to rescue Hera from the giant Porphyrion and stop Gaea's awakening.",
+    "short_description": "Jason Grace wakes with no memories and leads Piper McLean and Leo Valdez on a quest to rescue Hera and stop the giant Porphyrion.",
+    "book_type": "novel",
+    "parent_collection_slug": null,
+    "camp_bead_description": null
+  },
+  {
+    "title": "The Son of Neptune",
+    "expected_slug": "the-son-of-neptune",
+    "series": "heroes_of_olympus",
+    "book_number": 2,
+    "published_date": "2011-10-04",
+    "synopsis": "An amnesiac Percy Jackson arrives at Camp Jupiter and joins Hazel Levesque and Frank Zhang on a quest to Alaska to liberate Thanatos from the giant Alcyoneus. After freeing Death and saving Camp Jupiter, Percy regains his memories.",
+    "short_description": "An amnesiac Percy Jackson joins Hazel Levesque and Frank Zhang on an Alaskan quest to free Thanatos and defend Camp Jupiter.",
+    "book_type": "novel",
+    "parent_collection_slug": null,
+    "camp_bead_description": null
+  },
+  {
+    "title": "The Mark of Athena",
+    "expected_slug": "the-mark-of-athena",
+    "series": "heroes_of_olympus",
+    "book_number": 3,
+    "published_date": "2012-10-02",
+    "synopsis": "The seven demigods unite aboard the Argo II and sail to Rome. While the crew rescues Nico di Angelo, Annabeth Chase follows the Mark of Athena to recover the Athena Parthenos from Arachne, resulting in Percy and Annabeth falling into Tartarus.",
+    "short_description": "The Seven sail to Rome on the Argo II as Annabeth tracks the Athena Parthenos and faces Arachne, resulting in Percy and Annabeth falling into Tartarus.",
+    "book_type": "novel",
+    "parent_collection_slug": null,
+    "camp_bead_description": null
+  },
+  {
+    "title": "The House of Hades",
+    "expected_slug": "the-house-of-hades",
+    "series": "heroes_of_olympus",
+    "book_number": 4,
+    "published_date": "2013-10-08",
+    "synopsis": "Percy and Annabeth brave Tartarus with Bob the Titan to reach the Doors of Death, while the rest of the Seven travel across Greece to Epirus. Together, they unseal the Doors at the House of Hades and send the Athena Parthenos to Camp Half-Blood.",
+    "short_description": "Percy and Annabeth brave Tartarus while the rest of the Seven journey to the House of Hades in Epirus to unseal the Doors of Death.",
+    "book_type": "novel",
+    "parent_collection_slug": null,
+    "camp_bead_description": null
+  },
+  {
+    "title": "The Blood of Olympus",
+    "expected_slug": "the-blood-of-olympus",
+    "series": "heroes_of_olympus",
+    "book_number": 5,
+    "published_date": "2014-10-07",
+    "synopsis": "The Seven defeat the giants in Athens while Reyna, Nico, and Coach Hedge shadow-travel the Athena Parthenos to Camp Half-Blood. Although Gaea awakens, Leo Valdez sacrifices himself aboard Festus to destroy her in mid-air.",
+    "short_description": "The Seven defeat the giants in Athens as Reyna and Nico return the Athena Parthenos to Camp Half-Blood, where Leo sacrifices himself to defeat Gaea.",
+    "book_type": "novel",
+    "parent_collection_slug": null,
+    "camp_bead_description": null
   }
 ]

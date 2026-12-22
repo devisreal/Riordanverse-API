@@ -269,7 +269,7 @@ Curated primary images are recorded per entity in
 or existing database and clears competing primary flags. Admin changes remain
 database-only until the corresponding seed override is updated.
 
-The current JSON seeds contain 12 books, 96 characters, 41 gods, 23 Titans, 29 monsters, 18 creatures, 50 weapons, 27 locations, 12 quests, 11 prophecies, 23 events, 20 cabins, 8 factions, 383 family relationship records, 12 Book cast relationship records, 27 Monster defeat records, 14 Powers, and 2,787 wiki image references from 330 entity pages (2,651 distinct `(url, source_url)` Image records after seeding; 15 pages have no image candidates). Wiki image records use `source_type=wiki`; license fields intentionally remain null. Wiki provenance does not establish permission or grant a license. These are seed-file record counts; unresolved typed entity references are warned about and skipped by the relevant seed command.
+The current JSON seeds contain 17 books, 98 characters, 42 gods, 23 Titans, 29 monsters, 18 creatures, 50 weapons, 27 locations, 12 quests, 11 prophecies, 23 events, 20 cabins, 8 factions, 389 family relationship records, 17 Book cast relationship records, 27 Monster defeat records, 24 Powers, and 2,787 wiki image references from 330 entity pages (2,651 distinct `(url, source_url)` Image records after seeding; 15 pages have no image candidates). Wiki image records use `source_type=wiki`; license fields intentionally remain null. Wiki provenance does not establish permission or grant a license. These are seed-file record counts; unresolved typed entity references are warned about and skipped by the relevant seed command.
 
 ## Tests
 
