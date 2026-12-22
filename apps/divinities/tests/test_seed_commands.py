@@ -71,6 +71,15 @@ class DivinitySeedCommandTests(TestCase):
         poseidon = God.objects.get(slug='poseidon')
         kronos = Titan.objects.get(slug='kronos')
         gaea = God.objects.get(slug='gaea')
+        self.assertTrue(
+            {
+                'the-lost-hero',
+                'the-son-of-neptune',
+                'the-mark-of-athena',
+                'the-house-of-hades',
+                'the-blood-of-olympus',
+            }.issubset(set(gaea.books_appeared_in.values_list('slug', flat=True)))
+        )
         phaethon = Character.objects.get(slug='phaethon')
         circe = God.objects.get(slug='circe')
         self.assertEqual(serialize_family(phaethon)['parents'][0]['slug'], 'helios')

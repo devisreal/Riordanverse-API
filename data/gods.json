@@ -46,7 +46,8 @@
       "the-lightning-thief",
       "the-titans-curse",
       "the-last-olympian",
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "master-lightning-bolt",
@@ -99,7 +100,10 @@
     "books_appeared_in_slugs": [
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-lost-hero",
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "lotus-staff"
@@ -153,7 +157,8 @@
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
       "percy-jacksons-greek-gods",
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "poseidons-trident"
@@ -204,7 +209,8 @@
     "first_appearance_book_slug": "the-titans-curse",
     "books_appeared_in_slugs": [
       "the-titans-curse",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "golden-sickle"
@@ -258,7 +264,9 @@
       "the-lightning-thief",
       "the-sea-of-monsters",
       "the-titans-curse",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "clarisses-electric-spear"
@@ -308,7 +316,8 @@
     "books_appeared_in_slugs": [
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "aegis"
@@ -368,7 +377,8 @@
       "the-last-olympian",
       "the-demigod-files",
       "percy-jackson-and-the-singer-of-apollo",
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "golden-celedon"
@@ -421,7 +431,8 @@
     "first_appearance_book_slug": "the-titans-curse",
     "books_appeared_in_slugs": [
       "the-titans-curse",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "zoes-silver-bow"
@@ -472,7 +483,9 @@
     "books_appeared_in_slugs": [
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "hammer-of-hephaestus"
@@ -524,7 +537,10 @@
     "first_appearance_book_slug": "the-titans-curse",
     "books_appeared_in_slugs": [
       "the-titans-curse",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-lost-hero",
+      "the-mark-of-athena",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "mirror-of-aphrodite"
@@ -576,7 +592,8 @@
     "books_appeared_in_slugs": [
       "the-sea-of-monsters",
       "the-titans-curse",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "harpe",
@@ -635,7 +652,9 @@
       "the-sea-of-monsters",
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-mark-of-athena",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "thyrsus"
@@ -691,7 +710,9 @@
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
       "the-demigod-files",
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "the-son-of-neptune",
+      "the-house-of-hades"
     ],
     "weapon_slugs": [
       "helm-of-darkness",
@@ -832,7 +853,8 @@
     "books_appeared_in_slugs": [
       "the-lightning-thief",
       "the-sea-of-monsters",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-son-of-neptune"
     ],
     "weapon_slugs": []
   },
@@ -873,7 +895,8 @@
     "description": "God of Sleep. Son of Nyx and twin brother of Thanatos. Divine parent of Clovis and Cabin 15 campers.",
     "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": []
   },
@@ -917,7 +940,8 @@
     "description": "Goddess of Revenge, Balance, and Retribution. Mother of Ethan Nakamura. Received Cabin 16 post-war.",
     "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-mark-of-athena"
     ],
     "weapon_slugs": [
       "sword-of-nemesis"
@@ -961,7 +985,8 @@
     "description": "Goddess of Victory. Received Cabin 17 at Camp Half-Blood after the Battle of Manhattan.",
     "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": []
   },
@@ -1094,7 +1119,8 @@
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-house-of-hades"
     ],
     "weapon_slugs": [
       "strophalos"
@@ -1530,7 +1556,12 @@
     "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-gods",
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "the-lost-hero",
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": []
   },
@@ -1610,7 +1641,8 @@
     "description": "Anemoi god of the North Wind and Winter. Father of Khione, Zethes, and Calais.",
     "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "the-lost-hero"
     ],
     "weapon_slugs": [
       "ice-sword-of-boreas"
@@ -1648,7 +1680,9 @@
     "description": "Goddess of Snow and Ice, daughter of Boreas. Viciously opposes the Olympians in favor of cold chaos.",
     "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "the-lost-hero",
+      "the-house-of-hades"
     ],
     "weapon_slugs": []
   },
@@ -1686,7 +1720,8 @@
     "books_appeared_in_slugs": [
       "the-lightning-thief",
       "the-last-olympian",
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "the-house-of-hades"
     ],
     "weapon_slugs": []
   },
@@ -1698,7 +1733,8 @@
     "description": "Ancient sea god of the hidden dangers of the deep, husband of Ceto, and father of monsters.",
     "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "the-mark-of-athena"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/Phorcys"
   },
@@ -1710,7 +1746,8 @@
     "description": "Ancient sea goddess of sea monsters, wife of Phorcys, and mother of Echidna, Medusa, and Ladon.",
     "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "the-mark-of-athena"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/Keto"
   },
