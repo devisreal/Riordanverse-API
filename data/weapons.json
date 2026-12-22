@@ -1790,10 +1790,9 @@
     "weapon_type": "dagger",
     "material": "imperial_gold",
     "form": [
-      "stiletto dagger"
+      "dagger"
     ],
     "abilities": [
-      "channels Bellona's combat strength",
       "destroys monsters"
     ],
     "transforms": false,
@@ -1802,9 +1801,9 @@
     "owner_history": [
       "reyna-avila-ramirez-arellano"
     ],
-    "forged_by_notes": "Forged at Camp Jupiter for the Praetor of the Twelfth Legion.",
-    "origin_story": "Issued to Reyna Ramírez-Arellano upon her elevation to Praetor of Camp Jupiter.",
-    "description": "Reyna's Imperial Gold stiletto dagger, kept separate from her spear.",
+    "forged_by_notes": null,
+    "origin_story": null,
+    "description": "Reyna's Imperial Gold dagger.",
     "owner_primary_character_slug": "reyna-avila-ramirez-arellano",
     "owner_primary_god_slug": null,
     "owner_primary_titan_slug": null,
@@ -1840,7 +1839,7 @@
       "hazel-levesque"
     ],
     "forged_by_notes": "Standard Roman cavalry sword forged from Imperial Gold.",
-    "origin_story": "Issued to Hazel Levesque as a member of the Fifth Cohort cavalry.",
+    "origin_story": null,
     "description": "A long, double-edged Imperial Gold cavalry sword ideal for horseback combat atop Arion.",
     "owner_primary_character_slug": "hazel-levesque",
     "owner_primary_god_slug": null,
