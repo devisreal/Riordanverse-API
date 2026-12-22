@@ -230,7 +230,11 @@ uv run python manage.py seed_all --settings=config.settings.development
 ```
 
 `seed_all` runs every canonical seed command in dependency order and stops if
-a command fails. You can safely rerun it after correcting a seed issue.
+a command fails. You can safely rerun it after correcting a seed issue. Run
+`uv run python manage.py validate_seed_data --settings=config.settings.test`
+before merging any seed change; it checks slug references, model choice values,
+book relationships, appearance consistency, image entities, and duplicate
+slugs/book-number slots directly from JSON without querying the database.
 
 ### Step-by-step setup
 
