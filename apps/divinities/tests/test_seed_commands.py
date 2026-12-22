@@ -39,7 +39,7 @@ class DivinitySeedCommandTests(TestCase):
 
         self.assertEqual(Book.objects.count(), 22)
         self.assertEqual(God.objects.count(), 45)
-        self.assertEqual(God.objects.filter(wiki_url__isnull=False).count(), 40)
+        self.assertEqual(God.objects.filter(wiki_url__isnull=False).count(), 43)
         self.assertEqual(
             God.objects.get(slug='tartarus').wiki_url,
             'https://riordan.fandom.com/wiki/Tartarus_(primordial)',
@@ -54,7 +54,7 @@ class DivinitySeedCommandTests(TestCase):
             Titan.objects.get(slug='kronos').wiki_url,
             'https://riordan.fandom.com/wiki/Kronos',
         )
-        self.assertEqual(DivineRelationship.objects.count(), 394)
+        self.assertEqual(DivineRelationship.objects.count(), 393)
         self.assertEqual(Character.objects.count(), 105)
         lupa = God.objects.get(slug='lupa')
         terminus = God.objects.get(slug='terminus')
@@ -73,9 +73,14 @@ class DivinitySeedCommandTests(TestCase):
         self.assertEqual(
             Weapon.objects.get(slug='ivlivs').owner_primary_character.slug, 'jason-grace'
         )
-        spear_of_mars = Weapon.objects.get(slug='spear-of-mars')
-        self.assertEqual(spear_of_mars.owner_primary_character.slug, 'frank-zhang')
-        self.assertIsNone(spear_of_mars.owner_primary_god)
+        reyna_dagger = Weapon.objects.get(slug='reynas-dagger')
+        self.assertEqual(reyna_dagger.owner_primary_character.slug, 'reyna-avila-ramirez-arellano')
+        self.assertEqual(reyna_dagger.weapon_type, 'dagger')
+        frank_spear = Weapon.objects.get(slug='franks-spear')
+        self.assertEqual(frank_spear.owner_primary_character.slug, 'frank-zhang')
+        self.assertIsNone(frank_spear.owner_primary_god)
+        self.assertIsNone(frank_spear.forged_by_notes)
+        self.assertIsNone(Weapon.objects.get(slug='junos-gladius').forged_by_notes)
         reyna = Character.objects.get(slug='reyna-avila-ramirez-arellano')
         self.assertIn(
             'bellona',
@@ -207,7 +212,7 @@ class DivinitySeedCommandTests(TestCase):
         rerun_relationships = StringIO()
         call_command('seed_divine_relationships', stdout=rerun_relationships)
 
-        self.assertEqual(DivineRelationship.objects.count(), 394)
+        self.assertEqual(DivineRelationship.objects.count(), 393)
         self.assertIn('Exists:', rerun_relationships.getvalue())
 
     def test_seed_titan_preserves_existing_url_when_source_url_is_missing(self):

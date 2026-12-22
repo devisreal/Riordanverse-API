@@ -1713,7 +1713,7 @@
   {
     "name": "Ivlivs",
     "expected_slug": "ivlivs",
-    "wiki_url": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Ivlivs",
     "true_name": "Ivlivs",
     "weapon_type": "sword",
     "material": "imperial_gold",
@@ -1747,9 +1747,9 @@
     ]
   },
   {
-    "name": "Jason's Imperial Gold Gladius",
-    "expected_slug": "jasons-gladius",
-    "wiki_url": null,
+    "name": "Juno's Gladius",
+    "expected_slug": "junos-gladius",
+    "wiki_url": "https://riordan.fandom.com/wiki/Juno%27s_Gladius",
     "true_name": null,
     "weapon_type": "sword",
     "material": "imperial_gold",
@@ -1767,7 +1767,7 @@
     "owner_history": [
       "jason-grace"
     ],
-    "forged_by_notes": "Forged from Imperial Gold and presented by Juno.",
+    "forged_by_notes": null,
     "origin_story": "Gifted to Jason Grace by Juno after Ivlivs was destroyed.",
     "description": "Jason Grace's replacement Imperial Gold gladius used throughout the remaining quest of the Seven.",
     "owner_primary_character_slug": "jason-grace",
@@ -1783,30 +1783,28 @@
     ]
   },
   {
-    "name": "Reyna's Imperial Gold Spear",
-    "expected_slug": "reynas-imperial-gold-spear",
-    "wiki_url": null,
+    "name": "Reyna's Dagger",
+    "expected_slug": "reynas-dagger",
+    "wiki_url": "https://riordan.fandom.com/wiki/Reyna%27s_dagger",
     "true_name": null,
-    "weapon_type": "spear",
+    "weapon_type": "dagger",
     "material": "imperial_gold",
     "form": [
-      "stiletto dagger",
-      "spear"
+      "stiletto dagger"
     ],
     "abilities": [
-      "telescopic extension",
       "channels Bellona's combat strength",
       "destroys monsters"
     ],
-    "transforms": true,
-    "transform_trigger": "Extends from a pocket-sized stiletto dagger into a full-length Imperial Gold spear.",
+    "transforms": false,
+    "transform_trigger": null,
     "passes_through_mortals": true,
     "owner_history": [
       "reyna-avila-ramirez-arellano"
     ],
     "forged_by_notes": "Forged at Camp Jupiter for the Praetor of the Twelfth Legion.",
     "origin_story": "Issued to Reyna Ramírez-Arellano upon her elevation to Praetor of Camp Jupiter.",
-    "description": "Reyna's signature weapon, an Imperial Gold stiletto dagger that extends into a lethal cavalry spear.",
+    "description": "Reyna's Imperial Gold stiletto dagger, kept separate from her spear.",
     "owner_primary_character_slug": "reyna-avila-ramirez-arellano",
     "owner_primary_god_slug": null,
     "owner_primary_titan_slug": null,
@@ -1823,7 +1821,7 @@
   {
     "name": "Hazel's Spatha",
     "expected_slug": "hazels-spatha",
-    "wiki_url": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Hazel%27s_Spatha",
     "true_name": null,
     "weapon_type": "sword",
     "material": "imperial_gold",
@@ -1858,9 +1856,9 @@
     ]
   },
   {
-    "name": "Spear of Mars",
-    "expected_slug": "spear-of-mars",
-    "wiki_url": null,
+    "name": "Frank's Spear",
+    "expected_slug": "franks-spear",
+    "wiki_url": "https://riordan.fandom.com/wiki/Frank%27s_Spear",
     "true_name": null,
     "weapon_type": "spear",
     "material": "imperial_gold",
@@ -1880,7 +1878,7 @@
       "ares",
       "frank-zhang"
     ],
-    "forged_by_notes": "Divine spear tipped with a dragon tooth, created by Mars.",
+    "forged_by_notes": null,
     "origin_story": "Granted by Mars Ultor to Frank Zhang after claiming him as his son at Camp Jupiter.",
     "description": "A heavy Imperial Gold spear topped with a dragon tooth that summons an skeletal undead legionnaire when planted in the earth.",
     "owner_primary_character_slug": "frank-zhang",

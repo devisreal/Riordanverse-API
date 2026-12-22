@@ -1816,7 +1816,7 @@
   {
     "name": "Lupa",
     "expected_slug": "lupa",
-    "wiki_url": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Lupa",
     "roman_name": "Lupa",
     "mythology": "roman",
     "tier": "minor",
@@ -1855,7 +1855,7 @@
   {
     "name": "Terminus",
     "expected_slug": "terminus",
-    "wiki_url": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Terminus",
     "roman_name": "Terminus",
     "mythology": "roman",
     "tier": "minor",
@@ -1887,14 +1887,15 @@
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
       "the-son-of-neptune",
-      "the-mark-of-athena"
+      "the-mark-of-athena",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": []
   },
   {
     "name": "Thanatos",
     "expected_slug": "thanatos",
-    "wiki_url": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Thanatos",
     "roman_name": "Mors",
     "mythology": "greek",
     "tier": "chthonic",

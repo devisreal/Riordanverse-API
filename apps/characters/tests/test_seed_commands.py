@@ -38,7 +38,7 @@ class SeedCharactersCommandTests(TestCase):
             ["Struck down by Zeus's lightning bolt to stop the sun chariot from burning the Earth"],
         )
         self.assertEqual(Character.objects.count(), 105)
-        self.assertEqual(Character.objects.filter(wiki_url__isnull=False).count(), 83)
+        self.assertEqual(Character.objects.filter(wiki_url__isnull=False).count(), 86)
         self.assertEqual(Character.objects.get(slug='phoebe-hunter').name, 'Phoebe')
         self.assertEqual(
             Character.objects.get(slug='mrs-oleary').wiki_url,

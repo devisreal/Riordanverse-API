@@ -142,7 +142,8 @@
       "the-house-of-hades",
       "the-blood-of-olympus",
       "the-diary-of-luke-castellan",
-      "percy-jackson-and-the-staff-of-hermes"
+      "percy-jackson-and-the-staff-of-hermes",
+      "the-son-of-neptune"
     ],
     "mortal_parent_name": "Frederick Chase"
   },
@@ -3373,7 +3374,8 @@
       "the-mark-of-athena",
       "the-house-of-hades",
       "the-blood-of-olympus",
-      "leo-valdez-and-the-quest-for-buford"
+      "leo-valdez-and-the-quest-for-buford",
+      "the-son-of-neptune"
     ]
   },
   {
@@ -3437,7 +3439,8 @@
       "the-mark-of-athena",
       "the-house-of-hades",
       "the-blood-of-olympus",
-      "leo-valdez-and-the-quest-for-buford"
+      "leo-valdez-and-the-quest-for-buford",
+      "the-son-of-neptune"
     ]
   },
   {
@@ -4111,10 +4114,11 @@
     "species": "demigod",
     "gender": "female",
     "greek_or_roman": "roman",
-    "first_appearance_book_slug": "the-son-of-neptune",
+    "first_appearance_book_slug": "the-sea-of-monsters",
     "books_appeared_in_slugs": [
       "the-son-of-neptune",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-sea-of-monsters"
     ],
     "affiliation": [],
     "status": "unknown"
@@ -4187,14 +4191,17 @@
     "description": "Leo Valdez's automated mahogany and bronze three-legged lab table that carries engine components and tools.",
     "first_appearance_book_slug": "leo-valdez-and-the-quest-for-buford",
     "books_appeared_in_slugs": [
-      "leo-valdez-and-the-quest-for-buford"
+      "leo-valdez-and-the-quest-for-buford",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": null
   },
   {
     "name": "Octavian",
     "expected_slug": "octavian",
-    "wiki_url": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Octavian",
     "aliases": [
       "Augur of Camp Jupiter",
       "Centurion of the First Cohort"
@@ -4248,6 +4255,7 @@
     "books_appeared_in_slugs": [
       "the-son-of-neptune",
       "the-mark-of-athena",
+      "the-house-of-hades",
       "the-blood-of-olympus"
     ],
     "mortal_parent_name": null
@@ -4255,7 +4263,7 @@
   {
     "name": "Dakota",
     "expected_slug": "dakota",
-    "wiki_url": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Dakota",
     "aliases": [
       "Centurion of the Fifth Cohort",
       "Son of Bacchus"
@@ -4304,6 +4312,7 @@
     "books_appeared_in_slugs": [
       "the-son-of-neptune",
       "the-mark-of-athena",
+      "the-house-of-hades",
       "the-blood-of-olympus"
     ],
     "mortal_parent_name": null
@@ -4311,7 +4320,7 @@
   {
     "name": "Gwendolyn",
     "expected_slug": "gwen",
-    "wiki_url": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Gwendolyn",
     "aliases": [
       "Gwen",
       "Centurion of the Fifth Cohort"
@@ -4357,12 +4366,11 @@
       "Killed during war games by Octavian with a pilum and miraculously revived due to Thanatos being captive in The Son of Neptune."
     ],
     "quote": null,
-    "description": "A Roman demigod daughter of Ceres and former senior Centurion of the Fifth Cohort who retired to study in New Rome.",
-    "lore_notes": "Daughter of Ceres who served ten years in the Fifth Cohort. Resurrected when Thanatos was trapped, after which she retired as centurion.",
+    "description": "A Roman member of the Fifth Cohort and former senior Centurion who retired to study in New Rome.",
+    "lore_notes": "Served ten years in the Fifth Cohort. Resurrected when Thanatos was trapped, after which she retired as centurion.",
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune",
-      "the-mark-of-athena"
+      "the-son-of-neptune"
     ],
     "mortal_parent_name": null
   }
