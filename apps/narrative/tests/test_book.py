@@ -230,6 +230,24 @@ class HeroesOfOlympusBookAPITests(BaseAPITestCase):
             ],
         )
 
+    def test_son_of_magic_returns_empty_narrators_and_three_main_characters(self):
+        response = self.client.get(reverse('book-detail', kwargs={'slug': 'son-of-magic'}))
+
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.data['narrator_slugs'], [])
+        self.assertEqual(
+            response.data['main_characters'],
+            [
+                {
+                    'type': 'character',
+                    'slug': 'alabaster-torrington',
+                    'name': 'Alabaster Torrington',
+                },
+                {'type': 'character', 'slug': 'howard-claymore', 'name': 'Dr. Howard Claymore'},
+                {'type': 'god', 'slug': 'hecate', 'name': 'Hecate'},
+            ],
+        )
+
 
 class BookListViewTests(BaseAPITestCase):
     def setUp(self):

@@ -37,7 +37,7 @@ class DivinitySeedCommandTests(TestCase):
             call_command(command, stdout=output)
             outputs.append(output.getvalue())
 
-        self.assertEqual(Book.objects.count(), 17)
+        self.assertEqual(Book.objects.count(), 22)
         self.assertEqual(God.objects.count(), 42)
         self.assertEqual(God.objects.filter(wiki_url__isnull=False).count(), 40)
         self.assertEqual(
@@ -54,8 +54,8 @@ class DivinitySeedCommandTests(TestCase):
             Titan.objects.get(slug='kronos').wiki_url,
             'https://riordan.fandom.com/wiki/Kronos',
         )
-        self.assertEqual(DivineRelationship.objects.count(), 389)
-        self.assertEqual(Character.objects.count(), 98)
+        self.assertEqual(DivineRelationship.objects.count(), 392)
+        self.assertEqual(Character.objects.count(), 102)
         reyna = Character.objects.get(slug='reyna-avila-ramirez-arellano')
         self.assertIn(
             'bellona',
@@ -63,8 +63,13 @@ class DivinitySeedCommandTests(TestCase):
         )
         prophecy = Prophecy.objects.get(slug='the-prophecy-of-the-seven')
         self.assertEqual(prophecy.fulfilled_in.slug, 'the-blood-of-olympus')
-        self.assertEqual(Monster.objects.count(), 29)
-        self.assertEqual(Creature.objects.count(), 18)
+        self.assertEqual(Monster.objects.count(), 30)
+        self.assertEqual(Creature.objects.count(), 20)
+        alabaster = Character.objects.get(slug='alabaster-torrington')
+        self.assertIn(
+            'hecate',
+            [parent['slug'] for parent in serialize_family(alabaster)['parents']],
+        )
         helios = Titan.objects.get(slug='helios')
         tartarus = God.objects.get(slug='tartarus')
         amphitrite = God.objects.get(slug='amphitrite')
@@ -182,7 +187,7 @@ class DivinitySeedCommandTests(TestCase):
         rerun_relationships = StringIO()
         call_command('seed_divine_relationships', stdout=rerun_relationships)
 
-        self.assertEqual(DivineRelationship.objects.count(), 389)
+        self.assertEqual(DivineRelationship.objects.count(), 392)
         self.assertIn('Exists:', rerun_relationships.getvalue())
 
     def test_seed_titan_preserves_existing_url_when_source_url_is_missing(self):

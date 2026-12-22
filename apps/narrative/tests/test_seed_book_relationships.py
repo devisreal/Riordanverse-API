@@ -147,7 +147,7 @@ class SeedBookRelationshipsCommandTests(TestCase):
             entries = json.load(data_file)
 
         by_book = {entry['book_slug']: entry for entry in entries}
-        self.assertEqual(len(entries), 17)
+        self.assertEqual(len(entries), 22)
         hoo_narrators = {
             'the-lost-hero': ['jason-grace', 'piper-mclean', 'leo-valdez'],
             'the-son-of-neptune': ['percy-jackson', 'hazel-levesque', 'frank-zhang'],
@@ -168,6 +168,11 @@ class SeedBookRelationshipsCommandTests(TestCase):
                 'nico-di-angelo',
                 'piper-mclean',
             ],
+            'the-demigod-diaries': [],
+            'the-diary-of-luke-castellan': ['luke-castellan'],
+            'percy-jackson-and-the-staff-of-hermes': ['percy-jackson'],
+            'leo-valdez-and-the-quest-for-buford': ['leo-valdez'],
+            'son-of-magic': [],
         }
         character_records = {
             record.get('expected_slug', record.get('slug')): record
@@ -214,9 +219,35 @@ class SeedBookRelationshipsCommandTests(TestCase):
                     character_slugs.append(narrator['slug'])
             self.assertEqual(entry['narrator_slugs'], character_slugs)
 
+        for slug in (
+            'the-demigod-diaries',
+            'the-diary-of-luke-castellan',
+            'percy-jackson-and-the-staff-of-hermes',
+            'leo-valdez-and-the-quest-for-buford',
+            'son-of-magic',
+        ):
+            self.assertIn(slug, by_book)
         collection = by_book['the-demigod-files']
         self.assertEqual(collection['main_characters'], [])
         self.assertEqual(collection['antagonists'], [])
+        diaries = by_book['the-demigod-diaries']
+        self.assertEqual(diaries['narrator_slugs'], [])
+        self.assertEqual(diaries['main_characters'], [])
+        self.assertEqual(diaries['antagonists'], [])
+        son_of_magic = by_book['son-of-magic']
+        self.assertEqual(son_of_magic['narrator_slugs'], [])
+        self.assertEqual(
+            son_of_magic['main_characters'],
+            [
+                {
+                    'type': 'character',
+                    'slug': 'alabaster-torrington',
+                    'name': 'Alabaster Torrington',
+                },
+                {'type': 'character', 'slug': 'howard-claymore', 'name': 'Dr. Howard Claymore'},
+                {'type': 'god', 'slug': 'hecate', 'name': 'Hecate'},
+            ],
+        )
 
         bronze_dragon = by_book['percy-jackson-and-the-bronze-dragon']
         self.assertIn(

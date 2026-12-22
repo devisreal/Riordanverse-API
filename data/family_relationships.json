@@ -2721,5 +2721,26 @@
     "to_type": "character",
     "to_slug": "reyna-avila-ramirez-arellano",
     "relationship_type": "sibling_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "apollo",
+    "to_type": "character",
+    "to_slug": "halcyon-green",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "hecate",
+    "to_type": "character",
+    "to_slug": "alabaster-torrington",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "hecate",
+    "to_type": "monster",
+    "to_slug": "lamia",
+    "relationship_type": "parent_of"
   }
 ]

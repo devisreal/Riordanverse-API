@@ -770,7 +770,8 @@
     "first_appearance_book_slug": "the-demigod-files",
     "books_appeared_in_slugs": [
       "the-demigod-files",
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "percy-jackson-and-the-staff-of-hermes"
     ],
     "description": "Fire-breathing giant who steals Hermes's caduceus in 'The Staff of Serapis' / 'The Demigod Files'. Slain by Percy Jackson and Annabeth Chase."
   },
@@ -876,5 +877,16 @@
       "percy-jacksons-greek-heroes"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/Euryale"
+  },
+  {
+    "name": "Lamia",
+    "expected_slug": "lamia",
+    "wiki_url": null,
+    "monster_type": "hybrid_monster",
+    "description": "An ancient queen of Libya and monstrous daughter of Hecate who relentlessly hunts demigods under Gaea's authority.",
+    "first_appearance_book_slug": "son-of-magic",
+    "books_appeared_in_slugs": [
+      "son-of-magic"
+    ]
   }
 ]

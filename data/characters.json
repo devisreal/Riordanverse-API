@@ -70,7 +70,8 @@
       "the-son-of-neptune",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "percy-jackson-and-the-staff-of-hermes"
     ],
     "mortal_parent_name": "Sally Jackson"
   },
@@ -139,7 +140,9 @@
       "the-lost-hero",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-diary-of-luke-castellan",
+      "percy-jackson-and-the-staff-of-hermes"
     ],
     "mortal_parent_name": "Frederick Chase"
   },
@@ -273,7 +276,8 @@
       "the-sea-of-monsters",
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-diary-of-luke-castellan"
     ],
     "mortal_parent_name": "May Castellan"
   },
@@ -339,7 +343,8 @@
       "the-last-olympian",
       "the-demigod-files",
       "the-lost-hero",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-diary-of-luke-castellan"
     ],
     "mortal_parent_name": "Ms. Grace"
   },
@@ -3308,7 +3313,8 @@
       "the-lost-hero",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "leo-valdez-and-the-quest-for-buford"
     ]
   },
   {
@@ -3366,7 +3372,8 @@
       "the-lost-hero",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "leo-valdez-and-the-quest-for-buford"
     ]
   },
   {
@@ -3429,7 +3436,8 @@
       "the-lost-hero",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "leo-valdez-and-the-quest-for-buford"
     ]
   },
   {
@@ -4110,5 +4118,77 @@
     ],
     "affiliation": [],
     "status": "unknown"
+  },
+  {
+    "name": "Halcyon Green",
+    "expected_slug": "halcyon-green",
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "male",
+    "status": "deceased",
+    "greek_or_roman": "greek",
+    "affiliation": [
+      "neutral"
+    ],
+    "description": "An elderly son of Apollo trapped in his childhood Richmond mansion by a divine curse after using prophetic sight to save a mortal girl.",
+    "first_appearance_book_slug": "the-diary-of-luke-castellan",
+    "books_appeared_in_slugs": [
+      "the-diary-of-luke-castellan"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Alabaster Torrington",
+    "expected_slug": "alabaster-torrington",
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "male",
+    "status": "alive",
+    "greek_or_roman": "greek",
+    "affiliation": [
+      "titan_army"
+    ],
+    "description": "A demigod son of Hecate and former commander in Kronos's army who survived the Battle of Manhattan and was exiled from Camp Half-Blood.",
+    "first_appearance_book_slug": "son-of-magic",
+    "books_appeared_in_slugs": [
+      "son-of-magic"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Dr. Howard Claymore",
+    "expected_slug": "howard-claymore",
+    "character_type": "mortal",
+    "species": "human",
+    "gender": "male",
+    "status": "transformed",
+    "greek_or_roman": "neither",
+    "affiliation": [
+      "neutral"
+    ],
+    "description": "A mortal author and death scholar who sacrificed his life to protect Alabaster Torrington and was transformed by Hecate into a Mistform spirit companion.",
+    "first_appearance_book_slug": "son-of-magic",
+    "books_appeared_in_slugs": [
+      "son-of-magic"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Buford",
+    "expected_slug": "buford",
+    "character_type": "automaton",
+    "species": "automaton",
+    "gender": "unknown",
+    "status": "alive",
+    "greek_or_roman": "neither",
+    "affiliation": [
+      "camp_half_blood"
+    ],
+    "description": "Leo Valdez's automated mahogany and bronze three-legged lab table that carries engine components and tools.",
+    "first_appearance_book_slug": "leo-valdez-and-the-quest-for-buford",
+    "books_appeared_in_slugs": [
+      "leo-valdez-and-the-quest-for-buford"
+    ],
+    "mortal_parent_name": null
   }
 ]

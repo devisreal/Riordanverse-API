@@ -1015,5 +1015,158 @@
         "slug": "gaea"
       }
     ]
+  },
+  {
+    "book_slug": "the-demigod-diaries",
+    "narrator_slugs": [],
+    "narrators": [],
+    "main_characters": [],
+    "antagonists": []
+  },
+  {
+    "book_slug": "the-diary-of-luke-castellan",
+    "narrator_slugs": [
+      "luke-castellan"
+    ],
+    "narrators": [
+      {
+        "type": "character",
+        "slug": "luke-castellan",
+        "name": "Luke Castellan"
+      }
+    ],
+    "main_characters": [
+      {
+        "type": "character",
+        "slug": "luke-castellan",
+        "name": "Luke Castellan"
+      },
+      {
+        "type": "character",
+        "slug": "thalia-grace",
+        "name": "Thalia Grace"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase",
+        "name": "Annabeth Chase"
+      },
+      {
+        "type": "character",
+        "slug": "halcyon-green",
+        "name": "Halcyon Green"
+      }
+    ],
+    "antagonists": [
+      {
+        "type": "creature",
+        "slug": "leucrotae"
+      }
+    ]
+  },
+  {
+    "book_slug": "percy-jackson-and-the-staff-of-hermes",
+    "narrator_slugs": [
+      "percy-jackson"
+    ],
+    "narrators": [
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      }
+    ],
+    "main_characters": [
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase",
+        "name": "Annabeth Chase"
+      },
+      {
+        "type": "god",
+        "slug": "hermes",
+        "name": "Hermes"
+      }
+    ],
+    "antagonists": [
+      {
+        "type": "monster",
+        "slug": "cacus"
+      }
+    ]
+  },
+  {
+    "book_slug": "leo-valdez-and-the-quest-for-buford",
+    "narrator_slugs": [
+      "leo-valdez"
+    ],
+    "narrators": [
+      {
+        "type": "character",
+        "slug": "leo-valdez",
+        "name": "Leo Valdez"
+      }
+    ],
+    "main_characters": [
+      {
+        "type": "character",
+        "slug": "leo-valdez",
+        "name": "Leo Valdez"
+      },
+      {
+        "type": "character",
+        "slug": "jason-grace",
+        "name": "Jason Grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean",
+        "name": "Piper McLean"
+      },
+      {
+        "type": "character",
+        "slug": "buford",
+        "name": "Buford"
+      }
+    ],
+    "antagonists": [
+      {
+        "type": "creature",
+        "slug": "maenads"
+      }
+    ]
+  },
+  {
+    "book_slug": "son-of-magic",
+    "narrator_slugs": [],
+    "narrators": [],
+    "main_characters": [
+      {
+        "type": "character",
+        "slug": "alabaster-torrington",
+        "name": "Alabaster Torrington"
+      },
+      {
+        "type": "character",
+        "slug": "howard-claymore",
+        "name": "Dr. Howard Claymore"
+      },
+      {
+        "type": "god",
+        "slug": "hecate",
+        "name": "Hecate"
+      }
+    ],
+    "antagonists": [
+      {
+        "type": "monster",
+        "slug": "lamia"
+      }
+    ]
   }
 ]
