@@ -4,6 +4,7 @@ from django.urls import reverse
 from apps.core.tests.base import BaseAPITestCase
 from apps.search.adapters import ADAPTERS, CabinSearchAdapter
 from tests.makers import (
+    make_book,
     make_cabin,
     make_character,
     make_god,
@@ -86,6 +87,25 @@ class SearchViewTests(BaseAPITestCase):
     def test_search_indexes_character_aliases(self):
         response = self.search('Seaweed Brain')
         self.assertIn('percy-jackson', [result['slug'] for result in response.data['data']])
+
+    def test_search_finds_each_heroes_of_olympus_title(self):
+        titles = [
+            'The Lost Hero',
+            'The Son of Neptune',
+            'The Mark of Athena',
+            'The House of Hades',
+            'The Blood of Olympus',
+        ]
+        with watson.update_index():
+            books = [
+                make_book(title=title, series='heroes_of_olympus', book_number=index)
+                for index, title in enumerate(titles, start=1)
+            ]
+        for book in books:
+            with self.subTest(title=book.title):
+                response = self.search(book.title)
+                self.assertEqual(response.status_code, 200)
+                self.assertIn(book.slug, [result['slug'] for result in response.data['data']])
 
     def test_search_indexes_monster_aliases(self):
         response = self.search('Aunty Em')

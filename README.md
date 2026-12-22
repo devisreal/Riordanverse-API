@@ -270,9 +270,11 @@ See the [complete endpoint reference](API.md#7-api-endpoints-v1),
 
 The **Version 1 (V1) source scope** covers the five original *Percy Jackson and
 the Olympians* novels and the companion works below, supplemented by secondary
-reference data. [`data/books.json`](data/books.json) contains **12 book records**:
+reference data. [`data/books.json`](data/books.json) contains **17 book records**:
 the collection *The Demigod Files* and its three individual stories are recorded
-separately. This is not a count of 12 independently published books.
+separately, alongside the five *Heroes of Olympus* novels. HOO lore is partial
+and is being added in phases. This is not a count of 17 independently published
+books.
 
 The version column identifies the dataset scope in which a source is included;
 it is not a claim of exhaustive coverage or a published release tag. Extend this
@@ -285,6 +287,11 @@ table as later dataset versions add sources, retaining earlier scope entries.
 | V1 | *The Titan's Curse* | 2007 | Core PJO novel — Book 3 |
 | V1 | *The Battle of the Labyrinth* | 2008 | Core PJO novel — Book 4 |
 | V1 | *The Last Olympian* | 2009 | Core PJO novel — Book 5 |
+| V1 | *The Lost Hero* | 2010 | *Heroes of Olympus* novel — Book 1 |
+| V1 | *The Son of Neptune* | 2011 | *Heroes of Olympus* novel — Book 2 |
+| V1 | *The Mark of Athena* | 2012 | *Heroes of Olympus* novel — Book 3 |
+| V1 | *The House of Hades* | 2013 | *Heroes of Olympus* novel — Book 4 |
+| V1 | *The Blood of Olympus* | 2014 | *Heroes of Olympus* novel — Book 5 |
 | V1 | *The Demigod Files* | 2009 | Companion collection containing the three stories below |
 | V1 | *Percy Jackson and the Stolen Chariot* | 2009 collection edition | Short story in *The Demigod Files* |
 | V1 | *Percy Jackson and the Bronze Dragon* | 2009 collection edition | Short story in *The Demigod Files* |

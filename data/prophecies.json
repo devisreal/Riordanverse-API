@@ -198,11 +198,16 @@
     "text": "Seven half-bloods shall answer the call,\nTo storm or fire, the world must fall.\nAn oath to keep with a final breath,\nAnd foes bear arms to the Doors of Death.",
     "oracle_type": "Oracle of Delphi",
     "delivered_by_slug": "rachel-elizabeth-dare",
-    "fulfilled_in_book_slug": null,
+    "fulfilled_in_book_slug": "the-blood-of-olympus",
     "books_relevant_to_slugs": [
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-lost-hero",
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ],
-    "interpretation_notes": "Spoken by Rachel Elizabeth Dare in a green-mist trance immediately after she accepted the Spirit of Delphi at Camp Half-Blood. Serves as the Second Great Prophecy setting up the Heroes of Olympus series.",
+    "interpretation_notes": "Spoken by Rachel Elizabeth Dare in a green-mist trance immediately after she accepted the Spirit of Delphi at Camp Half-Blood. Serves as the Second Great Prophecy setting up the Heroes of Olympus series. The prophecy unfolds across the five Heroes of Olympus novels, culminating when Leo and Jason defeat the awakened Gaea in The Blood of Olympus; Leo dies in the act and is later revived.",
     "description": "The Second Great Prophecy delivered at the conclusion of the Titan War.",
     "subjects": [
       {

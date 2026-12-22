@@ -2679,5 +2679,47 @@
     "to_type": "titan",
     "to_slug": "themis",
     "relationship_type": "sibling_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "bellona",
+    "to_type": "character",
+    "to_slug": "reyna-avila-ramirez-arellano",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "bellona",
+    "to_type": "character",
+    "to_slug": "hylla-ramirez-arellano",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "character",
+    "from_slug": "beryl-grace",
+    "to_type": "character",
+    "to_slug": "jason-grace",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "character",
+    "from_slug": "thalia-grace",
+    "to_type": "character",
+    "to_slug": "jason-grace",
+    "relationship_type": "sibling_of"
+  },
+  {
+    "from_type": "character",
+    "from_slug": "nico-di-angelo",
+    "to_type": "character",
+    "to_slug": "hazel-levesque",
+    "relationship_type": "sibling_of"
+  },
+  {
+    "from_type": "character",
+    "from_slug": "hylla-ramirez-arellano",
+    "to_type": "character",
+    "to_slug": "reyna-avila-ramirez-arellano",
+    "relationship_type": "sibling_of"
   }
 ]

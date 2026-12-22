@@ -1,3 +1,6 @@
+from io import StringIO
+
+from django.core.management import call_command
 from django.db import IntegrityError, transaction
 from django.test import TestCase
 from django.urls import reverse
@@ -182,6 +185,50 @@ class BookHierarchyViewTests(BaseAPITestCase):
         )
         self.assertEqual(response.status_code, 200)
         self.assertEqual([book['slug'] for book in response.data['data']], [self.story.slug])
+
+
+class HeroesOfOlympusBookAPITests(BaseAPITestCase):
+    def setUp(self):
+        super().setUp()
+        for command in (
+            'seed_books',
+            'seed_gods',
+            'seed_titans',
+            'seed_characters',
+            'seed_monsters',
+        ):
+            call_command(command, stdout=StringIO())
+        call_command('seed_book_relationships', stdout=StringIO())
+
+    def test_series_filter_returns_five_books_in_book_number_order(self):
+        response = self.client.get(reverse('book-list'), {'series': 'heroes_of_olympus'})
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(
+            [book['slug'] for book in response.data['data']],
+            [
+                'the-lost-hero',
+                'the-son-of-neptune',
+                'the-mark-of-athena',
+                'the-house-of-hades',
+                'the-blood-of-olympus',
+            ],
+        )
+
+    def test_multi_narrator_book_returns_all_narrator_slugs(self):
+        response = self.client.get(reverse('book-detail', kwargs={'slug': 'the-house-of-hades'}))
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(
+            response.data['narrator_slugs'],
+            [
+                'hazel-levesque',
+                'annabeth-chase',
+                'leo-valdez',
+                'percy-jackson',
+                'frank-zhang',
+                'jason-grace',
+                'piper-mclean',
+            ],
+        )
 
 
 class BookListViewTests(BaseAPITestCase):

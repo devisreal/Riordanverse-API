@@ -5,21 +5,55 @@
       "percy-jackson"
     ],
     "narrators": [
-      {"type": "character", "slug": "percy-jackson", "name": "Percy Jackson"}
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      }
     ],
     "main_characters": [
-      {"type": "character", "slug": "percy-jackson"},
-      {"type": "character", "slug": "annabeth-chase"},
-      {"type": "character", "slug": "grover-underwood"}
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "grover-underwood"
+      }
     ],
     "antagonists": [
-      {"type": "character", "slug": "luke-castellan"},
-      {"type": "titan", "slug": "kronos"},
-      {"type": "god", "slug": "ares"},
-      {"type": "monster", "slug": "echidna"},
-      {"type": "monster", "slug": "minotaur"},
-      {"type": "monster", "slug": "medusa"},
-      {"type": "character", "slug": "gabe-ugliano"}
+      {
+        "type": "character",
+        "slug": "luke-castellan"
+      },
+      {
+        "type": "titan",
+        "slug": "kronos"
+      },
+      {
+        "type": "god",
+        "slug": "ares"
+      },
+      {
+        "type": "monster",
+        "slug": "echidna"
+      },
+      {
+        "type": "monster",
+        "slug": "minotaur"
+      },
+      {
+        "type": "monster",
+        "slug": "medusa"
+      },
+      {
+        "type": "character",
+        "slug": "gabe-ugliano"
+      }
     ]
   },
   {
@@ -28,20 +62,51 @@
       "percy-jackson"
     ],
     "narrators": [
-      {"type": "character", "slug": "percy-jackson", "name": "Percy Jackson"}
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      }
     ],
     "main_characters": [
-      {"type": "character", "slug": "percy-jackson"},
-      {"type": "character", "slug": "annabeth-chase"},
-      {"type": "character", "slug": "tyson"},
-      {"type": "character", "slug": "clarisse-la-rue"}
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "tyson"
+      },
+      {
+        "type": "character",
+        "slug": "clarisse-la-rue"
+      }
     ],
     "antagonists": [
-      {"type": "monster", "slug": "polyphemus"},
-      {"type": "character", "slug": "luke-castellan"},
-      {"type": "titan", "slug": "kronos"},
-      {"type": "god", "slug": "circe"},
-      {"type": "character", "slug": "tantalus"}
+      {
+        "type": "monster",
+        "slug": "polyphemus"
+      },
+      {
+        "type": "character",
+        "slug": "luke-castellan"
+      },
+      {
+        "type": "titan",
+        "slug": "kronos"
+      },
+      {
+        "type": "god",
+        "slug": "circe"
+      },
+      {
+        "type": "character",
+        "slug": "tantalus"
+      }
     ]
   },
   {
@@ -50,21 +115,55 @@
       "percy-jackson"
     ],
     "narrators": [
-      {"type": "character", "slug": "percy-jackson", "name": "Percy Jackson"}
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      }
     ],
     "main_characters": [
-      {"type": "character", "slug": "percy-jackson"},
-      {"type": "character", "slug": "thalia-grace"},
-      {"type": "character", "slug": "grover-underwood"},
-      {"type": "character", "slug": "zoe-nightshade"},
-      {"type": "character", "slug": "bianca-di-angelo"}
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "thalia-grace"
+      },
+      {
+        "type": "character",
+        "slug": "grover-underwood"
+      },
+      {
+        "type": "character",
+        "slug": "zoe-nightshade"
+      },
+      {
+        "type": "character",
+        "slug": "bianca-di-angelo"
+      }
     ],
     "antagonists": [
-      {"type": "titan", "slug": "atlas"},
-      {"type": "character", "slug": "luke-castellan"},
-      {"type": "monster", "slug": "dr-thorn"},
-      {"type": "titan", "slug": "kronos"},
-      {"type": "monster", "slug": "alecto"}
+      {
+        "type": "titan",
+        "slug": "atlas"
+      },
+      {
+        "type": "character",
+        "slug": "luke-castellan"
+      },
+      {
+        "type": "monster",
+        "slug": "dr-thorn"
+      },
+      {
+        "type": "titan",
+        "slug": "kronos"
+      },
+      {
+        "type": "monster",
+        "slug": "alecto"
+      }
     ]
   },
   {
@@ -73,23 +172,63 @@
       "percy-jackson"
     ],
     "narrators": [
-      {"type": "character", "slug": "percy-jackson", "name": "Percy Jackson"}
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      }
     ],
     "main_characters": [
-      {"type": "character", "slug": "percy-jackson"},
-      {"type": "character", "slug": "annabeth-chase"},
-      {"type": "character", "slug": "grover-underwood"},
-      {"type": "character", "slug": "tyson"},
-      {"type": "character", "slug": "rachel-elizabeth-dare"},
-      {"type": "character", "slug": "nico-di-angelo"}
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "grover-underwood"
+      },
+      {
+        "type": "character",
+        "slug": "tyson"
+      },
+      {
+        "type": "character",
+        "slug": "rachel-elizabeth-dare"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      }
     ],
     "antagonists": [
-      {"type": "titan", "slug": "kronos"},
-      {"type": "character", "slug": "luke-castellan"},
-      {"type": "monster", "slug": "kampe"},
-      {"type": "character", "slug": "king-minos"},
-      {"type": "monster", "slug": "antaeus"},
-      {"type": "monster", "slug": "geryon"}
+      {
+        "type": "titan",
+        "slug": "kronos"
+      },
+      {
+        "type": "character",
+        "slug": "luke-castellan"
+      },
+      {
+        "type": "monster",
+        "slug": "kampe"
+      },
+      {
+        "type": "character",
+        "slug": "king-minos"
+      },
+      {
+        "type": "monster",
+        "slug": "antaeus"
+      },
+      {
+        "type": "monster",
+        "slug": "geryon"
+      }
     ]
   },
   {
@@ -98,24 +237,67 @@
       "percy-jackson"
     ],
     "narrators": [
-      {"type": "character", "slug": "percy-jackson", "name": "Percy Jackson"}
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      }
     ],
     "main_characters": [
-      {"type": "character", "slug": "percy-jackson"},
-      {"type": "character", "slug": "annabeth-chase"},
-      {"type": "character", "slug": "grover-underwood"},
-      {"type": "character", "slug": "thalia-grace"},
-      {"type": "character", "slug": "nico-di-angelo"},
-      {"type": "character", "slug": "charles-beckendorf"},
-      {"type": "character", "slug": "silena-beauregard"}
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "grover-underwood"
+      },
+      {
+        "type": "character",
+        "slug": "thalia-grace"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "character",
+        "slug": "charles-beckendorf"
+      },
+      {
+        "type": "character",
+        "slug": "silena-beauregard"
+      }
     ],
     "antagonists": [
-      {"type": "titan", "slug": "kronos"},
-      {"type": "titan", "slug": "hyperion"},
-      {"type": "character", "slug": "luke-castellan"},
-      {"type": "monster", "slug": "typhon"},
-      {"type": "titan", "slug": "oceanus"},
-      {"type": "titan", "slug": "prometheus"}
+      {
+        "type": "titan",
+        "slug": "kronos"
+      },
+      {
+        "type": "titan",
+        "slug": "hyperion"
+      },
+      {
+        "type": "character",
+        "slug": "luke-castellan"
+      },
+      {
+        "type": "monster",
+        "slug": "typhon"
+      },
+      {
+        "type": "titan",
+        "slug": "oceanus"
+      },
+      {
+        "type": "titan",
+        "slug": "prometheus"
+      }
     ]
   },
   {
@@ -124,7 +306,11 @@
       "percy-jackson"
     ],
     "narrators": [
-      {"type": "character", "slug": "percy-jackson", "name": "Percy Jackson"}
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      }
     ],
     "main_characters": [],
     "antagonists": []
@@ -135,15 +321,31 @@
       "percy-jackson"
     ],
     "narrators": [
-      {"type": "character", "slug": "percy-jackson", "name": "Percy Jackson"}
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      }
     ],
     "main_characters": [
-      {"type": "character", "slug": "percy-jackson"},
-      {"type": "character", "slug": "clarisse-la-rue"}
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "clarisse-la-rue"
+      }
     ],
     "antagonists": [
-      {"type": "god", "slug": "phobos"},
-      {"type": "god", "slug": "deimos"}
+      {
+        "type": "god",
+        "slug": "phobos"
+      },
+      {
+        "type": "god",
+        "slug": "deimos"
+      }
     ]
   },
   {
@@ -152,16 +354,35 @@
       "percy-jackson"
     ],
     "narrators": [
-      {"type": "character", "slug": "percy-jackson", "name": "Percy Jackson"}
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      }
     ],
     "main_characters": [
-      {"type": "character", "slug": "percy-jackson"},
-      {"type": "character", "slug": "annabeth-chase"},
-      {"type": "character", "slug": "charles-beckendorf"},
-      {"type": "character", "slug": "silena-beauregard"}
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "charles-beckendorf"
+      },
+      {
+        "type": "character",
+        "slug": "silena-beauregard"
+      }
     ],
     "antagonists": [
-      {"type": "creature", "slug": "myrmekes"}
+      {
+        "type": "creature",
+        "slug": "myrmekes"
+      }
     ]
   },
   {
@@ -170,16 +391,35 @@
       "percy-jackson"
     ],
     "narrators": [
-      {"type": "character", "slug": "percy-jackson", "name": "Percy Jackson"}
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      }
     ],
     "main_characters": [
-      {"type": "character", "slug": "percy-jackson"},
-      {"type": "character", "slug": "thalia-grace"},
-      {"type": "character", "slug": "nico-di-angelo"}
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "thalia-grace"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      }
     ],
     "antagonists": [
-      {"type": "titan", "slug": "iapetus"},
-      {"type": "character", "slug": "ethan-nakamura"}
+      {
+        "type": "titan",
+        "slug": "iapetus"
+      },
+      {
+        "type": "character",
+        "slug": "ethan-nakamura"
+      }
     ]
   },
   {
@@ -188,15 +428,31 @@
       "percy-jackson"
     ],
     "narrators": [
-      {"type": "character", "slug": "percy-jackson", "name": "Percy Jackson"}
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      }
     ],
     "main_characters": [
-      {"type": "character", "slug": "percy-jackson"},
-      {"type": "character", "slug": "grover-underwood"},
-      {"type": "god", "slug": "apollo"}
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "grover-underwood"
+      },
+      {
+        "type": "god",
+        "slug": "apollo"
+      }
     ],
     "antagonists": [
-      {"type": "character", "slug": "celedon"}
+      {
+        "type": "character",
+        "slug": "celedon"
+      }
     ]
   },
   {
@@ -205,28 +461,83 @@
       "percy-jackson"
     ],
     "narrators": [
-      {"type": "character", "slug": "percy-jackson", "name": "Percy Jackson"}
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      }
     ],
     "main_characters": [
-      {"type": "character", "slug": "percy-jackson"},
-      {"type": "god", "slug": "zeus"},
-      {"type": "god", "slug": "poseidon"},
-      {"type": "god", "slug": "hades"},
-      {"type": "god", "slug": "hera"},
-      {"type": "god", "slug": "demeter"},
-      {"type": "god", "slug": "ares"},
-      {"type": "god", "slug": "athena"},
-      {"type": "god", "slug": "apollo"},
-      {"type": "god", "slug": "artemis"},
-      {"type": "god", "slug": "hephaestus"},
-      {"type": "god", "slug": "aphrodite"},
-      {"type": "god", "slug": "hermes"},
-      {"type": "god", "slug": "dionysus"}
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "god",
+        "slug": "zeus"
+      },
+      {
+        "type": "god",
+        "slug": "poseidon"
+      },
+      {
+        "type": "god",
+        "slug": "hades"
+      },
+      {
+        "type": "god",
+        "slug": "hera"
+      },
+      {
+        "type": "god",
+        "slug": "demeter"
+      },
+      {
+        "type": "god",
+        "slug": "ares"
+      },
+      {
+        "type": "god",
+        "slug": "athena"
+      },
+      {
+        "type": "god",
+        "slug": "apollo"
+      },
+      {
+        "type": "god",
+        "slug": "artemis"
+      },
+      {
+        "type": "god",
+        "slug": "hephaestus"
+      },
+      {
+        "type": "god",
+        "slug": "aphrodite"
+      },
+      {
+        "type": "god",
+        "slug": "hermes"
+      },
+      {
+        "type": "god",
+        "slug": "dionysus"
+      }
     ],
     "antagonists": [
-      {"type": "titan", "slug": "kronos"},
-      {"type": "god", "slug": "ouranos"},
-      {"type": "monster", "slug": "typhon"}
+      {
+        "type": "titan",
+        "slug": "kronos"
+      },
+      {
+        "type": "god",
+        "slug": "ouranos"
+      },
+      {
+        "type": "monster",
+        "slug": "typhon"
+      }
     ]
   },
   {
@@ -235,24 +546,474 @@
       "percy-jackson"
     ],
     "narrators": [
-      {"type": "character", "slug": "percy-jackson", "name": "Percy Jackson"}
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      }
     ],
     "main_characters": [
-      {"type": "character", "slug": "percy-jackson"},
-      {"type": "character", "slug": "perseus"},
-      {"type": "character", "slug": "psyche"},
-      {"type": "character", "slug": "phaethon"},
-      {"type": "character", "slug": "daedalus"},
-      {"type": "character", "slug": "theseus"},
-      {"type": "character", "slug": "atalanta"},
-      {"type": "character", "slug": "bellerophon"},
-      {"type": "character", "slug": "heracles"}
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "perseus"
+      },
+      {
+        "type": "character",
+        "slug": "psyche"
+      },
+      {
+        "type": "character",
+        "slug": "phaethon"
+      },
+      {
+        "type": "character",
+        "slug": "daedalus"
+      },
+      {
+        "type": "character",
+        "slug": "theseus"
+      },
+      {
+        "type": "character",
+        "slug": "atalanta"
+      },
+      {
+        "type": "character",
+        "slug": "bellerophon"
+      },
+      {
+        "type": "character",
+        "slug": "heracles"
+      }
     ],
     "antagonists": [
-      {"type": "monster", "slug": "medusa"},
-      {"type": "character", "slug": "king-acrisius"},
-      {"type": "character", "slug": "king-polydectes"},
-      {"type": "character", "slug": "king-minos"}
+      {
+        "type": "monster",
+        "slug": "medusa"
+      },
+      {
+        "type": "character",
+        "slug": "king-acrisius"
+      },
+      {
+        "type": "character",
+        "slug": "king-polydectes"
+      },
+      {
+        "type": "character",
+        "slug": "king-minos"
+      }
+    ]
+  },
+  {
+    "book_slug": "the-lost-hero",
+    "narrator_slugs": [
+      "jason-grace",
+      "piper-mclean",
+      "leo-valdez"
+    ],
+    "narrators": [
+      {
+        "type": "character",
+        "slug": "jason-grace",
+        "name": "Jason Grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean",
+        "name": "Piper McLean"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez",
+        "name": "Leo Valdez"
+      }
+    ],
+    "main_characters": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "gleeson-hedge"
+      },
+      {
+        "type": "character",
+        "slug": "thalia-grace"
+      }
+    ],
+    "antagonists": [
+      {
+        "type": "god",
+        "slug": "khione"
+      },
+      {
+        "type": "god",
+        "slug": "gaea"
+      }
+    ]
+  },
+  {
+    "book_slug": "the-son-of-neptune",
+    "narrator_slugs": [
+      "percy-jackson",
+      "hazel-levesque",
+      "frank-zhang"
+    ],
+    "narrators": [
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque",
+        "name": "Hazel Levesque"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang",
+        "name": "Frank Zhang"
+      }
+    ],
+    "main_characters": [
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "character",
+        "slug": "hylla-ramirez-arellano"
+      }
+    ],
+    "antagonists": [
+      {
+        "type": "monster",
+        "slug": "stheno"
+      },
+      {
+        "type": "monster",
+        "slug": "euryale"
+      },
+      {
+        "type": "god",
+        "slug": "gaea"
+      }
+    ]
+  },
+  {
+    "book_slug": "the-mark-of-athena",
+    "narrator_slugs": [
+      "annabeth-chase",
+      "leo-valdez",
+      "piper-mclean",
+      "percy-jackson"
+    ],
+    "narrators": [
+      {
+        "type": "character",
+        "slug": "annabeth-chase",
+        "name": "Annabeth Chase"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez",
+        "name": "Leo Valdez"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean",
+        "name": "Piper McLean"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      }
+    ],
+    "main_characters": [
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano"
+      }
+    ],
+    "antagonists": [
+      {
+        "type": "character",
+        "slug": "chrysaor"
+      },
+      {
+        "type": "character",
+        "slug": "heracles"
+      },
+      {
+        "type": "god",
+        "slug": "phorcys"
+      },
+      {
+        "type": "god",
+        "slug": "ceto"
+      },
+      {
+        "type": "god",
+        "slug": "gaea"
+      }
+    ]
+  },
+  {
+    "book_slug": "the-house-of-hades",
+    "narrator_slugs": [
+      "hazel-levesque",
+      "annabeth-chase",
+      "leo-valdez",
+      "percy-jackson",
+      "frank-zhang",
+      "jason-grace",
+      "piper-mclean"
+    ],
+    "narrators": [
+      {
+        "type": "character",
+        "slug": "hazel-levesque",
+        "name": "Hazel Levesque"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase",
+        "name": "Annabeth Chase"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez",
+        "name": "Leo Valdez"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson",
+        "name": "Percy Jackson"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang",
+        "name": "Frank Zhang"
+      },
+      {
+        "type": "character",
+        "slug": "jason-grace",
+        "name": "Jason Grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean",
+        "name": "Piper McLean"
+      }
+    ],
+    "main_characters": [
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "titan",
+        "slug": "iapetus"
+      },
+      {
+        "type": "character",
+        "slug": "calypso"
+      }
+    ],
+    "antagonists": [
+      {
+        "type": "god",
+        "slug": "tartarus"
+      },
+      {
+        "type": "character",
+        "slug": "pasiphae"
+      },
+      {
+        "type": "god",
+        "slug": "khione"
+      },
+      {
+        "type": "god",
+        "slug": "gaea"
+      }
+    ]
+  },
+  {
+    "book_slug": "the-blood-of-olympus",
+    "narrator_slugs": [
+      "jason-grace",
+      "reyna-avila-ramirez-arellano",
+      "leo-valdez",
+      "nico-di-angelo",
+      "piper-mclean"
+    ],
+    "narrators": [
+      {
+        "type": "character",
+        "slug": "jason-grace",
+        "name": "Jason Grace"
+      },
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano",
+        "name": "Reyna Avila Ramírez-Arellano"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez",
+        "name": "Leo Valdez"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo",
+        "name": "Nico di Angelo"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean",
+        "name": "Piper McLean"
+      }
+    ],
+    "main_characters": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      }
+    ],
+    "antagonists": [
+      {
+        "type": "god",
+        "slug": "gaea"
+      }
     ]
   }
 ]

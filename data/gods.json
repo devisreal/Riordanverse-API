@@ -1736,5 +1736,42 @@
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-gods"
     ]
+  },
+  {
+    "name": "Bellona",
+    "expected_slug": "bellona",
+    "wiki_url": null,
+    "roman_name": "Bellona",
+    "mythology": "roman",
+    "tier": "minor",
+    "affiliation": "independent",
+    "status": "immortal",
+    "domains": [
+      "war",
+      "devastation",
+      "defense of the homeland"
+    ],
+    "symbols": [
+      "crossed sword and torch",
+      "spear"
+    ],
+    "sacred_animals": [],
+    "sacred_plants": [],
+    "sacred_items": [
+      "sword and torch",
+      "purple cloak"
+    ],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "not_applicable",
+    "greek_aspect_personality": null,
+    "roman_aspect_personality": "Disciplined, warlike, and fiercely protective of the homeland; tests her children by granting opportunities to prove themselves in battle rather than fighting for them.",
+    "roman_only": true,
+    "home": null,
+    "description": "Roman goddess of war and protector of the homeland, mother of Reyna and Hylla Ramírez-Arellano.",
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": [],
+    "weapon_slugs": []
   }
 ]

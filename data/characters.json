@@ -66,7 +66,11 @@
       "the-demigod-files",
       "percy-jackson-and-the-singer-of-apollo",
       "percy-jacksons-greek-gods",
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": "Sally Jackson"
   },
@@ -131,7 +135,11 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files"
+      "the-demigod-files",
+      "the-lost-hero",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": "Frederick Chase"
   },
@@ -199,7 +207,8 @@
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
       "the-demigod-files",
-      "percy-jackson-and-the-singer-of-apollo"
+      "percy-jackson-and-the-singer-of-apollo",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": null
   },
@@ -328,7 +337,9 @@
       "the-sea-of-monsters",
       "the-titans-curse",
       "the-last-olympian",
-      "the-demigod-files"
+      "the-demigod-files",
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": "Ms. Grace"
   },
@@ -393,7 +404,11 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files"
+      "the-demigod-files",
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": "Maria di Angelo"
   },
@@ -515,7 +530,9 @@
       "the-sea-of-monsters",
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": "A nature spirit / Nymph"
   },
@@ -578,7 +595,9 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files"
+      "the-demigod-files",
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": null
   },
@@ -641,7 +660,8 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files"
+      "the-demigod-files",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": "Ms. La Rue"
   },
@@ -1006,7 +1026,9 @@
     "books_appeared_in_slugs": [
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": "Mr. Dare (Wealthy Land Developer)"
   },
@@ -1125,7 +1147,9 @@
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": "Atlas"
   },
@@ -1522,7 +1546,9 @@
       "the-sea-of-monsters",
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": "Mrs. Stoll"
   },
@@ -1578,7 +1604,9 @@
       "the-sea-of-monsters",
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": "Mrs. Stoll"
   },
@@ -1848,7 +1876,9 @@
     "lore_notes": "Takes over as Cabin 7 head counselor after Michael Yew's disappearance.",
     "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": "Naomi Solace"
   },
@@ -2068,7 +2098,8 @@
     "books_appeared_in_slugs": [
       "the-lightning-thief",
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": "Mrs. Pollux"
   },
@@ -3222,7 +3253,11 @@
     "name": "Jason Grace",
     "expected_slug": "jason-grace",
     "wiki_url": "https://riordan.fandom.com/wiki/Jason_Grace",
-    "aliases": [],
+    "aliases": [
+      "Son of Jupiter",
+      "Pontifex Maximus",
+      "Former Praetor of the First Cohort"
+    ],
     "character_type": "demigod",
     "species": "demigod",
     "gender": "male",
@@ -3231,14 +3266,58 @@
     "age_first_appearance": 15,
     "is_big_three_child": true,
     "description": "Roman demigod and named member of the Seven in the Heroes of Olympus series.",
-    "lore_notes": "Minimal Heroes of Olympus stub seeded to resolve The Prophecy of the Seven subject; detailed profile and book links are outside the V1 seed scope.",
-    "mortal_parent_name": "Beryl Grace"
+    "lore_notes": "Son of Jupiter and mortal Beryl Grace; younger brother of Thalia Grace. Raised by Lupa at the Wolf House. Jason lived in Cabin 1 at Camp Half-Blood during The Lost Hero.",
+    "mortal_parent_name": "Beryl Grace",
+    "empathy_link_slug": null,
+    "cabin_number": 1,
+    "affiliation": [
+      "camp_jupiter"
+    ],
+    "fatal_flaw": "indecision and desire to satisfy everyone",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": true,
+    "appearance": {
+      "hair_color": "blond",
+      "hair_description": "close-cropped blond hair",
+      "eye_color": "sky blue",
+      "build": "athletic",
+      "height": "tall",
+      "notable_features": [
+        "small scar near lip from stapler incident",
+        "SPQR tattoo with eagle and twelve hash marks"
+      ]
+    },
+    "personality_traits": [
+      "dutiful",
+      "honorable",
+      "protective",
+      "conflicted"
+    ],
+    "special_states": [
+      "Suffered temporary amnesia induced by Hera in The Lost Hero.",
+      "Possessed by an eidolon in The Mark of Athena."
+    ],
+    "quote": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
   },
   {
     "name": "Piper McLean",
     "expected_slug": "piper-mclean",
     "wiki_url": "https://riordan.fandom.com/wiki/Piper_McLean",
-    "aliases": [],
+    "aliases": [
+      "Beauty Queen"
+    ],
     "character_type": "demigod",
     "species": "demigod",
     "gender": "female",
@@ -3246,14 +3325,59 @@
     "greek_or_roman": "greek",
     "age_first_appearance": 15,
     "description": "Greek demigod and named member of the Seven in the Heroes of Olympus series.",
-    "lore_notes": "Minimal Heroes of Olympus stub seeded to resolve The Prophecy of the Seven subject; detailed profile and book links are outside the V1 seed scope.",
-    "mortal_parent_name": "Tristan McLean"
+    "lore_notes": "Daughter of Aphrodite and mortal film actor Tristan McLean. Cherokee heritage on her father's side.",
+    "mortal_parent_name": "Tristan McLean",
+    "empathy_link_slug": null,
+    "cabin_number": 10,
+    "affiliation": [
+      "camp_half_blood"
+    ],
+    "fatal_flaw": "feelings of inadequacy and low self-esteem",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": true,
+    "appearance": {
+      "hair_color": "dark brown",
+      "hair_description": "choppy dark hair with braided feathers",
+      "eye_color": "kaleidoscope",
+      "build": "slender",
+      "height": "average",
+      "notable_features": [
+        "eyes that constantly change color between brown, blue, and green"
+      ]
+    },
+    "personality_traits": [
+      "persuasive",
+      "perceptive",
+      "loyal",
+      "unpretentious"
+    ],
+    "special_states": [
+      "Possessed by an eidolon in The Mark of Athena."
+    ],
+    "quote": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
   },
   {
     "name": "Leo Valdez",
     "expected_slug": "leo-valdez",
     "wiki_url": "https://riordan.fandom.com/wiki/Leo_Valdez",
-    "aliases": [],
+    "aliases": [
+      "Bad Boy Supreme",
+      "Commander Tool Boy",
+      "Super-Size McShizzle"
+    ],
     "character_type": "demigod",
     "species": "demigod",
     "gender": "male",
@@ -3261,14 +3385,61 @@
     "greek_or_roman": "greek",
     "age_first_appearance": 15,
     "description": "Greek demigod and named member of the Seven in the Heroes of Olympus series.",
-    "lore_notes": "Minimal Heroes of Olympus stub seeded to resolve The Prophecy of the Seven subject; detailed profile and book links are outside the V1 seed scope.",
-    "mortal_parent_name": "Esperanza Valdez"
+    "lore_notes": "Son of Hephaestus and mortal Esperanza Valdez. Raised in foster care after his mother's death.",
+    "mortal_parent_name": "Esperanza Valdez",
+    "empathy_link_slug": null,
+    "cabin_number": 9,
+    "affiliation": [
+      "camp_half_blood"
+    ],
+    "fatal_flaw": "alienation and feeling like an outsider",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": true,
+    "appearance": {
+      "hair_color": "black",
+      "hair_description": "curly dark hair",
+      "eye_color": "dark brown",
+      "build": "scrawny",
+      "height": "short",
+      "notable_features": [
+        "elfish facial features",
+        "mischievous smile",
+        "grease-stained hands"
+      ]
+    },
+    "personality_traits": [
+      "inventive",
+      "humorous",
+      "resourceful",
+      "self-reliant"
+    ],
+    "special_states": [
+      "Possessed by an eidolon in The Mark of Athena.",
+      "Died in sky explosion and resurrected via Physician's Cure in The Blood of Olympus."
+    ],
+    "quote": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
   },
   {
     "name": "Frank Zhang",
     "expected_slug": "frank-zhang",
     "wiki_url": "https://riordan.fandom.com/wiki/Frank_Zhang",
-    "aliases": [],
+    "aliases": [
+      "Frazel",
+      "Praetor of the Twelfth Legion"
+    ],
     "character_type": "demigod",
     "species": "demigod",
     "gender": "male",
@@ -3276,14 +3447,59 @@
     "greek_or_roman": "roman",
     "age_first_appearance": 16,
     "description": "Roman demigod and named member of the Seven in the Heroes of Olympus series.",
-    "lore_notes": "Minimal Heroes of Olympus stub seeded to resolve The Prophecy of the Seven subject; detailed profile and book links are outside the V1 seed scope. Mars is represented by the existing Ares God record.",
-    "mortal_parent_name": "Emily Zhang"
+    "lore_notes": "Son of Mars and mortal army officer Emily Zhang. Inherited ancestral shapeshifting from Poseidon's line.",
+    "mortal_parent_name": "Emily Zhang",
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [
+      "camp_jupiter"
+    ],
+    "fatal_flaw": "self-doubt and fear regarding his burning life stick",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "black",
+      "hair_description": "short military buzzcut",
+      "eye_color": "dark brown",
+      "build": "broad-shouldered and stocky",
+      "height": "tall",
+      "notable_features": [
+        "baby-faced initially",
+        "grew taller and muscular after receiving Blessing of Mars"
+      ]
+    },
+    "personality_traits": [
+      "loyal",
+      "tactical",
+      "modest",
+      "brave"
+    ],
+    "special_states": [
+      "Received Blessing of Mars in Venice during The House of Hades.",
+      "Life tethered to a charred piece of firewood."
+    ],
+    "quote": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
   },
   {
     "name": "Hazel Levesque",
     "expected_slug": "hazel-levesque",
     "wiki_url": "https://riordan.fandom.com/wiki/Hazel_Levesque",
-    "aliases": [],
+    "aliases": [
+      "Daughter of Pluto"
+    ],
     "character_type": "demigod",
     "species": "demigod",
     "gender": "female",
@@ -3292,8 +3508,49 @@
     "age_first_appearance": 13,
     "is_big_three_child": true,
     "description": "Roman demigod and named member of the Seven in the Heroes of Olympus series.",
-    "lore_notes": "Minimal Heroes of Olympus stub seeded to resolve The Prophecy of the Seven subject; detailed profile and book links are outside the V1 seed scope. Pluto is represented by the existing Hades God record.",
-    "mortal_parent_name": "Marie Levesque"
+    "lore_notes": "Daughter of Pluto and Marie Levesque. Originally died in Alaska in 1942 delaying Gaea.",
+    "mortal_parent_name": "Marie Levesque",
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [
+      "camp_jupiter"
+    ],
+    "fatal_flaw": "guilt over past actions and willingness to sacrifice herself",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "cinnamon brown",
+      "hair_description": "long shoulder-length curly hair",
+      "eye_color": "gold",
+      "build": "slender",
+      "height": "petite",
+      "notable_features": [
+        "striking gold eyes like melted metal"
+      ]
+    },
+    "personality_traits": [
+      "compassionate",
+      "determined",
+      "resilient",
+      "protective"
+    ],
+    "special_states": [
+      "Died in 1942 and was resurrected from Asphodel by Nico di Angelo before The Son of Neptune.",
+      "Suffered memory blackouts in The Son of Neptune."
+    ],
+    "quote": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
   },
   {
     "name": "Blackjack",
@@ -3305,7 +3562,10 @@
     "status": "alive",
     "greek_or_roman": "greek",
     "is_demigod": false,
-    "description": "Percy's loyal black Pegasus, able to communicate telepathically with Poseidon's children."
+    "description": "Percy's loyal black Pegasus, able to communicate telepathically with Poseidon's children.",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ]
   },
   {
     "name": "Guido",
@@ -3341,7 +3601,13 @@
     "status": "alive",
     "greek_or_roman": "greek",
     "is_demigod": false,
-    "description": "A satyr and protector of demigods."
+    "description": "A satyr and protector of demigods.",
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
   },
   {
     "name": "Mrs. O'Leary",
@@ -3353,7 +3619,11 @@
     "status": "alive",
     "greek_or_roman": "greek",
     "is_demigod": false,
-    "description": "A friendly hellhound who becomes a companion of Percy Jackson and Camp Half-Blood."
+    "description": "A friendly hellhound who becomes a companion of Percy Jackson and Camp Half-Blood.",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
+    ]
   },
   {
     "name": "King Acrisius",
@@ -3765,5 +4035,80 @@
     "books_appeared_in_slugs": [
       "the-sea-of-monsters"
     ]
+  },
+  {
+    "name": "Reyna Avila Ramírez-Arellano",
+    "expected_slug": "reyna-avila-ramirez-arellano",
+    "wiki_url": null,
+    "aliases": [
+      "Praetor of the Twelfth Legion",
+      "Daughter of Bellona"
+    ],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "female",
+    "status": "alive",
+    "greek_or_roman": "roman",
+    "age_first_appearance": 16,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [
+      "camp_jupiter"
+    ],
+    "fatal_flaw": "reluctance to rely on others and bearing burdens alone",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "black",
+      "hair_description": "glossy black hair in a long single braid",
+      "eye_color": "dark brown",
+      "build": "athletic and regal",
+      "height": "tall",
+      "notable_features": [
+        "piercing gaze",
+        "purple praetor cloak",
+        "SPQR tattoo with crossed sword and torch"
+      ]
+    },
+    "personality_traits": [
+      "disciplined",
+      "regal",
+      "resilient",
+      "loyal"
+    ],
+    "special_states": [],
+    "quote": null,
+    "description": "A Roman demigod daughter of Bellona and Praetor of Camp Jupiter who leads the transport of the Athena Parthenos to Camp Half-Blood.",
+    "lore_notes": "Daughter of Bellona and Julian Ramírez-Arellano. Younger sister of Amazon Queen Hylla.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ],
+    "mortal_parent_name": "Julian Ramírez-Arellano"
+  },
+  {
+    "name": "Hylla Ramírez-Arellano",
+    "expected_slug": "hylla-ramirez-arellano",
+    "wiki_url": null,
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "female",
+    "greek_or_roman": "roman",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
+    ],
+    "affiliation": [],
+    "status": "unknown"
   }
 ]
