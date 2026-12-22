@@ -211,5 +211,65 @@
     "book_type": "novel",
     "parent_collection_slug": null,
     "camp_bead_description": null
+  },
+  {
+    "title": "The Demigod Diaries",
+    "expected_slug": "the-demigod-diaries",
+    "wiki_url": null,
+    "series": "companion",
+    "book_number": 8,
+    "published_date": "2012-08-14",
+    "short_description": "A collection of four demigod adventures featuring Luke Castellan, Percy Jackson, Leo Valdez, and Alabaster Torrington.",
+    "book_type": "short_story_collection",
+    "parent_collection_slug": null,
+    "camp_bead_description": null
+  },
+  {
+    "title": "The Diary of Luke Castellan",
+    "expected_slug": "the-diary-of-luke-castellan",
+    "wiki_url": null,
+    "series": "companion",
+    "book_number": 9,
+    "published_date": "2012-08-14",
+    "short_description": "Luke Castellan and Thalia Grace enter a house of horrors in Richmond, encounter demigod Halcyon Green, and rescue young Annabeth Chase.",
+    "book_type": "short_story",
+    "parent_collection_slug": "the-demigod-diaries",
+    "camp_bead_description": null
+  },
+  {
+    "title": "Percy Jackson and the Staff of Hermes",
+    "expected_slug": "percy-jackson-and-the-staff-of-hermes",
+    "wiki_url": null,
+    "series": "companion",
+    "book_number": 10,
+    "published_date": "2012-08-14",
+    "short_description": "Percy Jackson and Annabeth Chase are tasked by Hermes with retrieving his stolen caduceus from the giant Cacus in Brooklyn.",
+    "book_type": "short_story",
+    "parent_collection_slug": "the-demigod-diaries",
+    "camp_bead_description": null
+  },
+  {
+    "title": "Leo Valdez and the Quest for Buford",
+    "expected_slug": "leo-valdez-and-the-quest-for-buford",
+    "wiki_url": null,
+    "series": "companion",
+    "book_number": 11,
+    "published_date": "2012-08-14",
+    "short_description": "Leo Valdez, Jason Grace, and Piper McLean search the Camp Half-Blood woods for Leo's walking lab table while avoiding hostile Maenads.",
+    "book_type": "short_story",
+    "parent_collection_slug": "the-demigod-diaries",
+    "camp_bead_description": null
+  },
+  {
+    "title": "Son of Magic",
+    "expected_slug": "son-of-magic",
+    "wiki_url": null,
+    "series": "companion",
+    "book_number": 12,
+    "published_date": "2012-08-14",
+    "short_description": "Exiled Titan-army demigod Alabaster Torrington and mortal author Dr. Howard Claymore face the immortal monster Lamia.",
+    "book_type": "short_story",
+    "parent_collection_slug": "the-demigod-diaries",
+    "camp_bead_description": null
   }
 ]

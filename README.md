@@ -270,11 +270,11 @@ See the [complete endpoint reference](API.md#7-api-endpoints-v1),
 
 The **Version 1 (V1) source scope** covers the five original *Percy Jackson and
 the Olympians* novels and the companion works below, supplemented by secondary
-reference data. [`data/books.json`](data/books.json) contains **17 book records**:
-the collection *The Demigod Files* and its three individual stories are recorded
-separately, alongside the five *Heroes of Olympus* novels. HOO lore is partial
-and is being added in phases. This is not a count of 17 independently published
-books.
+reference data. [`data/books.json`](data/books.json) contains **22 book records**:
+the companion collections *The Demigod Files* and *The Demigod Diaries* and their
+seven individual stories are recorded separately, alongside the five *Heroes of
+Olympus* novels. HOO lore is partial and is being added in phases. This is not a
+count of 22 independently published books.
 
 The version column identifies the dataset scope in which a source is included;
 it is not a claim of exhaustive coverage or a published release tag. Extend this

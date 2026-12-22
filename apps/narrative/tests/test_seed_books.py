@@ -10,10 +10,21 @@ class SeedBooksCommandTests(TestCase):
     def test_seed_creates_canonical_books_and_collection_links(self):
         call_command('seed_books', stdout=StringIO())
 
-        self.assertEqual(Book.objects.count(), 17)
+        self.assertEqual(Book.objects.count(), 22)
         collection = Book.objects.get(slug='the-demigod-files')
         self.assertEqual(collection.book_type, 'short_story_collection')
         self.assertEqual(collection.included_stories.count(), 3)
+        diaries = Book.objects.get(slug='the-demigod-diaries')
+        self.assertEqual(diaries.included_stories.count(), 4)
+        self.assertEqual(
+            set(diaries.included_stories.values_list('slug', flat=True)),
+            {
+                'the-diary-of-luke-castellan',
+                'percy-jackson-and-the-staff-of-hermes',
+                'leo-valdez-and-the-quest-for-buford',
+                'son-of-magic',
+            },
+        )
 
         sword = Book.objects.get(slug='percy-jackson-and-the-sword-of-hades')
         self.assertEqual(sword.parent_collection, collection)
@@ -64,8 +75,12 @@ class SeedBooksCommandTests(TestCase):
         call_command('seed_books', stdout=StringIO())
         call_command('seed_books', stdout=StringIO())
 
-        self.assertEqual(Book.objects.count(), 17)
+        self.assertEqual(Book.objects.count(), 22)
         self.assertEqual(
             Book.objects.filter(parent_collection__slug='the-demigod-files').count(),
             3,
+        )
+        self.assertEqual(
+            Book.objects.filter(parent_collection__slug='the-demigod-diaries').count(),
+            4,
         )

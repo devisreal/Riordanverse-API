@@ -424,5 +424,29 @@
       "percy-jacksons-greek-heroes"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/The_Marathonian_Bull"
+  },
+  {
+    "name": "Leucrotae",
+    "expected_slug": "leucrotae",
+    "wiki_url": null,
+    "description": "A pack of ravenous badger-wolf hybrids with bone-plated jaws that mimic human speech to lure demigods into traps.",
+    "first_appearance_book_slug": "the-diary-of-luke-castellan",
+    "books_appeared_in_slugs": [
+      "the-diary-of-luke-castellan"
+    ],
+    "abilities": [],
+    "weaknesses": []
+  },
+  {
+    "name": "Maenads",
+    "expected_slug": "maenads",
+    "wiki_url": null,
+    "description": "Wild, frenzied female followers of Dionysus who roam in packs and attack anyone insulting or resisting their god.",
+    "first_appearance_book_slug": "leo-valdez-and-the-quest-for-buford",
+    "books_appeared_in_slugs": [
+      "leo-valdez-and-the-quest-for-buford"
+    ],
+    "abilities": [],
+    "weaknesses": []
   }
 ]
