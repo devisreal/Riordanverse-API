@@ -718,6 +718,10 @@
       {
         "type": "character",
         "slug": "hylla-ramirez-arellano"
+      },
+      {
+        "type": "character",
+        "slug": "octavian"
       }
     ],
     "antagonists": [
@@ -1007,12 +1011,20 @@
       {
         "type": "character",
         "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "octavian"
       }
     ],
     "antagonists": [
       {
         "type": "god",
         "slug": "gaea"
+      },
+      {
+        "type": "character",
+        "slug": "octavian"
       }
     ]
   },

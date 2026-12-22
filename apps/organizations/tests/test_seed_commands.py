@@ -46,14 +46,22 @@ class SeedOrganizationsCommandTests(TestCase):
         self.assertEqual(cabin_eight.head_counselor.slug, 'zoe-nightshade')
 
     def test_seed_factions_resolves_all_typed_members(self):
-        self.assertEqual(Faction.objects.count(), 8)
+        self.assertEqual(Faction.objects.count(), 11)
         self.assertEqual(Faction.objects.filter(wiki_url__isnull=False).count(), 5)
         self.assertEqual(
             Faction.objects.get(slug='titan-army').wiki_url,
             'https://riordan.fandom.com/wiki/Titan_Army',
         )
-        self.assertEqual(FactionMember.objects.count(), 58)
+        self.assertEqual(FactionMember.objects.count(), 73)
         self.assertNotIn('[WARN]', self.faction_output.getvalue())
+
+        camp_jupiter = Faction.objects.get(slug='camp-jupiter')
+        self.assertEqual(camp_jupiter.leader_character.slug, 'reyna-avila-ramirez-arellano')
+        self.assertTrue(
+            camp_jupiter.member_records.filter(member_character__slug='octavian').exists()
+        )
+        legion = Faction.objects.get(slug='twelfth-legion')
+        self.assertEqual(legion.leader_character.slug, 'reyna-avila-ramirez-arellano')
 
         council = Faction.objects.get(slug='olympian-council')
         self.assertEqual(council.member_records.filter(member_god__isnull=False).count(), 12)
@@ -105,5 +113,5 @@ class SeedOrganizationsCommandTests(TestCase):
         call_command('seed_cabins', stdout=StringIO())
         call_command('seed_factions', stdout=StringIO())
         self.assertEqual(Cabin.objects.count(), 20)
-        self.assertEqual(Faction.objects.count(), 8)
-        self.assertEqual(FactionMember.objects.count(), 58)
+        self.assertEqual(Faction.objects.count(), 11)
+        self.assertEqual(FactionMember.objects.count(), 73)

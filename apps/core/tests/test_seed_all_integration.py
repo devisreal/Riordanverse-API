@@ -48,6 +48,38 @@ class SeedAllIntegrationTests(TestCase):
         first_output = StringIO()
         call_command('seed_all', stdout=first_output, stderr=first_output)
         self.assertNotIn('[WARN]', first_output.getvalue())
+        from apps.characters.models import Character
+        from apps.divinities.models import DivineRelationship, God
+        from apps.items.models import Weapon
+        from apps.narrative.models import Book
+        from apps.organizations.models import Faction
+
+        octavian = Character.objects.get(slug='octavian')
+        self.assertEqual(octavian.character_type, 'legacy')
+        self.assertFalse(
+            DivineRelationship.objects.filter(
+                relationship_type='parent_of', to_character=octavian
+            ).exists()
+        )
+        for slug in ('lupa', 'terminus'):
+            self.assertTrue(God.objects.get(slug=slug).roman_only)
+        self.assertEqual(
+            Faction.objects.get(slug='camp-jupiter').leader_character.slug,
+            'reyna-avila-ramirez-arellano',
+        )
+        self.assertEqual(
+            Faction.objects.get(slug='twelfth-legion').leader_character.slug,
+            'reyna-avila-ramirez-arellano',
+        )
+        self.assertIn(
+            'octavian',
+            Faction.objects.get(slug='camp-jupiter').members.values_list('slug', flat=True),
+        )
+        self.assertEqual(
+            Weapon.objects.get(slug='ivlivs').owner_primary_character.slug, 'jason-grace'
+        )
+        blood_of_olympus = Book.objects.get(slug='the-blood-of-olympus')
+        self.assertTrue(blood_of_olympus.antagonist_records.filter(character=octavian).exists())
         framework_apps = {'admin', 'auth', 'contenttypes', 'sessions'}
         populated_model_labels = {
             model._meta.label

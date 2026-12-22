@@ -4190,5 +4190,180 @@
       "leo-valdez-and-the-quest-for-buford"
     ],
     "mortal_parent_name": null
+  },
+  {
+    "name": "Octavian",
+    "expected_slug": "octavian",
+    "wiki_url": null,
+    "aliases": [
+      "Augur of Camp Jupiter",
+      "Centurion of the First Cohort"
+    ],
+    "character_type": "legacy",
+    "species": "demigod",
+    "gender": "male",
+    "status": "deceased",
+    "greek_or_roman": "roman",
+    "age_first_appearance": 18,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [
+      "camp_jupiter"
+    ],
+    "fatal_flaw": "hubris and ruthless ambition for power",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "blond",
+      "hair_description": "shaggy blond hair",
+      "eye_color": "blue",
+      "build": "skinny",
+      "height": "tall",
+      "notable_features": [
+        "pale skin",
+        "manic gaze",
+        "always carrying a sacrificial dagger and stuffed animals"
+      ]
+    },
+    "personality_traits": [
+      "ambitious",
+      "ruthless",
+      "cunning",
+      "fanatical",
+      "arrogant"
+    ],
+    "special_states": [
+      "Fired himself tangled in an Imperial Gold onager catapult payload into Gaea, perishing in the sky explosion in The Blood of Olympus."
+    ],
+    "quote": null,
+    "description": "A Roman legacy of Apollo and Augur of Camp Jupiter who leads the First Cohort and instigates war against Camp Half-Blood.",
+    "lore_notes": "Legacy of Apollo seven generations down who interprets divine auguries by cutting open stuffed animals.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-blood-of-olympus"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Dakota",
+    "expected_slug": "dakota",
+    "wiki_url": null,
+    "aliases": [
+      "Centurion of the Fifth Cohort",
+      "Son of Bacchus"
+    ],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "male",
+    "status": "alive",
+    "greek_or_roman": "roman",
+    "age_first_appearance": 17,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [
+      "camp_jupiter"
+    ],
+    "fatal_flaw": "excessive easygoing nature and addiction to sugary drinks",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "black",
+      "hair_description": "curly dark hair",
+      "eye_color": "brown",
+      "build": "stocky",
+      "height": "average",
+      "notable_features": [
+        "red Kool-Aid stained lips and tongue"
+      ]
+    },
+    "personality_traits": [
+      "friendly",
+      "easygoing",
+      "loyal",
+      "welcoming"
+    ],
+    "special_states": [],
+    "quote": null,
+    "description": "A Roman demigod son of Bacchus and senior Centurion of the Fifth Cohort known for his red Kool-Aid stain and loyalty to his friends.",
+    "lore_notes": "Son of Bacchus who drinks hyper-sweetened Kool-Aid incessantly, staining his lips red.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-blood-of-olympus"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Gwendolyn",
+    "expected_slug": "gwen",
+    "wiki_url": null,
+    "aliases": [
+      "Gwen",
+      "Centurion of the Fifth Cohort"
+    ],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "female",
+    "status": "alive",
+    "greek_or_roman": "roman",
+    "age_first_appearance": 17,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [
+      "camp_jupiter"
+    ],
+    "fatal_flaw": "weariness of military conflict",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "blond",
+      "hair_description": "curly blond hair",
+      "eye_color": "brown",
+      "build": "slender",
+      "height": "average",
+      "notable_features": [
+        "gentle expression",
+        "healed chest wound mark from pilum strike"
+      ]
+    },
+    "personality_traits": [
+      "kind",
+      "sensible",
+      "weary",
+      "protective"
+    ],
+    "special_states": [
+      "Killed during war games by Octavian with a pilum and miraculously revived due to Thanatos being captive in The Son of Neptune."
+    ],
+    "quote": null,
+    "description": "A Roman demigod daughter of Ceres and former senior Centurion of the Fifth Cohort who retired to study in New Rome.",
+    "lore_notes": "Daughter of Ceres who served ten years in the Fifth Cohort. Resurrected when Thanatos was trapped, after which she retired as centurion.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena"
+    ],
+    "mortal_parent_name": null
   }
 ]

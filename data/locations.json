@@ -719,5 +719,233 @@
     "earlier_mention_book_slug": null,
     "location_order": 160,
     "description": "A vast desert junkyard where the gods discard ancient artifacts, magical scrap, and prototype automatons like Talos. Taking any item without permission awakens lethal guardians."
+  },
+  {
+    "name": "Camp Jupiter",
+    "expected_slug": "camp-jupiter",
+    "wiki_url": null,
+    "location_type": "camp",
+    "real_world_location": "Oakland Hills, California (San Francisco Bay Area)",
+    "mythological_significance": "Training ground and military sanctuary for Roman demigods and legacies, founded under the patronage of Lupa and the Roman gods.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Arrival of amnesiac Percy Jackson",
+      "War games of the Fifth Cohort",
+      "Defeat of Polybotes and his giant army",
+      "Siege by Octavian and Roman legionnaires",
+      "Final battle against Gaea's forces"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": "reyna-avila-ramirez-arellano",
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "first_appearance_locator": "Chapter 2, Percy POV",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-blood-of-olympus"
+    ],
+    "earlier_mention_book_slug": "the-lost-hero",
+    "description": "The secret Roman demigod training camp located in the hills near San Francisco, featuring military barracks, a parade ground, fortifications, and protective magical boundaries.",
+    "location_order": 280
+  },
+  {
+    "name": "New Rome",
+    "expected_slug": "new-rome",
+    "wiki_url": null,
+    "location_type": "mortal_city",
+    "real_world_location": "Valley behind Camp Jupiter, Oakland Hills, California",
+    "mythological_significance": "Safe haven and civilian city where retired Roman demigods and legacies can study at university, raise families, and live peaceful lives.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Percy's tour with Hazel and Frank",
+      "Feast of welcoming for the Argo II crew",
+      "Eidolon attack causing accidental bombardment",
+      "Peace celebration after Gaea's defeat"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "first_appearance_locator": "Chapter 3, Hazel POV",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-blood-of-olympus"
+    ],
+    "earlier_mention_book_slug": "the-lost-hero",
+    "description": "A Roman demigod city featuring a forum, colosseum, senate house, public baths, and residential neighborhoods nestled in a protected valley.",
+    "location_order": 290
+  },
+  {
+    "name": "The Wolf House",
+    "expected_slug": "the-wolf-house",
+    "wiki_url": null,
+    "location_type": "forest",
+    "real_world_location": "Jack London State Historic Park, Sonoma Valley, California",
+    "mythological_significance": "Sanctuary of Lupa and her wolf pack where all Roman demigods are tested and trained before joining Camp Jupiter.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Testing of Jason, Percy, and other Roman demigods by Lupa",
+      "Imprisonment of Hera in an earthen cage by Porphyrion and Khione",
+      "Climactic battle of The Lost Hero rescuing Hera"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "first_appearance_locator": "Chapter 46, Jason POV",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "The stone ruins of an uncompleted mansion in Sonoma Valley, serving as Lupa's sacred pack headquarters and the gateway to Roman demigod life.",
+    "location_order": 300
+  },
+  {
+    "name": "The Little Tiber",
+    "expected_slug": "the-little-tiber",
+    "wiki_url": null,
+    "location_type": "sea",
+    "real_world_location": "Stream bounding Camp Jupiter, Oakland Hills, California",
+    "mythological_significance": "Sacred river marking the Pomerian boundary of Camp Jupiter; cleanses foreign curses and requires permission or purified blood to cross.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Percy carrying Juno across the river while pursued by gorgons",
+      "Argo II crossing river boundary into New Rome",
+      "Defense perimeter against Gaea's forces"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "first_appearance_locator": "Chapter 2, Percy POV",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-blood-of-olympus"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "A swift-flowing river that encircles Camp Jupiter and New Rome, blessed with protective magic against non-Roman threats.",
+    "location_order": 310
+  },
+  {
+    "name": "The Caldecott Tunnel",
+    "expected_slug": "the-caldecott-tunnel",
+    "wiki_url": null,
+    "location_type": "crossroads",
+    "real_world_location": "Highway tunnel under the Berkeley Hills connecting Oakland and Orinda, California",
+    "mythological_significance": "Mortal highway tunnel whose secret maintenance doors lead into the magical valley of Camp Jupiter.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Percy's desperate escape from Stheno and Euryale into Camp Jupiter",
+      "Guarded by Frank Zhang and Hazel Levesque on sentry duty"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "first_appearance_locator": "Chapter 1, Percy POV",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "A heavily trafficked highway tunnel containing concealed maintenance doors leading into the defensive perimeter of Camp Jupiter.",
+    "location_order": 320
+  },
+  {
+    "name": "Field of Mars",
+    "expected_slug": "field-of-mars",
+    "wiki_url": null,
+    "location_type": "camp",
+    "real_world_location": "Open plain within Camp Jupiter, Oakland Hills, California",
+    "mythological_significance": "Training field dedicated to Mars where the legion conducts war games, siege practice, and military battles.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Fifth Cohort's victorious war games siege led by Percy and Frank",
+      "Manifestation of Mars Ultor claiming Frank Zhang",
+      "Climactic battle against Polybotes and his army"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "first_appearance_locator": "Chapter 9, Hazel POV",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "A vast plain containing mock fortifications, trenches, and siege towers used for Roman military exercises.",
+    "location_order": 330
+  },
+  {
+    "name": "Principia",
+    "expected_slug": "principia",
+    "wiki_url": null,
+    "location_type": "hotel_or_building",
+    "real_world_location": "Headquarters building at the center of Camp Jupiter, California",
+    "mythological_significance": "Administrative and military command center of the Twelfth Legion Fulminata housing the praetors' offices and legion banners.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Reyna's interrogation of amnesiac Percy Jackson",
+      "War councils planning the Alaska quest",
+      "Meeting of Greek and Roman leaders before the Argo II attack"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": "reyna-avila-ramirez-arellano",
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "first_appearance_locator": "Chapter 3, Percy POV",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "The headquarters building of Camp Jupiter adorned with purple drapes, military trophies, and the official desks of the two praetors.",
+    "location_order": 340
+  },
+  {
+    "name": "Temple Hill",
+    "expected_slug": "temple-hill",
+    "wiki_url": null,
+    "location_type": "camp",
+    "real_world_location": "Hill overlooking Camp Jupiter and New Rome, California",
+    "mythological_significance": "Sacred hill featuring shrines and temples to the Roman deities, including Jupiter Optimus Maximus, Mars Ultor, and Bellona.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Octavian reading animal guts for auguries",
+      "Percy's visit to the temple of Mars",
+      "Octavian preparing the onager catapult in The Blood of Olympus"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "first_appearance_locator": "Chapter 6, Hazel POV",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "A high hill dotted with marble temples, altars, and statues dedicated to the Roman pantheon overlooking the legion's camp.",
+    "location_order": 350
   }
 ]

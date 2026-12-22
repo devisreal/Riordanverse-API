@@ -25,6 +25,23 @@ class WeaponListViewTests(BaseAPITestCase):
         response = self.client.get(reverse('weapon-detail', kwargs={'slug': 'riptide'}))
         self.assertEqual(response.status_code, 200)
 
+    def test_ivlivs_detail_returns_its_owner(self):
+        jason = make_character(name='Jason Grace')
+        ivlivs = make_weapon(
+            name='Ivlivs',
+            weapon_type='sword',
+            material='imperial_gold',
+            owner_primary_character=jason,
+        )
+
+        response = self.client.get(reverse('weapon-detail', kwargs={'slug': ivlivs.slug}))
+
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(
+            response.data['owner_primary'],
+            {'type': 'character', 'slug': 'jason-grace', 'name': 'Jason Grace'},
+        )
+
     def test_detail_returns_404_for_unknown(self):
         response = self.client.get(reverse('weapon-detail', kwargs={'slug': 'no-weapon'}))
         self.assertEqual(response.status_code, 404)

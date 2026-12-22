@@ -85,6 +85,19 @@ class FactionViewTests(BaseAPITestCase):
         response = self.client.get(reverse('faction-detail', kwargs={'slug': self.faction.slug}))
         self.assertEqual(response.status_code, 200)
 
+    def test_camp_jupiter_detail_lists_octavian_as_member(self):
+        octavian = make_character(name='Octavian')
+        camp_jupiter = make_faction(name='Camp Jupiter', alignment='olympian')
+        camp_jupiter.members.add(octavian)
+
+        response = self.client.get(reverse('faction-detail', kwargs={'slug': camp_jupiter.slug}))
+
+        self.assertEqual(response.status_code, 200)
+        self.assertIn(
+            {'type': 'character', 'slug': 'octavian', 'name': 'Octavian'},
+            response.data['members'],
+        )
+
     def test_detail_returns_404_for_unknown_slug(self):
         response = self.client.get(reverse('faction-detail', kwargs={'slug': 'nobody-here'}))
         self.assertEqual(response.status_code, 404)

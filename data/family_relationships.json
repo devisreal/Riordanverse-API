@@ -2742,5 +2742,19 @@
     "to_type": "monster",
     "to_slug": "lamia",
     "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "dionysus",
+    "to_type": "character",
+    "to_slug": "dakota",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "demeter",
+    "to_type": "character",
+    "to_slug": "gwen",
+    "relationship_type": "parent_of"
   }
 ]
