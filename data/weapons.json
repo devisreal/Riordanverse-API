@@ -1709,5 +1709,222 @@
       "the-last-olympian"
     ],
     "description": "The staff of Dionysus, wrapped in ivy vines and topped with a giant pinecone, used to induce madness and sprout vines."
+  },
+  {
+    "name": "Ivlivs",
+    "expected_slug": "ivlivs",
+    "wiki_url": "https://riordan.fandom.com/wiki/Ivlivs",
+    "true_name": "Ivlivs",
+    "weapon_type": "sword",
+    "material": "imperial_gold",
+    "form": [
+      "coin",
+      "gladius",
+      "lance"
+    ],
+    "abilities": [
+      "transforms on coin flip",
+      "conducts lightning",
+      "slashes and pierces monsters"
+    ],
+    "transforms": true,
+    "transform_trigger": "Flipping the coin: heads produces a golden gladius, tails produces an Imperial Gold lance.",
+    "passes_through_mortals": true,
+    "owner_history": [
+      "jason-grace"
+    ],
+    "forged_by_notes": "Ancient Roman weapon forged for demigods of Jupiter.",
+    "origin_story": "Granted to Jason Grace during his training at Camp Jupiter.",
+    "description": "Jason Grace's signature Imperial Gold coin that transforms into a sword or a lance when flipped, destroyed during battle against Enceladus in The Lost Hero.",
+    "owner_primary_character_slug": "jason-grace",
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ]
+  },
+  {
+    "name": "Juno's Gladius",
+    "expected_slug": "junos-gladius",
+    "wiki_url": "https://riordan.fandom.com/wiki/Juno%27s_Gladius",
+    "true_name": null,
+    "weapon_type": "sword",
+    "material": "imperial_gold",
+    "form": [
+      "gladius"
+    ],
+    "abilities": [
+      "deflects attacks",
+      "conducts lightning",
+      "slashes monsters"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": true,
+    "owner_history": [
+      "jason-grace"
+    ],
+    "forged_by_notes": null,
+    "origin_story": "Gifted to Jason Grace by Juno after Ivlivs was destroyed.",
+    "description": "Jason Grace's replacement Imperial Gold gladius used throughout the remaining quest of the Seven.",
+    "owner_primary_character_slug": "jason-grace",
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
+  },
+  {
+    "name": "Reyna's Dagger",
+    "expected_slug": "reynas-dagger",
+    "wiki_url": "https://riordan.fandom.com/wiki/Reyna%27s_dagger",
+    "true_name": null,
+    "weapon_type": "dagger",
+    "material": "imperial_gold",
+    "form": [
+      "dagger"
+    ],
+    "abilities": [
+      "destroys monsters"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": true,
+    "owner_history": [
+      "reyna-avila-ramirez-arellano"
+    ],
+    "forged_by_notes": null,
+    "origin_story": null,
+    "description": "Reyna's Imperial Gold dagger.",
+    "owner_primary_character_slug": "reyna-avila-ramirez-arellano",
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
+  },
+  {
+    "name": "Hazel's Spatha",
+    "expected_slug": "hazels-spatha",
+    "wiki_url": "https://riordan.fandom.com/wiki/Hazel%27s_Spatha",
+    "true_name": null,
+    "weapon_type": "sword",
+    "material": "imperial_gold",
+    "form": [
+      "spatha",
+      "cavalry sword"
+    ],
+    "abilities": [
+      "extended reach for mounted combat",
+      "slashes monsters"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": true,
+    "owner_history": [
+      "hazel-levesque"
+    ],
+    "forged_by_notes": "Standard Roman cavalry sword forged from Imperial Gold.",
+    "origin_story": null,
+    "description": "A long, double-edged Imperial Gold cavalry sword ideal for horseback combat atop Arion.",
+    "owner_primary_character_slug": "hazel-levesque",
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
+  },
+  {
+    "name": "Frank's Spear",
+    "expected_slug": "franks-spear",
+    "wiki_url": "https://riordan.fandom.com/wiki/Frank%27s_Spear",
+    "true_name": null,
+    "weapon_type": "spear",
+    "material": "imperial_gold",
+    "form": [
+      "spear",
+      "dragon tooth"
+    ],
+    "abilities": [
+      "summons skeletal warrior (spartus)",
+      "limited charges",
+      "pierces monsters"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": true,
+    "owner_history": [
+      "ares",
+      "frank-zhang"
+    ],
+    "forged_by_notes": null,
+    "origin_story": "Granted by Mars Ultor to Frank Zhang after claiming him as his son at Camp Jupiter.",
+    "description": "A heavy Imperial Gold spear topped with a dragon tooth that summons an skeletal undead legionnaire when planted in the earth.",
+    "owner_primary_character_slug": "frank-zhang",
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-house-of-hades"
+    ]
+  },
+  {
+    "name": "Frank's Bow",
+    "expected_slug": "franks-bow",
+    "wiki_url": null,
+    "true_name": null,
+    "weapon_type": "bow",
+    "material": "composite",
+    "form": [
+      "bow"
+    ],
+    "abilities": [
+      "high precision archery",
+      "launches specialized arrows"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": false,
+    "owner_history": [
+      "frank-zhang"
+    ],
+    "forged_by_notes": null,
+    "origin_story": null,
+    "description": "Frank Zhang's primary weapon, a durable composite bow used for long-range tactical marksmanship.",
+    "owner_primary_character_slug": "frank-zhang",
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
   }
 ]

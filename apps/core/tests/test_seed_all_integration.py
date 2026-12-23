@@ -48,6 +48,68 @@ class SeedAllIntegrationTests(TestCase):
         first_output = StringIO()
         call_command('seed_all', stdout=first_output, stderr=first_output)
         self.assertNotIn('[WARN]', first_output.getvalue())
+        from apps.characters.models import Character
+        from apps.divinities.models import DivineRelationship, God
+        from apps.items.models import Weapon
+        from apps.narrative.models import Book
+        from apps.organizations.models import Faction
+
+        octavian = Character.objects.get(slug='octavian')
+        self.assertEqual(octavian.character_type, 'legacy')
+        self.assertFalse(
+            DivineRelationship.objects.filter(
+                relationship_type='parent_of', to_character=octavian
+            ).exists()
+        )
+        for character_slug in ('octavian', 'dakota'):
+            books = Character.objects.get(slug=character_slug).books_appeared_in.values_list(
+                'slug', flat=True
+            )
+            self.assertIn('the-house-of-hades', books)
+        gwen = Character.objects.get(slug='gwen')
+        self.assertSetEqual(
+            set(gwen.books_appeared_in.values_list('slug', flat=True)), {'the-son-of-neptune'}
+        )
+        self.assertIn(
+            'the-blood-of-olympus',
+            God.objects.get(slug='terminus').books_appeared_in.values_list('slug', flat=True),
+        )
+        for slug in ('annabeth-chase', 'leo-valdez', 'piper-mclean'):
+            self.assertIn(
+                'the-son-of-neptune',
+                Character.objects.get(slug=slug).books_appeared_in.values_list('slug', flat=True),
+            )
+        buford_books = set(
+            Character.objects.get(slug='buford').books_appeared_in.values_list('slug', flat=True)
+        )
+        self.assertTrue(
+            {'the-mark-of-athena', 'the-house-of-hades', 'the-blood-of-olympus'} <= buford_books
+        )
+        hylla = Character.objects.get(slug='hylla-ramirez-arellano')
+        self.assertEqual(hylla.first_appearance_book.slug, 'the-sea-of-monsters')
+        self.assertIn('the-sea-of-monsters', hylla.books_appeared_in.values_list('slug', flat=True))
+        for slug in ('lupa', 'terminus'):
+            self.assertTrue(God.objects.get(slug=slug).roman_only)
+        self.assertEqual(
+            Faction.objects.get(slug='camp-jupiter').leader_character.slug,
+            'reyna-avila-ramirez-arellano',
+        )
+        self.assertEqual(
+            Faction.objects.get(slug='twelfth-legion').leader_character.slug,
+            'reyna-avila-ramirez-arellano',
+        )
+        self.assertIn(
+            'octavian',
+            Faction.objects.get(slug='camp-jupiter').members.values_list('slug', flat=True),
+        )
+        self.assertEqual(
+            Weapon.objects.get(slug='ivlivs').owner_primary_character.slug, 'jason-grace'
+        )
+        son_of_neptune = Book.objects.get(slug='the-son-of-neptune')
+        blood_of_olympus = Book.objects.get(slug='the-blood-of-olympus')
+        self.assertIn(octavian, son_of_neptune.main_characters.all())
+        self.assertIn(octavian, blood_of_olympus.main_characters.all())
+        self.assertTrue(blood_of_olympus.antagonist_records.filter(character=octavian).exists())
         framework_apps = {'admin', 'auth', 'contenttypes', 'sessions'}
         populated_model_labels = {
             model._meta.label

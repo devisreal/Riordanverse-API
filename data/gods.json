@@ -1812,5 +1812,125 @@
     "first_appearance_book_slug": null,
     "books_appeared_in_slugs": [],
     "weapon_slugs": []
+  },
+  {
+    "name": "Lupa",
+    "expected_slug": "lupa",
+    "wiki_url": "https://riordan.fandom.com/wiki/Lupa",
+    "roman_name": "Lupa",
+    "mythology": "roman",
+    "tier": "minor",
+    "affiliation": "independent",
+    "status": "immortal",
+    "domains": [
+      "wolves",
+      "roman demigod training",
+      "strength"
+    ],
+    "symbols": [
+      "she-wolf",
+      "red eyes"
+    ],
+    "sacred_animals": [
+      "wolf"
+    ],
+    "sacred_plants": [],
+    "sacred_items": [],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "not_applicable",
+    "greek_aspect_personality": null,
+    "roman_aspect_personality": "Stern, fierce, demanding absolute strength and discipline, showing love through tough survival trials.",
+    "roman_only": true,
+    "home": "The Wolf House, Sonoma, California",
+    "description": "The immortal Roman wolf goddess who trains young Roman demigods at the Wolf House before sending them to Camp Jupiter.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-son-of-neptune"
+    ],
+    "weapon_slugs": []
+  },
+  {
+    "name": "Terminus",
+    "expected_slug": "terminus",
+    "wiki_url": "https://riordan.fandom.com/wiki/Terminus",
+    "roman_name": "Terminus",
+    "mythology": "roman",
+    "tier": "minor",
+    "affiliation": "independent",
+    "status": "immortal",
+    "domains": [
+      "boundaries",
+      "city borders",
+      "rules"
+    ],
+    "symbols": [
+      "limbless marble statue",
+      "pomerian boundary marker"
+    ],
+    "sacred_animals": [],
+    "sacred_plants": [],
+    "sacred_items": [
+      "pomerian line boundary stones"
+    ],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "not_applicable",
+    "greek_aspect_personality": null,
+    "roman_aspect_personality": "Obsessively rule-bound, pedantic, strict about boundary enforcement and weapon prohibitions.",
+    "roman_only": true,
+    "home": "New Rome boundary (Little Tiber), California",
+    "description": "The Roman god of boundaries who manifests as a limbless marble bust guarding the entrance to New Rome.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-blood-of-olympus"
+    ],
+    "weapon_slugs": []
+  },
+  {
+    "name": "Thanatos",
+    "expected_slug": "thanatos",
+    "wiki_url": "https://riordan.fandom.com/wiki/Thanatos",
+    "roman_name": "Mors",
+    "mythology": "greek",
+    "tier": "chthonic",
+    "affiliation": "chthonic",
+    "status": "immortal",
+    "domains": [
+      "peaceful death",
+      "mortality",
+      "underworld reapings"
+    ],
+    "symbols": [
+      "inverted torch",
+      "scythe",
+      "black wings"
+    ],
+    "sacred_animals": [],
+    "sacred_plants": [
+      "asphodel"
+    ],
+    "sacred_items": [
+      "scythe"
+    ],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "not_applicable",
+    "greek_aspect_personality": "Calm, precise, dutiful, elegant, holding an absolute commitment to maintaining the natural order of mortality.",
+    "roman_aspect_personality": "As Mors, more grim, relentless, and unyielding.",
+    "roman_only": false,
+    "home": "The Underworld / Mount Hubbard, Alaska",
+    "description": "The god of peaceful death and lieutenant of Hades freed from golden chains by Frank Zhang in Alaska.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
+    ],
+    "weapon_slugs": []
   }
 ]

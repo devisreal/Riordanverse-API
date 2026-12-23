@@ -38,8 +38,8 @@ class DivinitySeedCommandTests(TestCase):
             outputs.append(output.getvalue())
 
         self.assertEqual(Book.objects.count(), 22)
-        self.assertEqual(God.objects.count(), 42)
-        self.assertEqual(God.objects.filter(wiki_url__isnull=False).count(), 40)
+        self.assertEqual(God.objects.count(), 45)
+        self.assertEqual(God.objects.filter(wiki_url__isnull=False).count(), 43)
         self.assertEqual(
             God.objects.get(slug='tartarus').wiki_url,
             'https://riordan.fandom.com/wiki/Tartarus_(primordial)',
@@ -49,13 +49,44 @@ class DivinitySeedCommandTests(TestCase):
         self.assertEqual(Titan.objects.get(slug='atlas').display_order, 130)
         self.assertEqual(Titan.objects.get(slug='helios').display_order, 140)
         self.assertEqual(Titan.objects.get(slug='atlas').generation, 'elder_titan')
-        self.assertEqual(Weapon.objects.count(), 50)
+        self.assertEqual(Weapon.objects.count(), 56)
         self.assertEqual(
             Titan.objects.get(slug='kronos').wiki_url,
             'https://riordan.fandom.com/wiki/Kronos',
         )
-        self.assertEqual(DivineRelationship.objects.count(), 392)
-        self.assertEqual(Character.objects.count(), 102)
+        self.assertEqual(DivineRelationship.objects.count(), 393)
+        self.assertEqual(Character.objects.count(), 105)
+        lupa = God.objects.get(slug='lupa')
+        terminus = God.objects.get(slug='terminus')
+        self.assertTrue(lupa.roman_only)
+        self.assertTrue(terminus.roman_only)
+        self.assertEqual(lupa.affiliation, 'independent')
+        self.assertEqual(terminus.affiliation, 'independent')
+        self.assertEqual(God.objects.get(slug='thanatos').affiliation, 'chthonic')
+        octavian = Character.objects.get(slug='octavian')
+        self.assertEqual(octavian.character_type, 'legacy')
+        self.assertFalse(
+            DivineRelationship.objects.filter(
+                relationship_type='parent_of', to_character=octavian
+            ).exists()
+        )
+        self.assertEqual(
+            Weapon.objects.get(slug='ivlivs').owner_primary_character.slug, 'jason-grace'
+        )
+        reyna_dagger = Weapon.objects.get(slug='reynas-dagger')
+        self.assertEqual(reyna_dagger.owner_primary_character.slug, 'reyna-avila-ramirez-arellano')
+        self.assertEqual(reyna_dagger.weapon_type, 'dagger')
+        self.assertEqual(reyna_dagger.form, ['dagger'])
+        self.assertEqual(reyna_dagger.abilities, ['destroys monsters'])
+        self.assertIsNone(reyna_dagger.forged_by_notes)
+        self.assertIsNone(reyna_dagger.origin_story)
+        self.assertEqual(reyna_dagger.description, "Reyna's Imperial Gold dagger.")
+        self.assertIsNone(Weapon.objects.get(slug='hazels-spatha').origin_story)
+        frank_spear = Weapon.objects.get(slug='franks-spear')
+        self.assertEqual(frank_spear.owner_primary_character.slug, 'frank-zhang')
+        self.assertIsNone(frank_spear.owner_primary_god)
+        self.assertIsNone(frank_spear.forged_by_notes)
+        self.assertIsNone(Weapon.objects.get(slug='junos-gladius').forged_by_notes)
         reyna = Character.objects.get(slug='reyna-avila-ramirez-arellano')
         self.assertIn(
             'bellona',
@@ -187,7 +218,7 @@ class DivinitySeedCommandTests(TestCase):
         rerun_relationships = StringIO()
         call_command('seed_divine_relationships', stdout=rerun_relationships)
 
-        self.assertEqual(DivineRelationship.objects.count(), 392)
+        self.assertEqual(DivineRelationship.objects.count(), 393)
         self.assertIn('Exists:', rerun_relationships.getvalue())
 
     def test_seed_titan_preserves_existing_url_when_source_url_is_missing(self):

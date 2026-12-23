@@ -370,5 +370,118 @@
         "slug": "polydectes"
       }
     ]
+  },
+  {
+    "name": "Camp Jupiter",
+    "expected_slug": "camp-jupiter",
+    "wiki_url": null,
+    "faction_type": "camp",
+    "alignment": "olympian",
+    "leader_character_slug": "reyna-avila-ramirez-arellano",
+    "leader_god_slug": null,
+    "books_active_in_slugs": [
+      "the-lost-hero",
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ],
+    "description": "The military organization and community of Roman demigods, legacies, and officers based in northern California. Frank Zhang serves as co-praetor from The Blood of Olympus.",
+    "members": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "character",
+        "slug": "octavian"
+      },
+      {
+        "type": "character",
+        "slug": "dakota"
+      },
+      {
+        "type": "character",
+        "slug": "gwen"
+      }
+    ]
+  },
+  {
+    "name": "Twelfth Legion Fulminata",
+    "expected_slug": "twelfth-legion",
+    "wiki_url": null,
+    "faction_type": "army",
+    "alignment": "olympian",
+    "leader_character_slug": "reyna-avila-ramirez-arellano",
+    "leader_god_slug": null,
+    "books_active_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ],
+    "description": "The ancient Roman military legion preserved in modern times, divided into five cohorts and commanded by two elected praetors. Frank Zhang serves as co-praetor from The Blood of Olympus.",
+    "members": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      }
+    ]
+  },
+  {
+    "name": "The Amazons",
+    "expected_slug": "amazons",
+    "wiki_url": null,
+    "faction_type": "order",
+    "alignment": "independent",
+    "leader_character_slug": "hylla-ramirez-arellano",
+    "leader_god_slug": null,
+    "books_active_in_slugs": [
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
+    ],
+    "description": "An all-female warrior society operating an international retail empire in Seattle while allied with Camp Jupiter.",
+    "members": [
+      {
+        "type": "character",
+        "slug": "hylla-ramirez-arellano"
+      }
+    ]
   }
 ]
