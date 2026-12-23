@@ -667,6 +667,26 @@
       {
         "type": "god",
         "slug": "gaea"
+      },
+      {
+        "type": "monster",
+        "slug": "porphyrion"
+      },
+      {
+        "type": "monster",
+        "slug": "enceladus"
+      },
+      {
+        "type": "character",
+        "slug": "medea"
+      },
+      {
+        "type": "monster",
+        "slug": "lycaon"
+      },
+      {
+        "type": "god",
+        "slug": "aeolus"
       }
     ]
   },
@@ -736,6 +756,22 @@
       {
         "type": "god",
         "slug": "gaea"
+      },
+      {
+        "type": "monster",
+        "slug": "alcyoneus"
+      },
+      {
+        "type": "monster",
+        "slug": "polybotes"
+      },
+      {
+        "type": "character",
+        "slug": "phineas"
+      },
+      {
+        "type": "character",
+        "slug": "otrera"
       }
     ]
   },
@@ -827,6 +863,22 @@
       {
         "type": "god",
         "slug": "gaea"
+      },
+      {
+        "type": "monster",
+        "slug": "ephialtes"
+      },
+      {
+        "type": "monster",
+        "slug": "otis"
+      },
+      {
+        "type": "monster",
+        "slug": "arachne"
+      },
+      {
+        "type": "creature",
+        "slug": "eidolons"
       }
     ]
   },
@@ -918,6 +970,10 @@
       {
         "type": "character",
         "slug": "calypso"
+      },
+      {
+        "type": "monster",
+        "slug": "damasen"
       }
     ],
     "antagonists": [
@@ -936,6 +992,30 @@
       {
         "type": "god",
         "slug": "gaea"
+      },
+      {
+        "type": "monster",
+        "slug": "clytius"
+      },
+      {
+        "type": "monster",
+        "slug": "arachne"
+      },
+      {
+        "type": "character",
+        "slug": "sciron"
+      },
+      {
+        "type": "god",
+        "slug": "akhlys"
+      },
+      {
+        "type": "god",
+        "slug": "nyx"
+      },
+      {
+        "type": "god",
+        "slug": "eros"
       }
     ]
   },
@@ -1025,6 +1105,54 @@
       {
         "type": "character",
         "slug": "octavian"
+      },
+      {
+        "type": "monster",
+        "slug": "porphyrion"
+      },
+      {
+        "type": "monster",
+        "slug": "alcyoneus"
+      },
+      {
+        "type": "monster",
+        "slug": "enceladus"
+      },
+      {
+        "type": "monster",
+        "slug": "polybotes"
+      },
+      {
+        "type": "monster",
+        "slug": "ephialtes"
+      },
+      {
+        "type": "monster",
+        "slug": "otis"
+      },
+      {
+        "type": "monster",
+        "slug": "mimas"
+      },
+      {
+        "type": "monster",
+        "slug": "orion"
+      },
+      {
+        "type": "monster",
+        "slug": "periboia"
+      },
+      {
+        "type": "monster",
+        "slug": "thoon"
+      },
+      {
+        "type": "monster",
+        "slug": "lycaon"
+      },
+      {
+        "type": "character",
+        "slug": "bryce-lawrence"
       }
     ]
   },

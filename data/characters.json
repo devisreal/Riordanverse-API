@@ -4373,5 +4373,498 @@
       "the-son-of-neptune"
     ],
     "mortal_parent_name": null
+  },
+  {
+    "name": "Medea",
+    "expected_slug": "medea",
+    "wiki_url": "https://riordan.fandom.com/wiki/Medea",
+    "aliases": [
+      "Sorceress of Colchis"
+    ],
+    "character_type": "legacy",
+    "species": "demigod",
+    "gender": "female",
+    "status": "deceased",
+    "greek_or_roman": "greek",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": "vengeful obsession",
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "dark",
+      "hair_description": "sleek dark hair",
+      "eye_color": "brown",
+      "build": "slender",
+      "height": "tall",
+      "notable_features": [
+        "fashionable modern clothing",
+        "enchanting hypnotic voice"
+      ]
+    },
+    "personality_traits": [
+      "cunning",
+      "vengeful",
+      "manipulative",
+      "cruel"
+    ],
+    "special_states": [
+      "Resurrected from the Underworld by Gaea through open Doors of Death in The Lost Hero."
+    ],
+    "quote": null,
+    "description": "An ancient Greek sorceress and legacy granddaughter of Helios resurrected by Gaea to run a department store in Chicago and lure demigods.",
+    "lore_notes": "Granddaughter of Helios and daughter of Aeëtes, princess of Colchis who used charmspeak and potions against Jason, Piper, and Leo.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Phineas",
+    "expected_slug": "phineas",
+    "wiki_url": "https://riordan.fandom.com/wiki/Phineas",
+    "aliases": [
+      "The Blind Seer"
+    ],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "male",
+    "status": "deceased",
+    "greek_or_roman": "greek",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": "greed and overconfidence",
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": true,
+    "is_big_three_child": true,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "gray",
+      "hair_description": "balding gray hair",
+      "eye_color": "milky white",
+      "build": "overweight",
+      "height": "average",
+      "notable_features": [
+        "blind milky eyes",
+        "wearing a bathrobe and slippers"
+      ]
+    },
+    "personality_traits": [
+      "greedy",
+      "arrogant",
+      "spiteful",
+      "gluttonous"
+    ],
+    "special_states": [
+      "Resurrected by Gaea in Vancouver to serve as her seer until trick-killed by Gaea gorgon vial test."
+    ],
+    "quote": null,
+    "description": "A blind demigod son of Poseidon and prophet resurrected by Gaea in Vancouver who gambles with Percy Jackson using Gorgon blood vials.",
+    "lore_notes": "Son of Poseidon gifted with prophecy who chose the deadly Gorgon blood vial when tricked by Percy Jackson.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Otrera",
+    "expected_slug": "otrera",
+    "wiki_url": "https://riordan.fandom.com/wiki/Otrera",
+    "aliases": [
+      "First Queen of the Amazons"
+    ],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "female",
+    "status": "deceased",
+    "greek_or_roman": "greek",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": "relentless ambition for conquest",
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "black",
+      "hair_description": "long dark hair",
+      "eye_color": "brown",
+      "build": "athletic",
+      "height": "tall",
+      "notable_features": [
+        "ancient battle armor",
+        "regal posture"
+      ]
+    },
+    "personality_traits": [
+      "ruthless",
+      "militaristic",
+      "dominant"
+    ],
+    "special_states": [
+      "Resurrected by Gaea to challenge Hylla for leadership of the Amazons."
+    ],
+    "quote": null,
+    "description": "The warlike first Queen of the Amazons and daughter of Ares resurrected by Gaea to reclaim throne from Hylla.",
+    "lore_notes": "Daughter of Ares who founded the Amazons and was repeatedly defeated in ritual combat by Hylla Ramírez-Arellano.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Sciron",
+    "expected_slug": "sciron",
+    "wiki_url": "https://riordan.fandom.com/wiki/Sciron",
+    "aliases": [
+      "The Cliffside Bandit"
+    ],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "male",
+    "status": "deceased",
+    "greek_or_roman": "greek",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": "vanity and sadism",
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": true,
+    "is_big_three_child": true,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "black",
+      "hair_description": "greasy black hair",
+      "eye_color": "dark",
+      "build": "muscular",
+      "height": "tall",
+      "notable_features": [
+        "dual flintlock pistols",
+        "wearing a tall top hat"
+      ]
+    },
+    "personality_traits": [
+      "sadistic",
+      "arrogant",
+      "greedy"
+    ],
+    "special_states": [
+      "Resurrected by Gaea in Croatia to rob travellers and feed them to his giant turtle."
+    ],
+    "quote": null,
+    "description": "A bandit demigod son of Poseidon resurrected by Gaea who forces captives to wash his feet on Croatian cliffs before kicking them to a giant monster turtle.",
+    "lore_notes": "Son of Poseidon outwitted by Hazel Levesque using Mist illusions, causing him to be kicked into his own turtle.",
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Bryce Lawrence",
+    "expected_slug": "bryce-lawrence",
+    "wiki_url": "https://riordan.fandom.com/wiki/Bryce_Lawrence",
+    "aliases": [
+      "Legacy of Orcus"
+    ],
+    "character_type": "legacy",
+    "species": "demigod",
+    "gender": "male",
+    "status": "deceased",
+    "greek_or_roman": "roman",
+    "age_first_appearance": 17,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": "cruelty and megalomania",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "dark",
+      "hair_description": "short dark hair",
+      "eye_color": "pale",
+      "build": "slender",
+      "height": "average",
+      "notable_features": [
+        "cruel smile",
+        "legacy tattoo of Orcus"
+      ]
+    },
+    "personality_traits": [
+      "cruel",
+      "sadistic",
+      "power-hungry"
+    ],
+    "special_states": [
+      "Banished from Camp Jupiter for cruelty, recalled by Octavian, and banished to the Underworld as a ghost by Nico di Angelo in The Blood of Olympus."
+    ],
+    "quote": null,
+    "description": "A sadistic Roman legacy of Orcus recruited by Octavian to arrest Reyna, who is turned into a ghost and banished into the earth by Nico di Angelo.",
+    "lore_notes": "Legacy of Orcus whose soul was forcibly banished into the Underworld by Nico di Angelo in South Carolina.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Arion",
+    "expected_slug": "arion",
+    "wiki_url": "https://riordan.fandom.com/wiki/Arion",
+    "aliases": [
+      "Horse of Neptune"
+    ],
+    "character_type": "creature",
+    "species": "other",
+    "gender": "male",
+    "status": "immortal",
+    "greek_or_roman": "both",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": null,
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "black",
+      "hair_description": "flowing dark mane",
+      "eye_color": "gold",
+      "build": "sleek powerful stallion",
+      "height": "tall",
+      "notable_features": [
+        "coppery-bronze coat",
+        "foul mouth in horse speech",
+        "supersonic running speed"
+      ]
+    },
+    "personality_traits": [
+      "proud",
+      "foul-mouthed",
+      "loyal to Hazel",
+      "wild"
+    ],
+    "special_states": [],
+    "quote": null,
+    "description": "The immortal, supersonic stallion son of Poseidon and Demeter freed by Hazel Levesque in Seattle who serves as her loyal mount.",
+    "lore_notes": "Feeds on gold and precious metals; runs faster than sound across land and water.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Scipio",
+    "expected_slug": "scipio",
+    "wiki_url": "https://riordan.fandom.com/wiki/Scipio",
+    "aliases": [
+      "Skippy"
+    ],
+    "character_type": "creature",
+    "species": "pegasus",
+    "gender": "male",
+    "status": "deceased",
+    "greek_or_roman": "roman",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [
+      "camp_jupiter"
+    ],
+    "fatal_flaw": null,
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "brown",
+      "hair_description": "dark mane",
+      "eye_color": "brown",
+      "build": "strong winged pegasus",
+      "height": "average",
+      "notable_features": [
+        "feathered wings",
+        "chocolate-brown coat"
+      ]
+    },
+    "personality_traits": [
+      "loyal",
+      "brave",
+      "enduring"
+    ],
+    "special_states": [
+      "Fatally wounded by Gryphon attacks while carrying Reyna, mercifully put down by Reyna in The Mark of Athena."
+    ],
+    "quote": null,
+    "description": "Reyna Ramírez-Arellano's loyal brown pegasus mount who flies her to Charleston and is fatally wounded by gryphons.",
+    "lore_notes": "Praetorian pegasus of Camp Jupiter euthanized by Reyna with her dagger to spare him further suffering.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-house-of-hades"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Aurum",
+    "expected_slug": "aurum",
+    "wiki_url": "https://riordan.fandom.com/wiki/Aurum",
+    "aliases": [
+      "Gold Hound"
+    ],
+    "character_type": "automaton",
+    "species": "automaton",
+    "gender": "male",
+    "status": "alive",
+    "greek_or_roman": "roman",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [
+      "camp_jupiter"
+    ],
+    "fatal_flaw": null,
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": null,
+      "hair_description": null,
+      "eye_color": "ruby red",
+      "build": "sleek greyhound",
+      "height": "average",
+      "notable_features": [
+        "polished Imperial Gold metallic hide",
+        "razor teeth",
+        "lie-detecting red eyes"
+      ]
+    },
+    "personality_traits": [
+      "ferocious",
+      "vicious to liars",
+      "loyal to Reyna"
+    ],
+    "special_states": [],
+    "quote": null,
+    "description": "An Imperial Gold automaton greyhound guard owned by Reyna who detects lies and attacks dishonest guests.",
+    "lore_notes": "Paired with Argentum; attacks anyone telling lies in front of the Praetor.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-blood-of-olympus",
+      "the-house-of-hades"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Argentum",
+    "expected_slug": "argentum",
+    "wiki_url": "https://riordan.fandom.com/wiki/Argentum",
+    "aliases": [
+      "Silver Hound"
+    ],
+    "character_type": "automaton",
+    "species": "automaton",
+    "gender": "male",
+    "status": "alive",
+    "greek_or_roman": "roman",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [
+      "camp_jupiter"
+    ],
+    "fatal_flaw": null,
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": null,
+      "hair_description": null,
+      "eye_color": "silver",
+      "build": "sleek greyhound",
+      "height": "average",
+      "notable_features": [
+        "polished Silver metallic hide",
+        "razor teeth",
+        "lie-detecting eyes"
+      ]
+    },
+    "personality_traits": [
+      "alert",
+      "vicious to liars",
+      "loyal to Reyna"
+    ],
+    "special_states": [],
+    "quote": null,
+    "description": "A Silver automaton greyhound guard owned by Reyna who detects lies alongside Aurum.",
+    "lore_notes": "Paired with Aurum; guards the Praetor's office in the Principia.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-blood-of-olympus",
+      "the-house-of-hades"
+    ],
+    "mortal_parent_name": null
   }
 ]

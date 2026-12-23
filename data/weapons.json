@@ -1926,5 +1926,258 @@
       "the-house-of-hades",
       "the-blood-of-olympus"
     ]
+  },
+  {
+    "name": "Athena Parthenos",
+    "expected_slug": "athena-parthenos",
+    "wiki_url": "https://riordan.fandom.com/wiki/Athena_Parthenos",
+    "weapon_type": "artifact",
+    "material": "gold",
+    "form": [
+      "statue"
+    ],
+    "abilities": [
+      "emits aura of unity",
+      "heals Greek-Roman schism",
+      "drives away monsters"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": false,
+    "owner_history": [
+      "athena",
+      "annabeth-chase",
+      "reyna-avila-ramirez-arellano"
+    ],
+    "forged_by_notes": "Carved by Phidias in ancient Athens as the chryselephantine cult statue of Athena.",
+    "origin_story": "Housed in the Parthenon in Athens before being hidden underground in Rome by Athenian demigods, guarded by Arachne.",
+    "description": "A forty-foot chryselephantine statue of Athena holding Nike, recovered from Rome by Annabeth Chase and transported to Camp Half-Blood to heal the Greek-Roman rift.",
+    "owner_primary_character_slug": null,
+    "owner_primary_god_slug": "athena",
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
+  },
+  {
+    "name": "Physician's Cure",
+    "expected_slug": "physicians-cure",
+    "wiki_url": "https://riordan.fandom.com/wiki/Physician%27s_Cure",
+    "weapon_type": "artifact",
+    "material": "other",
+    "form": [
+      "potion",
+      "vial"
+    ],
+    "abilities": [
+      "resurrects the recently deceased",
+      "reverses death caused by Gaea"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": false,
+    "owner_history": [
+      "asclepius",
+      "leo-valdez"
+    ],
+    "forged_by_notes": "Brewed by Asclepius using Pylosian mint, the Curse of Delos, and heart-shaped yellow flower from Epidaurus.",
+    "origin_story": "Created by Asclepius in Epidaurus for the Seven so one of them could die destroying Gaea and return to life.",
+    "description": "A miraculous potion brewed by Asclepius that resurrects someone who has just died, used by Leo Valdez after defeating Gaea.",
+    "owner_primary_character_slug": "leo-valdez",
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ]
+  },
+  {
+    "name": "Katoptris",
+    "expected_slug": "katoptris",
+    "wiki_url": "https://riordan.fandom.com/wiki/Katoptris",
+    "weapon_type": "dagger",
+    "material": "celestial_bronze",
+    "form": [
+      "dagger",
+      "mirror"
+    ],
+    "abilities": [
+      "prophetic visions",
+      "slashes monsters",
+      "shows real-time distant events"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": true,
+    "owner_history": [
+      "helen-of-troy",
+      "piper-mclean"
+    ],
+    "forged_by_notes": "Forged in ancient Greece, previously owned by Helen of Troy.",
+    "origin_story": "Gifted to Piper McLean by Chiron from the Camp Half-Blood armory.",
+    "description": "A ceremonial Celestial Bronze dagger once belonging to Helen of Troy that reveals visions of the future and present events in its polished blade.",
+    "owner_primary_character_slug": "piper-mclean",
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
+  },
+  {
+    "name": "Archimedes' Sphere",
+    "expected_slug": "archimedes-sphere",
+    "wiki_url": "https://riordan.fandom.com/wiki/Archimedes_Sphere",
+    "weapon_type": "artifact",
+    "material": "celestial_bronze",
+    "form": [
+      "sphere",
+      "orb"
+    ],
+    "abilities": [
+      "controls ancient automatons",
+      "blueprints projection",
+      "hacks mechanical systems"
+    ],
+    "transforms": true,
+    "transform_trigger": "Twisting combinations of bronze rings unlocks different mechanical functions and tools.",
+    "passes_through_mortals": false,
+    "owner_history": [
+      "archimedes",
+      "leo-valdez"
+    ],
+    "forged_by_notes": "Masterwork mechanical device created by the Greek mathematician Archimedes in Syracuse.",
+    "origin_story": "Recovered by Leo Valdez from Archimedes' workshop in Syracuse during The Mark of Athena.",
+    "description": "An intricate Celestial Bronze sphere created by Archimedes that projects schematics and controls ancient complex mechanisms.",
+    "owner_primary_character_slug": "leo-valdez",
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
+  },
+  {
+    "name": "Leo's Magical Toolbelt",
+    "expected_slug": "leos-magical-toolbelt",
+    "wiki_url": "https://riordan.fandom.com/wiki/Leo%27s_Magical_Toolbelt",
+    "weapon_type": "magical_item",
+    "material": "other",
+    "form": [
+      "belt"
+    ],
+    "abilities": [
+      "spawns mundane tools and mechanical items from pockets",
+      "dimensional storage"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": false,
+    "owner_history": [
+      "leo-valdez"
+    ],
+    "forged_by_notes": "Forged in Cabin 9 at Camp Half-Blood for children of Hephaestus.",
+    "origin_story": "Claimed by Leo Valdez in Bunker 9 after discovering its magic pockets.",
+    "description": "A leather tool belt with magic pockets that produce almost any non-magical tool or construction material Leo needs.",
+    "owner_primary_character_slug": "leo-valdez",
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
+  },
+  {
+    "name": "Diocletian's Scepter",
+    "expected_slug": "diocletians-scepter",
+    "wiki_url": "https://riordan.fandom.com/wiki/Diocletian%27s_Scepter",
+    "weapon_type": "artifact",
+    "material": "imperial_gold",
+    "form": [
+      "sceptre",
+      "staff"
+    ],
+    "abilities": [
+      "summons dead Roman legionnaires",
+      "commands ghost armies"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": true,
+    "owner_history": [
+      "diocletian",
+      "nico-di-angelo"
+    ],
+    "forged_by_notes": "Royal sceptre forged for Roman Emperor Diocletian.",
+    "origin_story": "Retrieved by Nico di Angelo and Jason Grace from Diocletian's palace in Salona.",
+    "description": "An Imperial Gold sceptre topped with a pomegranate globe that allows a Roman officer or child of Hades to summon and command ghost legionnaires.",
+    "owner_primary_character_slug": "nico-di-angelo",
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
+  },
+  {
+    "name": "Twelfth Legion's Eagle",
+    "expected_slug": "twelfth-legions-eagle",
+    "wiki_url": "https://riordan.fandom.com/wiki/Twelfth_Legion%27s_Eagle",
+    "weapon_type": "artifact",
+    "material": "imperial_gold",
+    "form": [
+      "standard",
+      "eagle"
+    ],
+    "abilities": [
+      "summons lightning storms",
+      "boosts Roman legion morale",
+      "destroys monsters"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": true,
+    "owner_history": [
+      "twelfth-legion",
+      "alcyoneus",
+      "frank-zhang"
+    ],
+    "forged_by_notes": "Sacred Imperial Gold aquila of the Twelfth Legion Fulminata.",
+    "origin_story": "Lost in Alaska during the 1980 disaster quest and recovered by Frank Zhang, Percy Jackson, and Hazel Levesque.",
+    "description": "The lost sacred Imperial Gold eagle standard of Camp Jupiter that unleashes lightning storms against monsters.",
+    "owner_primary_character_slug": null,
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
+    ]
   }
 ]

@@ -474,7 +474,7 @@ Titans are distinct from gods and deserve their own model due to their unique ro
 | `physical_description` | text | Appearance in the series |
 | `abilities` | string[] | Powers and attacks |
 | `weaknesses` | string[] | Known vulnerabilities |
-| `allegiance` | enum | `kronos_army`, `olympian_ally`, `neutral`, `independent`, `hades_servant` |
+| `allegiance` | enum | `kronos_army`, `olympian_ally`, `neutral`, `independent`, `hades_servant`, `gaea_army` |
 | `can_reform` | boolean | Whether they reform after death |
 | `reform_time` | string | How long reformation takes (e.g. "months", "days", "instantly") |
 | `reform_location` | string | Usually Tartarus |
@@ -1122,6 +1122,7 @@ GET    /monsters/:slug               Get a single monster
 GET    /monsters?book=the-lightning-thief
 GET    /monsters?type=gorgon
 GET    /monsters?allegiance=kronos_army
+GET    /monsters?allegiance=gaea_army
 GET    /monsters?can_reform=true
 GET    /monsters?defeated_by=percy-jackson
 ```
@@ -1642,19 +1643,19 @@ Counts below are record counts in the current root-level `data/*.json` files, no
 | Seed file / model | Current records |
 | --- | ---: |
 | `books.json` / Books | 22 |
-| `characters.json` / Characters | 105 |
-| `gods.json` / Gods | 45 |
+| `characters.json` / Characters | 114 |
+| `gods.json` / Gods | 49 |
 | `titans.json` / Titans | 23 |
-| `monsters.json` / Monsters | 30 |
-| `creatures.json` / Creatures | 20 |
-| `weapons.json` / Weapons | 56 |
+| `monsters.json` / Monsters | 44 |
+| `creatures.json` / Creatures | 21 |
+| `weapons.json` / Weapons | 63 |
 | `locations.json` / Locations | 35 |
 | `quests.json` / Quests | 12 |
 | `prophecies.json` / Prophecies | 11 |
 | `events.json` / Events | 23 |
 | `cabins.json` / Cabins | 20 |
 | `factions.json` / Factions | 11 |
-| `family_relationships.json` / typed family edges | 393 |
+| `family_relationships.json` / typed family edges | 422 |
 | `book_character_relationships.json` / Book relationship records | 22 |
 | `monster_defeats.json` / defeat events | 27 |
 | `powers.json` / Powers | 24 |
@@ -2989,7 +2990,7 @@ God, Titan, Character, Monster, and Creature detail responses each contain the r
 
 Each shallow entity reference is `{ "name", "type", "slug" }`; the four arrays are always present and empty groups are `[]`. The graph is stored in `DivineRelationship`, with explicit typed FKs for exactly one God, Titan, Character, Monster, or Creature on each side. The relationship kinds are `parent_of`, `sibling_of`, and `consort_of`; parent edges are directional, while sibling and consort edges are stored once and queried symmetrically. There is no raw relationship-row endpoint.
 
-The idempotent `seed_divine_relationships` command reads `data/family_relationships.json` after the entity seeds. Missing entity references warn and skip the affected relationship. The current file contains 393 rows.
+The idempotent `seed_divine_relationships` command reads `data/family_relationships.json` after the entity seeds. Missing entity references warn and skip the affected relationship. The current file contains 422 rows.
 
 #### Book-character and typed Book roles
 
