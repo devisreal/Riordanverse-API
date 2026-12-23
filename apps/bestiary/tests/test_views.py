@@ -144,6 +144,27 @@ class CreatureListViewTests(BaseAPITestCase):
         self.assertEqual(response.data['notable_members'][1]['type'], 'monster')
         self.assertEqual(response.data['notable_member_slugs'], ['grover-underwood'])
 
+    def test_filter_by_book(self):
+        book = make_book(title='The Mark of Athena', series='heroes_of_olympus', book_number=3)
+        self.creature.books_appeared_in.add(book)
+
+        response = self.client.get(reverse('creature-list'), {'book': book.slug})
+
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual([item['slug'] for item in response.data['data']], [self.creature.slug])
+
+    def test_detail_returns_book_appearance_slugs(self):
+        book = make_book(title='The Mark of Athena', series='heroes_of_olympus', book_number=3)
+        self.creature.first_appearance_book = book
+        self.creature.save(update_fields=['first_appearance_book'])
+        self.creature.books_appeared_in.add(book)
+
+        response = self.client.get(reverse('creature-detail', kwargs={'slug': self.creature.slug}))
+
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.data['first_appearance_book_slug'], book.slug)
+        self.assertEqual(response.data['books_appeared_in_slugs'], [book.slug])
+
     def test_members_subresource(self):
         grover = make_character(name='Grover Underwood')
         self.creature.notable_members.add(grover)

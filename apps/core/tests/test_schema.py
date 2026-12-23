@@ -112,6 +112,12 @@ class SchemaEndpointTests(APITestCase):
         book_gods = schema['paths']['/api/v1/books/{slug}/gods/']['get']
         self.assertEqual(book_gods['tags'], ['Books'])
         self.assertEqual(book_gods['security'], [{'ApiKeyAuth': []}])
+        book_creatures = schema['paths']['/api/v1/books/{slug}/creatures/']['get']
+        self.assertEqual(book_creatures['tags'], ['Books'])
+        self.assertEqual(book_creatures['security'], [{'ApiKeyAuth': []}])
+        creature_detail = schema['components']['schemas']['CreatureDetail']['properties']
+        self.assertIn('first_appearance_book_slug', creature_detail)
+        self.assertIn('books_appeared_in_slugs', creature_detail)
         for typed_serializer in (
             'QuestParticipant',
             'QuestCasualty',

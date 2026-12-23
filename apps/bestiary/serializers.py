@@ -174,6 +174,8 @@ class CreatureDetailSerializer(LoreMetadataModelSerializer):
     alignment_display = serializers.CharField(source='get_alignment_display', read_only=True)
     notable_members = CreatureMemberSerializer(source='member_records', many=True, read_only=True)
     notable_member_slugs = serializers.SerializerMethodField()
+    first_appearance_book_slug = serializers.SerializerMethodField()
+    books_appeared_in_slugs = serializers.SerializerMethodField()
 
     class Meta:
         model = Creature
@@ -192,6 +194,8 @@ class CreatureDetailSerializer(LoreMetadataModelSerializer):
             'weaknesses',
             'notable_members',
             'notable_member_slugs',
+            'first_appearance_book_slug',
+            'books_appeared_in_slugs',
             'wiki_url',
             'created_at',
             'updated_at',
@@ -205,3 +209,9 @@ class CreatureDetailSerializer(LoreMetadataModelSerializer):
 
     def get_notable_member_slugs(self, obj):
         return list(obj.notable_members.values_list('slug', flat=True))
+
+    def get_first_appearance_book_slug(self, obj):
+        return obj.first_appearance_book.slug if obj.first_appearance_book else None
+
+    def get_books_appeared_in_slugs(self, obj):
+        return list(obj.books_appeared_in.values_list('slug', flat=True))

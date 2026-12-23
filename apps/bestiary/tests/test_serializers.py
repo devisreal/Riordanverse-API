@@ -10,10 +10,14 @@ class CreatureDetailSerializerTests(TestCase):
         from tests.makers import make_creature
 
         creature = make_creature(name='Cyclops')
+        book = make_book(title='The Mark of Athena', series='heroes_of_olympus', book_number=3)
         tyson = make_character(name='Tyson')
         polyphemus = make_monster(name='Polyphemus', monster_type='cyclops')
         creature.notable_members.add(tyson)
         CreatureMember.objects.create(creature=creature, member_monster=polyphemus)
+        creature.first_appearance_book = book
+        creature.save(update_fields=['first_appearance_book'])
+        creature.books_appeared_in.add(book)
 
         data = CreatureDetailSerializer(creature).data
 
@@ -25,6 +29,8 @@ class CreatureDetailSerializerTests(TestCase):
             ],
         )
         self.assertEqual(data['notable_member_slugs'], ['tyson'])
+        self.assertEqual(data['first_appearance_book_slug'], 'the-mark-of-athena')
+        self.assertEqual(data['books_appeared_in_slugs'], ['the-mark-of-athena'])
 
 
 class MonsterDetailSerializerTests(TestCase):

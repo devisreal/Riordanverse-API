@@ -13,9 +13,28 @@ from django.db import DatabaseError, transaction
 from apps.bestiary.models import Creature, CreatureMember, Monster
 from apps.characters.models import Character
 from apps.core.seed_utils import update_or_create_by_expected_slug
+from apps.narrative.models import Book
 
 DATA_FILE = settings.BASE_DIR / 'data' / 'creatures.json'
 ENTITY_MODELS = {'character': Character, 'monster': Monster}
+
+
+def _warn(stdout, style, message):
+    stdout.write(style.WARNING(f'[WARN] {message}'))
+
+
+def _resolve(model, slug, relation, creature_name, stdout, style):
+    if not slug:
+        return None
+    try:
+        return model.objects.get(slug=slug)
+    except model.DoesNotExist:
+        _warn(
+            stdout,
+            style,
+            f"Unresolved {relation} '{slug}' for {creature_name} — leaving unset.",
+        )
+        return None
 
 
 def _resolve_member(entity_type, slug, creature_name, stdout, style):
@@ -84,7 +103,7 @@ def _sync_members(creature, references, stdout, style):
 
 
 class Command(BaseCommand):
-    help = 'Seed creature species and typed members from data/creatures.json.'
+    help = 'Seed creature species, book appearances, and typed members from data/creatures.json.'
 
     def handle(self, *args, **kwargs):
         if not DATA_FILE.exists():
@@ -103,18 +122,29 @@ class Command(BaseCommand):
             name = entry.get('name', 'unknown')
             try:
                 with transaction.atomic():
+                    first_book = _resolve(
+                        Book,
+                        entry.get('first_appearance_book_slug'),
+                        'first appearance book',
+                        name,
+                        self.stdout,
+                        self.style,
+                    )
                     defaults = {
-                        field: entry[field]
-                        for field in (
-                            'name',
-                            'description',
-                            'origin',
-                            'alignment',
-                            'habitat',
-                            'abilities',
-                            'weaknesses',
-                        )
-                        if field in entry
+                        'first_appearance_book': first_book,
+                        **{
+                            field: entry[field]
+                            for field in (
+                                'name',
+                                'description',
+                                'origin',
+                                'alignment',
+                                'habitat',
+                                'abilities',
+                                'weaknesses',
+                            )
+                            if field in entry
+                        },
                     }
                     if entry.get('wiki_url'):
                         defaults['wiki_url'] = entry['wiki_url']
@@ -124,6 +154,20 @@ class Command(BaseCommand):
                         defaults,
                         fallback={'name': name},
                     )
+
+                    books = []
+                    for slug in entry.get('books_appeared_in_slugs', []):
+                        book = _resolve(
+                            Book,
+                            slug,
+                            'book appearance',
+                            name,
+                            self.stdout,
+                            self.style,
+                        )
+                        if book is not None:
+                            books.append(book)
+                    creature.books_appeared_in.set(books)
 
                     references = entry.get('notable_members')
                     if references is None:

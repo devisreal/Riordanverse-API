@@ -387,6 +387,20 @@ class BookListViewTests(BaseAPITestCase):
         self.assertEqual(response.status_code, 200)
         self.assertIn(monster.slug, [item['slug'] for item in response.data['data']])
 
+    def test_book_creature_subresource(self):
+        creature = make_creature(name='Eidolon')
+        creature.books_appeared_in.add(self.book)
+
+        response = self.client.get(reverse('book-creature-list', kwargs={'slug': self.book.slug}))
+
+        self.assertEqual(response.status_code, 200)
+        self.assertIn(creature.slug, [item['slug'] for item in response.data['data']])
+
+    def test_book_creature_subresource_returns_404_for_unknown_book(self):
+        response = self.client.get(reverse('book-creature-list', kwargs={'slug': 'missing-book'}))
+
+        self.assertEqual(response.status_code, 404)
+
     def test_book_location_subresource(self):
         location = make_location(name='Camp Half-Blood')
         location.books_appeared_in.add(self.book)

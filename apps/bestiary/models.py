@@ -244,6 +244,18 @@ class Creature(BaseModel):
         null=True,
         help_text='e.g. "forests", "sea", "Underworld"',
     )
+    first_appearance_book = models.ForeignKey(
+        'narrative.Book',
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name='creatures_first_appearing',
+    )
+    books_appeared_in = models.ManyToManyField(
+        'narrative.Book',
+        blank=True,
+        related_name='creatures',
+    )
 
     # JSONField per important-notes.md note 1
     abilities = models.JSONField(default=list)
