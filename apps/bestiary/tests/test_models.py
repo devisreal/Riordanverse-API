@@ -37,6 +37,18 @@ class MonsterModelTests(TestCase):
         self.assertIn(percy, self.monster.defeated_by.all())
         self.assertIn(defeat, percy.monsters_defeated.all())
 
+    def test_defeat_can_record_multiple_gods(self):
+        percy = make_character(name='Percy Jackson')
+        zeus = make_god(name='Zeus')
+        poseidon = make_god(name='Poseidon')
+        defeat = MonsterDefeat.objects.create(monster=self.monster, defeated_by=percy)
+
+        defeat.gods.add(zeus, poseidon)
+
+        self.assertSetEqual(set(defeat.gods.all()), {zeus, poseidon})
+        self.assertIn(defeat, zeus.monster_defeats.all())
+        self.assertIn(defeat, poseidon.monster_defeats.all())
+
     def test_defeat_event_records_book_method_and_myth_flag(self):
         percy = make_character(name='Percy Jackson')
         book = make_book(title='The Sea of Monsters', book_number=2)

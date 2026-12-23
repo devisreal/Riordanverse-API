@@ -13,6 +13,7 @@ from django.db import DatabaseError
 
 from apps.bestiary.models import Monster, MonsterDefeat
 from apps.characters.models import Character
+from apps.divinities.models import God
 from apps.narrative.models import Book
 
 DATA_FILE = settings.BASE_DIR / 'data' / 'monster_defeats.json'
@@ -89,13 +90,28 @@ class Command(BaseCommand):
                     self.stdout,
                     self.style,
                 )
-                _, created = MonsterDefeat.objects.get_or_create(
+                defeat, created = MonsterDefeat.objects.get_or_create(
                     monster=monster,
                     defeated_by=character,
                     book=book,
                     method=entry.get('method'),
                     is_myth=entry.get('is_myth', False),
                 )
+                gods = []
+                for god_slug in entry.get('god_slugs', []):
+                    god = _resolve(
+                        God,
+                        god_slug,
+                        'god',
+                        event_label,
+                        self.stdout,
+                        self.style,
+                    )
+                    if god is not None:
+                        gods.append(god)
+                defeat.gods.set(gods)
+                if gods:
+                    monster.defeated_by_gods.add(*gods)
                 if created:
                     created_count += 1
                     self.stdout.write(self.style.SUCCESS(f'  Created: {event_label}'))

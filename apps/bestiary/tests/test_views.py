@@ -60,9 +60,25 @@ class MonsterListViewTests(BaseAPITestCase):
 
     def test_filter_by_defeated_by_god(self):
         zeus = make_god(name='Zeus')
+        percy = make_character(name='Percy Jackson')
+        defeat = MonsterDefeat.objects.create(monster=self.monster, defeated_by=percy)
+        defeat.gods.add(zeus)
         self.monster.defeated_by_gods.add(zeus)
         response = self.client.get(reverse('monster-list'), {'defeated_by_god': 'zeus'})
         self.assertEqual(len(response.data['data']), 1)
+
+    def test_detail_returns_gods_for_each_defeat(self):
+        zeus = make_god(name='Zeus')
+        percy = make_character(name='Percy Jackson')
+        defeat = MonsterDefeat.objects.create(monster=self.monster, defeated_by=percy)
+        defeat.gods.add(zeus)
+        self.monster.defeated_by_gods.add(zeus)
+
+        response = self.client.get(reverse('monster-detail', kwargs={'slug': 'medusa'}))
+
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.data['defeats'][0]['gods'], ['zeus'])
+        self.assertEqual(response.data['defeated_by_god_slugs'], ['zeus'])
 
     def test_filter_by_extended_monster_type(self):
         make_monster(name='Dragon', monster_type='dragon')

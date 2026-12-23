@@ -39,11 +39,12 @@ class MonsterListSerializer(LoreMetadataModelSerializer):
 
 class MonsterDefeatSerializer(serializers.ModelSerializer):
     defeated_by = serializers.SlugRelatedField(read_only=True, slug_field='slug')
+    gods = serializers.SlugRelatedField(many=True, read_only=True, slug_field='slug')
     book = serializers.SlugRelatedField(read_only=True, slug_field='slug', allow_null=True)
 
     class Meta:
         model = MonsterDefeat
-        fields = ['defeated_by', 'book', 'method', 'is_myth']
+        fields = ['defeated_by', 'gods', 'book', 'method', 'is_myth']
 
 
 class MonsterDetailSerializer(LoreMetadataModelSerializer):

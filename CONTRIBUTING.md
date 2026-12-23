@@ -263,6 +263,9 @@ uv run python manage.py seed_monster_defeats
 uv run python manage.py seed_images
 ```
 
+`data/monster_defeats.json` entries may include optional `god_slugs`, a list of God
+slugs who take part in the defeat.
+
 Curated primary images are recorded per entity in
 `data/image_gallery_overrides.json` using `primary_file_title`. Running
 `seed_images` (also included in `seed_all`) restores these choices on a fresh

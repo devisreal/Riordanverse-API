@@ -122,6 +122,7 @@ SINGLE_REFERENCES = {
         'book_slug': ('book',),
         'monster_slug': ('monster',),
         'defeated_by_slug': ('character',),
+        'god_slugs': ('god',),
     },
     'prophecies.json': {
         'books_relevant_to_slugs': ('book',),

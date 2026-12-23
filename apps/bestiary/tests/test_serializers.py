@@ -44,19 +44,22 @@ class MonsterDetailSerializerTests(TestCase):
     def test_defeats_are_serialized_as_events(self):
         percy = make_character(name='Percy Jackson')
         book = make_book(title='The Sea of Monsters', book_number=2)
-        MonsterDefeat.objects.create(
+        defeat = MonsterDefeat.objects.create(
             monster=self.monster,
             defeated_by=percy,
             book=book,
             method='Tricked and subdued',
             is_myth=False,
         )
+        zeus = make_god(name='Zeus')
+        defeat.gods.add(zeus)
         data = MonsterDetailSerializer(self.monster).data
         self.assertEqual(
             data['defeats'],
             [
                 {
                     'defeated_by': 'percy-jackson',
+                    'gods': ['zeus'],
                     'book': book.slug,
                     'method': 'Tricked and subdued',
                     'is_myth': False,

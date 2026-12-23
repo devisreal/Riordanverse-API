@@ -26,6 +26,7 @@ class MonsterListView(generics.ListAPIView):
         'defeated_by',
         'defeated_by_gods',
         'defeats__defeated_by',
+        'defeats__gods',
         'defeats__book',
         'books_appeared_in',
     ).select_related('first_appearance_book')
@@ -45,6 +46,7 @@ class MonsterDetailView(generics.RetrieveAPIView):
             'defeated_by',
             'defeated_by_gods',
             'defeats__defeated_by',
+            'defeats__gods',
             'defeats__book',
             'books_appeared_in',
         )
