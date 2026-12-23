@@ -2,6 +2,7 @@ from django.urls import path
 
 from apps.narrative.views import (
     BookCharacterListView,
+    BookCreatureListView,
     BookDetailView,
     BookGodListView,
     BookImageListView,
@@ -29,6 +30,7 @@ urlpatterns = [
         'books/<slug:slug>/characters/', BookCharacterListView.as_view(), name='book-character-list'
     ),
     path('books/<slug:slug>/monsters/', BookMonsterListView.as_view(), name='book-monster-list'),
+    path('books/<slug:slug>/creatures/', BookCreatureListView.as_view(), name='book-creature-list'),
     path('books/<slug:slug>/locations/', BookLocationListView.as_view(), name='book-location-list'),
     path('books/<slug:slug>/quests/', BookQuestListView.as_view(), name='book-quest-list'),
     # Prophecies

@@ -80,7 +80,9 @@ class MonsterImageListView(generics.ListAPIView):
 class CreatureListView(generics.ListAPIView):
     """GET /api/v1/creatures/"""
 
-    queryset = Creature.objects.prefetch_related('notable_members').all()
+    queryset = Creature.objects.select_related('first_appearance_book').prefetch_related(
+        'notable_members', 'books_appeared_in'
+    )
     serializer_class = CreatureListSerializer
     filter_backends = (DjangoFilterBackend, SortOrderingFilter)
     filterset_class = CreatureFilter
@@ -96,7 +98,10 @@ class CreatureDetailView(generics.RetrieveAPIView):
             'member_records__member_character',
             'member_records__member_monster',
             'notable_members',
-        ).all()
+            'books_appeared_in',
+        )
+        .select_related('first_appearance_book')
+        .all()
     )
     serializer_class = CreatureDetailSerializer
     lookup_field = 'slug'

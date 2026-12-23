@@ -52,7 +52,11 @@ class MonsterFilter(LoreMetadataFilterSet):
 
 class CreatureFilter(LoreMetadataFilterSet):
     alignment = StrictChoiceFilter(choices=CREATURE_ALIGNMENT_CHOICES)
+    book = django_filters.CharFilter(
+        field_name='books_appeared_in__slug',
+        help_text='Filter by book slug e.g. ?book=the-mark-of-athena',
+    )
 
     class Meta:
         model = Creature
-        fields = ('alignment',)
+        fields = ('alignment', 'book')

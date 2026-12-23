@@ -117,6 +117,20 @@ class ValidateSeedDataTests(SimpleTestCase):
             "monster_defeats.json 0: god_slugs references unknown slug 'missing-god'",
         )
 
+    def test_creature_book_appearance_slugs_must_resolve(self):
+        files = self._base_files()
+        files['creatures.json'] = [
+            {
+                'expected_slug': 'eidolons',
+                'first_appearance_book_slug': 'missing-book',
+                'books_appeared_in_slugs': ['missing-book'],
+            }
+        ]
+        self._run_fixture(
+            files,
+            "creatures.json eidolons: books_appeared_in_slugs references unknown slug 'missing-book'",
+        )
+
     def test_invalid_model_choice(self):
         files = self._base_files()
         files['books.json'][0]['series'] = 'invalid'

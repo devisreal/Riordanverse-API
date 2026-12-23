@@ -286,6 +286,23 @@ class BookMonsterListView(generics.ListAPIView):
         return MonsterListSerializer
 
 
+class BookCreatureListView(generics.ListAPIView):
+    """GET /api/v1/books/:slug/creatures/"""
+
+    def get_queryset(self):
+        from apps.bestiary.models import Creature
+
+        if getattr(self, 'swagger_fake_view', False):
+            return Creature.objects.none()
+        get_object_or_404(Book, slug=self.kwargs['slug'])
+        return Creature.objects.filter(books_appeared_in__slug=self.kwargs['slug']).distinct()
+
+    def get_serializer_class(self):
+        from apps.bestiary.serializers import CreatureListSerializer
+
+        return CreatureListSerializer
+
+
 class BookLocationListView(generics.ListAPIView):
     """GET /api/v1/books/:slug/locations/"""
 

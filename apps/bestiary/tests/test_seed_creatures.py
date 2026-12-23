@@ -1,4 +1,8 @@
+import json
+import tempfile
 from io import StringIO
+from pathlib import Path
+from unittest.mock import patch
 
 from django.core.management import call_command
 from django.test import TestCase
@@ -61,9 +65,50 @@ class SeedCreaturesCommandTests(TestCase):
         pegasus = Creature.objects.get(slug='pegasus')
         self.assertEqual(pegasus.notable_members.count(), 3)
 
+        eidolons = Creature.objects.get(slug='eidolons')
+        self.assertEqual(eidolons.first_appearance_book.slug, 'the-mark-of-athena')
+        self.assertSetEqual(
+            set(eidolons.books_appeared_in.values_list('slug', flat=True)),
+            {'the-mark-of-athena', 'the-house-of-hades'},
+        )
+        expected_appearances = {
+            'cretan-bull': 'percy-jacksons-greek-heroes',
+            'leucrotae': 'the-diary-of-luke-castellan',
+            'maenads': 'leo-valdez-and-the-quest-for-buford',
+        }
+        for slug, book_slug in expected_appearances.items():
+            with self.subTest(creature=slug):
+                creature = Creature.objects.get(slug=slug)
+                self.assertEqual(creature.first_appearance_book.slug, book_slug)
+                self.assertEqual(
+                    list(creature.books_appeared_in.values_list('slug', flat=True)), [book_slug]
+                )
+
         rerun = StringIO()
         call_command('seed_creatures', stdout=rerun)
         self.assertEqual(Creature.objects.count(), 21)
         self.assertEqual(CreatureMember.objects.count(), 20)
         self.assertEqual(satyr.notable_members.count(), 5)
         self.assertIn('21 updated', rerun.getvalue())
+
+    def test_unknown_book_warns_and_keeps_creature(self):
+        entries = [
+            {
+                'name': 'Test Creature',
+                'expected_slug': 'test-creature',
+                'first_appearance_book_slug': 'missing-book',
+                'books_appeared_in_slugs': ['missing-book'],
+            }
+        ]
+        with tempfile.TemporaryDirectory() as directory:
+            data_file = Path(directory) / 'creatures.json'
+            data_file.write_text(json.dumps(entries), encoding='utf-8')
+            with patch('apps.bestiary.management.commands.seed_creatures.DATA_FILE', data_file):
+                output = StringIO()
+                call_command('seed_creatures', stdout=output)
+
+        creature = Creature.objects.get(slug='test-creature')
+        self.assertIsNone(creature.first_appearance_book)
+        self.assertEqual(creature.books_appeared_in.count(), 0)
+        self.assertIn("[WARN] Unresolved first appearance book 'missing-book'", output.getvalue())
+        self.assertIn("[WARN] Unresolved book appearance 'missing-book'", output.getvalue())

@@ -566,6 +566,8 @@ Covers named species and creature-types that are not individual monsters but app
 | `abilities` | string[] | |
 | `weaknesses` | string[] | |
 | `habitat` | string | Where they're typically found |
+| `first_appearance_book_slug` | string \| null | First known book appearance |
+| `books_appeared_in_slugs` | string[] | Books in which the species appears |
 | `image_url` | string | |
 
 **V1 Species to seed:**
@@ -1073,6 +1075,7 @@ GET    /books/:slug/characters       All characters in a book
 GET    /books/:slug/gods             All gods appearing in a book
 GET    /books/:slug/quests           Quests in a book
 GET    /books/:slug/monsters         Monsters appearing in a book
+GET    /books/:slug/creatures        Creatures appearing in a book
 GET    /books/:slug/locations        Locations visited in a book
 ```
 
@@ -1204,6 +1207,8 @@ GET    /factions/:slug/members       All members
 GET    /creatures                    List all species
 GET    /creatures/:slug              Get a single species
 GET    /creatures/:slug/members      Named individuals of that species
+GET    /creatures?book=<slug>        Filter species by book appearance
+GET    /books/:slug/creatures        Species appearing in a book
 ```
 
 ### Images (Global collection and entity galleries)
@@ -2921,7 +2926,7 @@ Unlike the public key request and verification endpoints, `POST /auth/revoke-key
 
 | Resource | Collection and detail | Implemented subresources |
 | --- | --- | --- |
-| Books | `/books/`, `/books/<slug>/` | `/books/<slug>/characters/`, `/gods/`, `/monsters/`, `/locations/`, `/quests/`, `/images/` |
+| Books | `/books/`, `/books/<slug>/` | `/books/<slug>/characters/`, `/gods/`, `/monsters/`, `/creatures/`, `/locations/`, `/quests/`, `/images/` |
 | Characters | `/characters/`, `/characters/<slug>/` | `/images/`, `/powers/`, `/weapons/`, `/quests/` |
 | Gods | `/gods/`, `/gods/<slug>/` | `/images/`, `/children/`, `/weapons/` |
 | Titans | `/titans/`, `/titans/<slug>/` | `/images/` |
@@ -3006,7 +3011,7 @@ Book roles are seeded from `data/book_character_relationships.json` with `seed_b
 - **Faction detail and `/factions/<slug>/members/`:** typed member records for Character, God, Titan, or Monster; leaders are nullable typed Character or God references.
 - **Location list/detail:** `controlled_by` is a typed object for God, Titan, Character, or Monster.
 - **Monster detail:** `defeats` contains `{defeated_by, gods, book, method, is_myth}` records; `defeated_by` is a Character slug, `gods` is a list of God slugs, and `book` is a nullable Book slug, not typed objects. Compatibility lists `defeated_by_slugs` and `defeated_by_god_slugs` remain; a defeat's gods are also included in `defeated_by_god_slugs`.
-- **Creature detail:** `notable_members` contains typed Character or Monster references; `notable_member_slugs` retains Character slugs only. `/creatures/<slug>/members/` returns Character list records only, not the complete typed membership array.
+- **Creature detail:** `first_appearance_book_slug` is nullable and `books_appeared_in_slugs` lists the creature's Book slugs. `notable_members` contains typed Character or Monster references; `notable_member_slugs` retains Character slugs only. `/creatures/<slug>/members/` returns Character list records only, not the complete typed membership array. `/books/<slug>/creatures/` returns species appearing in that book.
 - **Weapon list/detail:** `owner_primary` is a nullable typed Character, God, or Titan reference. Detail additionally exposes nullable typed `forged_by` for God or Character, with `forged_by_slug` retained for compatibility.
 - **God `/children/`:** returns Character list records linked through the family graph, including non-demigod Characters; God, Titan, Monster, and Creature children are available in detail's typed `family.children`, not this subresource.
 - **Character detail and `/characters/<slug>/powers/`:** `powers` is embedded in Character detail and the nested list returns Power fields `id`, `name`, `wiki_url`, `description`, `source`, `type`, `scope`, `limitations`, `is_passive`, `is_book_specific`, `first_demonstrated_book`, and `display_order`. The nested list supports `source`, `type`, and `is_passive` filters; no standalone Power endpoint exists.
@@ -3023,7 +3028,7 @@ Parameters below are declared by current filter sets and apply to collection end
 | Gods | `tier`, `affiliation`, `status`, `has_cabin`, `is_big_three`, `roman_only` |
 | Titans | `alignment`, `generation`, `status` |
 | Monsters | `monster_type`, `type` (alias), `allegiance`, `can_reform`, `defeated_by`, `defeated_by_god`, `defeated_in_book`, `book` |
-| Creatures | `alignment` |
+| Creatures | `alignment`, `book` |
 | Weapons | `weapon_type`, `type` (alias), `material`, `owner_character`, `owner_god`, `owner_titan`, `forged_by`, `transforms`, `passes_through_mortals`, `book` |
 | Locations | `location_type`, `type` (alias), `is_hidden_from_mortals`, `controlled_by_god`, `controlled_by_titan`, `controlled_by_character`, `controlled_by_monster`, `book`, `first_appearance_book`, `earlier_mention_book` |
 | Prophecies | `fulfilled_in`, `subject`, `subject_god`, `subject_titan`, `subject_monster`, `book` |
