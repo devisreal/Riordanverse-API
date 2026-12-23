@@ -172,6 +172,12 @@ class MonsterDefeat(models.Model):
         on_delete=models.CASCADE,
         related_name='monsters_defeated',
     )
+    gods = models.ManyToManyField(
+        'divinities.God',
+        blank=True,
+        related_name='monster_defeats',
+        help_text='Gods who take part in this defeat.',
+    )
     book = models.ForeignKey(
         'narrative.Book',
         on_delete=models.SET_NULL,

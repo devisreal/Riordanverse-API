@@ -1,4 +1,8 @@
+import json
+import tempfile
 from io import StringIO
+from pathlib import Path
+from unittest.mock import patch
 
 from django.core.management import call_command
 from django.test import TestCase
@@ -7,6 +11,47 @@ from apps.bestiary.models import Monster, MonsterDefeat
 
 
 class MonsterSeedCommandTests(TestCase):
+    def test_seed_gods_on_defeats_is_idempotent_and_warns_for_unknown_gods(self):
+        for command in ('seed_books', 'seed_gods', 'seed_titans', 'seed_characters'):
+            call_command(command, stdout=StringIO())
+        call_command('seed_monsters', stdout=StringIO())
+        entries = [
+            {
+                'monster_slug': 'medusa',
+                'defeated_by_slug': 'percy-jackson',
+                'method': 'Zeus-assisted defeat',
+                'god_slugs': ['zeus'],
+            },
+            {
+                'monster_slug': 'medusa',
+                'defeated_by_slug': 'percy-jackson',
+                'method': 'Unknown god defeat',
+                'god_slugs': ['unknown-god'],
+            },
+        ]
+
+        with tempfile.TemporaryDirectory() as directory:
+            data_file = Path(directory) / 'monster_defeats.json'
+            data_file.write_text(json.dumps(entries), encoding='utf-8')
+            with patch(
+                'apps.bestiary.management.commands.seed_monster_defeats.DATA_FILE', data_file
+            ):
+                output = StringIO()
+                call_command('seed_monster_defeats', stdout=output)
+                self.assertEqual(MonsterDefeat.objects.count(), 2)
+                defeat = MonsterDefeat.objects.get(method='Zeus-assisted defeat')
+                zeus = defeat.gods.get()
+                self.assertEqual(zeus.slug, 'zeus')
+                monster = Monster.objects.get(slug='medusa')
+                self.assertIn(zeus, monster.defeated_by_gods.all())
+                self.assertIn("Unresolved god 'unknown-god'", output.getvalue())
+                self.assertTrue(MonsterDefeat.objects.filter(method='Unknown god defeat').exists())
+
+                rerun = StringIO()
+                call_command('seed_monster_defeats', stdout=rerun)
+                self.assertEqual(MonsterDefeat.objects.count(), 2)
+                self.assertIn('2 existing', rerun.getvalue())
+
     def test_seed_resolves_relations_and_is_idempotent(self):
         for command in (
             'seed_books',
