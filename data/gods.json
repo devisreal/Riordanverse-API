@@ -1932,5 +1932,169 @@
       "the-son-of-neptune"
     ],
     "weapon_slugs": []
+  },
+  {
+    "name": "Aeolus",
+    "expected_slug": "aeolus",
+    "wiki_url": "https://riordan.fandom.com/wiki/Aeolus",
+    "roman_name": null,
+    "mythology": "greek",
+    "tier": "minor",
+    "affiliation": "neutral",
+    "status": "immortal",
+    "domains": [
+      "winds",
+      "storm spirits",
+      "weather forecasting"
+    ],
+    "symbols": [
+      "wind bag",
+      "harp"
+    ],
+    "sacred_animals": [],
+    "sacred_plants": [],
+    "sacred_items": [
+      "harpy weather desk",
+      "master wind bag"
+    ],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "not_applicable",
+    "greek_aspect_personality": "Erratic, manic, obsessed with media ratings and weather forecasts, quickly shifting moods.",
+    "roman_aspect_personality": "Equally volatile master of winds.",
+    "roman_only": false,
+    "home": "Floating Island of Aeolia",
+    "description": "The Master of the Winds who operates a chaotic floating weather station above North America and attempts to execute demigods on Gaea's order.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "weapon_slugs": []
+  },
+  {
+    "name": "Eros",
+    "expected_slug": "eros",
+    "wiki_url": "https://riordan.fandom.com/wiki/Cupid",
+    "roman_name": "Cupid",
+    "mythology": "greek",
+    "tier": "minor",
+    "affiliation": "neutral",
+    "status": "immortal",
+    "domains": [
+      "love",
+      "desire",
+      "passion"
+    ],
+    "symbols": [
+      "bow and arrow",
+      "wings"
+    ],
+    "sacred_animals": [
+      "dove"
+    ],
+    "sacred_plants": [
+      "rose"
+    ],
+    "sacred_items": [
+      "invisible arrows of love and aversion"
+    ],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "not_applicable",
+    "greek_aspect_personality": "Passionate, unpredictable, beautiful god of love.",
+    "roman_aspect_personality": "As Cupid, aggressive, harsh, demanding brutal emotional honesty, tormenting lovers.",
+    "roman_only": false,
+    "home": "Mount Olympus / Salona Ruins, Croatia",
+    "description": "The god of love who brutally confronts Nico di Angelo and Jason Grace in the ruins of Salona, forcing Nico to reveal his secret feelings for Percy Jackson.",
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "weapon_slugs": []
+  },
+  {
+    "name": "Akhlys",
+    "expected_slug": "akhlys",
+    "wiki_url": "https://riordan.fandom.com/wiki/Akhlys",
+    "roman_name": null,
+    "mythology": "greek",
+    "tier": "primordial",
+    "affiliation": "independent",
+    "status": "immortal",
+    "domains": [
+      "misery",
+      "death mist",
+      "poisons"
+    ],
+    "symbols": [
+      "crutches",
+      "tear-stained shroud",
+      "poison droplets"
+    ],
+    "sacred_animals": [],
+    "sacred_plants": [
+      "nightshade"
+    ],
+    "sacred_items": [
+      "death mist shroud"
+    ],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "not_applicable",
+    "greek_aspect_personality": "Haggard, weeping, malicious embodiment of sorrow who delights in despair.",
+    "roman_aspect_personality": null,
+    "roman_only": false,
+    "home": "Tartarus (Edge of Night)",
+    "description": "The Primordial goddess of misery who grants Percy and Annabeth the Death Mist shroud in Tartarus before trying to poison them.",
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ],
+    "weapon_slugs": []
+  },
+  {
+    "name": "Nyx",
+    "expected_slug": "nyx",
+    "wiki_url": "https://riordan.fandom.com/wiki/Nyx",
+    "roman_name": null,
+    "mythology": "greek",
+    "tier": "primordial",
+    "affiliation": "independent",
+    "status": "immortal",
+    "domains": [
+      "night",
+      "darkness",
+      "shadows"
+    ],
+    "symbols": [
+      "black star-draped cloak",
+      "chariot of dark horses"
+    ],
+    "sacred_animals": [
+      "bat",
+      "owl"
+    ],
+    "sacred_plants": [],
+    "sacred_items": [
+      "veil of night"
+    ],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "not_applicable",
+    "greek_aspect_personality": "Vain, ancient, terrifying embodiment of night who is easily flattered and duped by demigods.",
+    "roman_aspect_personality": "As Nox, equally imposing mother of nocturnal horrors.",
+    "roman_only": false,
+    "home": "Mansion of Night, Tartarus",
+    "description": "The Primordial goddess of Night who dwells in the deepest abyss of Tartarus and is outwitted by Percy and Annabeth using flattery.",
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "weapon_slugs": []
   }
 ]

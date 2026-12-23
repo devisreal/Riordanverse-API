@@ -448,5 +448,16 @@
     ],
     "abilities": [],
     "weaknesses": []
+  },
+  {
+    "name": "Eidolons",
+    "expected_slug": "eidolons",
+    "wiki_url": "https://riordan.fandom.com/wiki/Eidolons",
+    "description": "Disembodied spirit entities of the Underworld sent by Gaea to possess demigods and incite conflict between Greeks and Romans.",
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena",
+      "the-house-of-hades"
+    ]
   }
 ]

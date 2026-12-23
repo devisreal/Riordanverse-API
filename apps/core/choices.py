@@ -206,6 +206,7 @@ MONSTER_ALLEGIANCE_CHOICES = (
     ('neutral', 'Neutral'),
     ('independent', 'Independent'),
     ('hades_servant', "Hades's Servant"),
+    ('gaea_army', "Gaea's Army"),
 )
 
 # ---------------------------------------------------------------------------

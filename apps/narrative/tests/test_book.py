@@ -196,6 +196,7 @@ class HeroesOfOlympusBookAPITests(BaseAPITestCase):
             'seed_titans',
             'seed_characters',
             'seed_monsters',
+            'seed_creatures',
         ):
             call_command(command, stdout=StringIO())
         call_command('seed_book_relationships', stdout=StringIO())
@@ -212,6 +213,15 @@ class HeroesOfOlympusBookAPITests(BaseAPITestCase):
                 'the-house-of-hades',
                 'the-blood-of-olympus',
             ],
+        )
+
+    def test_house_of_hades_detail_lists_damasen_as_main_character(self):
+        response = self.client.get(reverse('book-detail', kwargs={'slug': 'the-house-of-hades'}))
+
+        self.assertEqual(response.status_code, 200)
+        self.assertIn(
+            {'type': 'monster', 'slug': 'damasen', 'name': 'Damasen'},
+            response.data['main_characters'],
         )
 
     def test_multi_narrator_book_returns_all_narrator_slugs(self):

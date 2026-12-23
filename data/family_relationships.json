@@ -2749,5 +2749,208 @@
     "to_type": "character",
     "to_slug": "dakota",
     "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "gaea",
+    "to_type": "monster",
+    "to_slug": "porphyrion",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "gaea",
+    "to_type": "monster",
+    "to_slug": "alcyoneus",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "gaea",
+    "to_type": "monster",
+    "to_slug": "enceladus",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "gaea",
+    "to_type": "monster",
+    "to_slug": "polybotes",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "gaea",
+    "to_type": "monster",
+    "to_slug": "ephialtes",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "gaea",
+    "to_type": "monster",
+    "to_slug": "otis",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "gaea",
+    "to_type": "monster",
+    "to_slug": "clytius",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "gaea",
+    "to_type": "monster",
+    "to_slug": "mimas",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "gaea",
+    "to_type": "monster",
+    "to_slug": "orion",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "gaea",
+    "to_type": "monster",
+    "to_slug": "damasen",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "gaea",
+    "to_type": "monster",
+    "to_slug": "thoon",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "tartarus",
+    "to_type": "monster",
+    "to_slug": "porphyrion",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "tartarus",
+    "to_type": "monster",
+    "to_slug": "alcyoneus",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "tartarus",
+    "to_type": "monster",
+    "to_slug": "enceladus",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "tartarus",
+    "to_type": "monster",
+    "to_slug": "polybotes",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "tartarus",
+    "to_type": "monster",
+    "to_slug": "ephialtes",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "tartarus",
+    "to_type": "monster",
+    "to_slug": "otis",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "tartarus",
+    "to_type": "monster",
+    "to_slug": "clytius",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "tartarus",
+    "to_type": "monster",
+    "to_slug": "mimas",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "tartarus",
+    "to_type": "monster",
+    "to_slug": "orion",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "tartarus",
+    "to_type": "monster",
+    "to_slug": "damasen",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "tartarus",
+    "to_type": "monster",
+    "to_slug": "thoon",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "monster",
+    "from_slug": "porphyrion",
+    "to_type": "monster",
+    "to_slug": "periboia",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "poseidon",
+    "to_type": "character",
+    "to_slug": "phineas",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "poseidon",
+    "to_type": "character",
+    "to_slug": "sciron",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "poseidon",
+    "to_type": "character",
+    "to_slug": "arion",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "demeter",
+    "to_type": "character",
+    "to_slug": "arion",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "aphrodite",
+    "to_type": "god",
+    "to_slug": "eros",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "ares",
+    "to_type": "god",
+    "to_slug": "eros",
+    "relationship_type": "parent_of"
   }
 ]

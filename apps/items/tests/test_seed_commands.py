@@ -25,8 +25,8 @@ class WeaponSeedCommandTests(TestCase):
             call_command(command, stdout=output)
             outputs.append(output.getvalue())
 
-        self.assertEqual(Weapon.objects.count(), 56)
-        self.assertEqual(Weapon.objects.filter(wiki_url__isnull=False).count(), 41)
+        self.assertEqual(Weapon.objects.count(), 63)
+        self.assertEqual(Weapon.objects.filter(wiki_url__isnull=False).count(), 48)
         self.assertEqual(
             Weapon.objects.get(slug='riptide').wiki_url,
             'https://riordan.fandom.com/wiki/Riptide',
@@ -77,5 +77,5 @@ class WeaponSeedCommandTests(TestCase):
 
         rerun = StringIO()
         call_command('seed_items', stdout=rerun)
-        self.assertEqual(Weapon.objects.count(), 56)
-        self.assertIn('56 updated', rerun.getvalue())
+        self.assertEqual(Weapon.objects.count(), 63)
+        self.assertIn('63 updated', rerun.getvalue())

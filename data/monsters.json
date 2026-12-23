@@ -634,7 +634,8 @@
     "disguise_form": "Kelli, Goode High freshman cheerleader",
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth"
+      "the-battle-of-the-labyrinth",
+      "the-house-of-hades"
     ],
     "description": "Lead Empousa demon serving Kronos. Ambushes Percy at Goode High orientation before being stabbed from behind by Annabeth Chase."
   },
@@ -776,10 +777,12 @@
     "description": "Fire-breathing giant who steals Hermes's caduceus in 'The Staff of Serapis' / 'The Demigod Files'. Slain by Percy Jackson and Annabeth Chase."
   },
   {
-    "name": "Bronze Dragon",
+    "name": "Festus",
     "expected_slug": "bronze-dragon",
     "wiki_url": "https://riordan.fandom.com/wiki/Festus",
-    "aliases": [],
+    "aliases": [
+      "Bronze Dragon"
+    ],
     "monster_type": "mechanical",
     "allegiance": "olympian_ally",
     "can_reform": false,
@@ -792,7 +795,15 @@
     "weaknesses": [
       "damage to its mechanical components"
     ],
-    "description": "A bronze dragon automaton found in the Camp Half-Blood woods and restored by demigods."
+    "description": "A bronze dragon automaton found in the Camp Half-Blood woods and restored by demigods.",
+    "first_appearance_book_slug": "percy-jackson-and-the-bronze-dragon",
+    "books_appeared_in_slugs": [
+      "percy-jackson-and-the-bronze-dragon",
+      "the-lost-hero",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
   },
   {
     "name": "Talos",
@@ -863,7 +874,8 @@
     "description": "Immortal Gorgon, sister of Medusa and Euryale, with brass hands, sharp fangs, and living green snakes for hair.",
     "first_appearance_book_slug": "percy-jacksons-greek-heroes",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "the-son-of-neptune"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/Stheno"
   },
@@ -874,7 +886,8 @@
     "description": "Immortal Gorgon, sister of Medusa and Stheno, known for her bellowing brass roar and venomous serpent hair.",
     "first_appearance_book_slug": "percy-jacksons-greek-heroes",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "the-son-of-neptune"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/Euryale"
   },
@@ -888,5 +901,480 @@
     "books_appeared_in_slugs": [
       "son-of-magic"
     ]
+  },
+  {
+    "name": "Porphyrion",
+    "expected_slug": "porphyrion",
+    "wiki_url": "https://riordan.fandom.com/wiki/Porphyrion",
+    "aliases": [
+      "King of the Giants",
+      "Zeus's Bane"
+    ],
+    "monster_type": "giant",
+    "allegiance": "gaea_army",
+    "origin_myth": "Born from Gaea to oppose Zeus and overthrow Mount Olympus.",
+    "physical_description": "A forty-foot-tall giant with green skin, sea-serpent legs, and braided hair woven with weapons.",
+    "abilities": [
+      "superhuman strength",
+      "lightning immunity",
+      "weapon mastery",
+      "earth manipulation"
+    ],
+    "weaknesses": [
+      "can only be killed by a god and demigod fighting together"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Gaea and Tartarus",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-blood-of-olympus"
+    ],
+    "description": "The King of the Giants, born to oppose Zeus, who attempts to rise at the Wolf House and is slain in Athens by Zeus and Jason Grace."
+  },
+  {
+    "name": "Alcyoneus",
+    "expected_slug": "alcyoneus",
+    "wiki_url": "https://riordan.fandom.com/wiki/Alcyoneus",
+    "aliases": [
+      "Eldest Giant",
+      "Pluto's Bane"
+    ],
+    "monster_type": "giant",
+    "allegiance": "gaea_army",
+    "origin_myth": "Eldest of the Gigantes born to oppose Pluto.",
+    "physical_description": "A massive metallic giant with golden skin, dragon legs, and armor made of precious gems.",
+    "abilities": [
+      "invincibility within home territory",
+      "gem manipulation",
+      "resurrection in birth land"
+    ],
+    "weaknesses": [
+      "can be killed if dragged beyond his birth territory"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Gaea and Tartarus",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
+    ],
+    "description": "The eldest Giant, born to oppose Pluto, who is invincible in Alaska until Frank Zhang and Hazel Levesque drag him into Canada to destroy him."
+  },
+  {
+    "name": "Enceladus",
+    "expected_slug": "enceladus",
+    "wiki_url": "https://riordan.fandom.com/wiki/Enceladus",
+    "aliases": [
+      "Athena's Bane"
+    ],
+    "monster_type": "giant",
+    "allegiance": "gaea_army",
+    "origin_myth": "Giant born to oppose Athena.",
+    "physical_description": "A flame-breathing thirty-foot giant with bronze armor, dragon scales, and serpent legs.",
+    "abilities": [
+      "fire breathing",
+      "superhuman strength",
+      "seismic stomps"
+    ],
+    "weaknesses": [
+      "joint attack by a god and demigod"
+    ],
+    "notable_victims": [
+      "tristan-mclean"
+    ],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Gaea and Tartarus",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-blood-of-olympus"
+    ],
+    "description": "The flame-breathing Giant, born to oppose Athena, who kidnaps Tristan McLean in California and is later slain in Athens by Athena and Annabeth Chase."
+  },
+  {
+    "name": "Polybotes",
+    "expected_slug": "polybotes",
+    "wiki_url": "https://riordan.fandom.com/wiki/Polybotes",
+    "aliases": [
+      "Poseidon's Bane",
+      "Bane of Neptune"
+    ],
+    "monster_type": "giant",
+    "allegiance": "gaea_army",
+    "origin_myth": "Giant born to oppose Poseidon / Neptune.",
+    "physical_description": "A giant with blue-green skin, matted hair filled with sea-serpents and basilisk teeth, and armor covered in barnacles.",
+    "abilities": [
+      "turns water into poison",
+      "paralyzing touch",
+      "trident combat"
+    ],
+    "weaknesses": [
+      "joint strike by god and demigod"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Gaea and Tartarus",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-blood-of-olympus",
+      "the-house-of-hades"
+    ],
+    "description": "The Giant born to oppose Poseidon, who leads the attack on Camp Jupiter and is decapitated off the Aegean coast by Kymopoleia and Percy Jackson."
+  },
+  {
+    "name": "Ephialtes",
+    "expected_slug": "ephialtes",
+    "wiki_url": "https://riordan.fandom.com/wiki/Ephialtes",
+    "aliases": [
+      "Dionysus's Bane",
+      "Aloadae Twin"
+    ],
+    "monster_type": "giant",
+    "allegiance": "gaea_army",
+    "origin_myth": "One of the twin Aloadae giants born to oppose Dionysus.",
+    "physical_description": "A twelve-foot giant with snake legs, braided hair adorned with gold coins, and elaborate theatrical armor.",
+    "abilities": [
+      "superhuman jumping",
+      "weapon mastery",
+      "theatrical magic"
+    ],
+    "weaknesses": [
+      "vulnerable to Dionysus's thyrsus and joint demigod strikes"
+    ],
+    "notable_victims": [
+      "nico-di-angelo"
+    ],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Gaea and Tartarus",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena",
+      "the-blood-of-olympus"
+    ],
+    "description": "One of the twin Giants born to oppose Dionysus, who captures Nico di Angelo in a bronze jar and is slain in the Colosseum by Bacchus, Percy, and Jason."
+  },
+  {
+    "name": "Otis",
+    "expected_slug": "otis",
+    "wiki_url": "https://riordan.fandom.com/wiki/Otis_(Giant)",
+    "aliases": [
+      "Dionysus's Bane",
+      "Aloadae Twin"
+    ],
+    "monster_type": "giant",
+    "allegiance": "gaea_army",
+    "origin_myth": "One of the twin Aloadae giants born to oppose Dionysus.",
+    "physical_description": "A twin giant with snake legs who frequently wears bizarre costumes, including ballet tutus and tiaras.",
+    "abilities": [
+      "superhuman strength",
+      "resilience",
+      "twin coordination"
+    ],
+    "weaknesses": [
+      "vulnerable to Dionysus's thyrsus and joint demigod strikes"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Gaea and Tartarus",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena",
+      "the-blood-of-olympus"
+    ],
+    "description": "One of the twin Giants born to oppose Dionysus, known for his eccentric costumes, who is defeated alongside his brother Ephialtes in Rome and Athens."
+  },
+  {
+    "name": "Clytius",
+    "expected_slug": "clytius",
+    "wiki_url": "https://riordan.fandom.com/wiki/Clytius",
+    "aliases": [
+      "Hecate's Bane",
+      "Shadow Giant"
+    ],
+    "monster_type": "giant",
+    "allegiance": "gaea_army",
+    "origin_myth": "Giant born to oppose Hecate.",
+    "physical_description": "A shadow-cloaked giant in stygian darkness whose body absorbs fire and magic, speaking in hollow smoke echoes.",
+    "abilities": [
+      "magic absorption",
+      "shadow manipulation",
+      "fire extinguishment",
+      "darkness aura"
+    ],
+    "weaknesses": [
+      "hades stygian fire and Hecate's sacred torches"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Gaea and Tartarus",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "description": "The shadow Giant, born to oppose Hecate, who absorbs magic and fire until he is burned to ashes by Hecate and defeated by the Seven at the Necromanteion."
+  },
+  {
+    "name": "Mimas",
+    "expected_slug": "mimas",
+    "wiki_url": "https://riordan.fandom.com/wiki/Mimas",
+    "aliases": [
+      "Hephaestus's Bane"
+    ],
+    "monster_type": "giant",
+    "allegiance": "gaea_army",
+    "origin_myth": "Giant born to oppose Hephaestus.",
+    "physical_description": "A heavy giant clad in thick black iron armor carrying heavy sledgehammers and burning coals.",
+    "abilities": [
+      "disarming thermal aura",
+      "heavy iron armor",
+      "superhuman strength"
+    ],
+    "weaknesses": [
+      "predictable movement, panic tactics, joint god/demigod strikes"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Gaea and Tartarus",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "description": "The Giant born to oppose Hephaestus, who ambushes Annabeth and Piper in Sparta and is crushed under a falling statue of Ares."
+  },
+  {
+    "name": "Orion",
+    "expected_slug": "orion",
+    "wiki_url": "https://riordan.fandom.com/wiki/Orion",
+    "aliases": [
+      "The Hunter",
+      "Artemis and Apollo's Bane"
+    ],
+    "monster_type": "giant",
+    "allegiance": "gaea_army",
+    "origin_myth": "Giant hunter born to oppose Apollo and Artemis.",
+    "physical_description": "A tall, handsome giant hunter with mechanical night-vision eye implants and a quiver of explosive arrows.",
+    "abilities": [
+      "master archery",
+      "tracking",
+      "cybernetic mechanical vision",
+      "explosive arrows"
+    ],
+    "weaknesses": [
+      "bellona's blessed strength and strangulation by praetor cloak"
+    ],
+    "notable_victims": [
+      "phoebe-hunter"
+    ],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Gaea and Tartarus",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "description": "The Giant hunter born to oppose Apollo and Artemis, who ruthlessly tracks Reyna, Nico, and the Athena Parthenos until Reyna strangles him with her cloak."
+  },
+  {
+    "name": "Damasen",
+    "expected_slug": "damasen",
+    "wiki_url": "https://riordan.fandom.com/wiki/Damasen",
+    "aliases": [
+      "The Peaceful Giant",
+      "Ares's Bane"
+    ],
+    "monster_type": "giant",
+    "allegiance": "olympian_ally",
+    "origin_myth": "Giant born to oppose Ares / Mars, cursed to peaceful farming for slaying the Maeonian Drakon.",
+    "physical_description": "A gentle, red-skinned giant with a rustic leather apron and beard, wielding a bone sword and sheep shears.",
+    "abilities": [
+      "drakon slaying",
+      "herbology healing",
+      "immense physical power"
+    ],
+    "weaknesses": [
+      "bound to his field in Tartarus unless summoned by dire need"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Gaea and Tartarus",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "description": "The peaceful Giant born to oppose Ares, who rejects Gaea, heals Percy and Annabeth in Tartarus, and fights Tartarus himself to secure their escape."
+  },
+  {
+    "name": "Periboia",
+    "expected_slug": "periboia",
+    "wiki_url": "https://riordan.fandom.com/wiki/Periboia",
+    "aliases": [
+      "Daughter of Porphyrion"
+    ],
+    "monster_type": "giant",
+    "allegiance": "gaea_army",
+    "origin_myth": "Youngest giantess daughter of Porphyrion.",
+    "physical_description": "A fierce giantess warrior with braided hair and hunting spears.",
+    "abilities": [
+      "spear fighting",
+      "superhuman strength"
+    ],
+    "weaknesses": [
+      "vulnerable to Aphrodite's charm and demigod strikes"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Porphyrion",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "description": "The youngest giantess daughter of Porphyrion, who fights at the Parthenon in Athens and is slain by Piper McLean and Aphrodite."
+  },
+  {
+    "name": "Thoon",
+    "expected_slug": "thoon",
+    "wiki_url": "https://riordan.fandom.com/wiki/Thoon",
+    "aliases": [
+      "Fate's Bane"
+    ],
+    "monster_type": "giant",
+    "allegiance": "gaea_army",
+    "origin_myth": "Giant born to oppose the Moirai (the Fates).",
+    "physical_description": "A massive lumbering giant carrying heavy iron cleavers.",
+    "abilities": [
+      "cleaver combat",
+      "superhuman strength"
+    ],
+    "weaknesses": [
+      "vulnerable to the cudgels of the Fates"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Gaea and Tartarus",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "description": "The Giant born to oppose the Fates, who is bludgeoned to death by the Moirai with bronze clubs during the battle at the Parthenon."
+  },
+  {
+    "name": "Lycaon",
+    "expected_slug": "lycaon",
+    "wiki_url": "https://riordan.fandom.com/wiki/Lycaon",
+    "aliases": [
+      "The First Werewolf",
+      "King of Arcadia"
+    ],
+    "monster_type": "shapeshifter",
+    "allegiance": "gaea_army",
+    "origin_myth": "Ancient King of Arcadia transformed by Zeus into the first werewolf for serving human flesh.",
+    "physical_description": "A ravenous humanoid wolf with matted dark fur, red eyes, and deadly fangs.",
+    "abilities": [
+      "werewolf transformation",
+      "pack command",
+      "silver vulnerability immunity"
+    ],
+    "weaknesses": [
+      "silver weapons",
+      "hunting hounds of Artemis"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Mortal King cursed by Zeus",
+    "disguise_form": "Human king in dark coat",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-blood-of-olympus"
+    ],
+    "description": "The King of Arcadia and first werewolf who hunts Jason Grace in Quebec and later attacks Reyna and Nico in Lisbon."
+  },
+  {
+    "name": "Arachne",
+    "expected_slug": "arachne",
+    "wiki_url": "https://riordan.fandom.com/wiki/Arachne",
+    "aliases": [
+      "The Weaver Monster"
+    ],
+    "monster_type": "hybrid_monster",
+    "allegiance": "gaea_army",
+    "origin_myth": "Mortal weaver cursed by Athena into a giant half-woman half-spider monster.",
+    "physical_description": "A massive terrifying spider monster with a human female torso, eight hairy spider legs, and venomous fangs.",
+    "abilities": [
+      "master silk weaving",
+      "indestructible webbing",
+      "paralyzing venom"
+    ],
+    "weaknesses": [
+      "pride in weaving",
+      "fragile wooden architecture"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Idmon of Colophon",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena",
+      "the-house-of-hades"
+    ],
+    "description": "The giant spider monster who guards the Athena Parthenos in Rome, tricked into weaving her own trap by Annabeth Chase before dragging Percy and Annabeth into Tartarus."
   }
 ]

@@ -1,3 +1,6 @@
+from io import StringIO
+
+from django.core.management import call_command
 from django.urls import reverse
 
 from apps.bestiary.models import CreatureMember, MonsterDefeat
@@ -65,6 +68,34 @@ class MonsterListViewTests(BaseAPITestCase):
         make_monster(name='Dragon', monster_type='dragon')
         response = self.client.get(reverse('monster-list'), {'monster_type': 'dragon'})
         self.assertEqual(len(response.data['data']), 1)
+
+    def test_filter_by_gaea_army_returns_giants_but_not_damasen(self):
+        for command in ('seed_books', 'seed_gods', 'seed_titans', 'seed_characters'):
+            call_command(command, stdout=StringIO())
+        call_command('seed_monsters', stdout=StringIO())
+
+        response = self.client.get(reverse('monster-list'), {'allegiance': 'gaea_army'})
+
+        slugs = {monster['slug'] for monster in response.data['data']}
+        self.assertEqual(
+            slugs,
+            {
+                'porphyrion',
+                'alcyoneus',
+                'enceladus',
+                'polybotes',
+                'ephialtes',
+                'otis',
+                'clytius',
+                'mimas',
+                'orion',
+                'periboia',
+                'thoon',
+                'lycaon',
+                'arachne',
+            },
+        )
+        self.assertNotIn('damasen', slugs)
 
     def test_invalid_monster_type_returns_400(self):
         response = self.client.get(reverse('monster-list'), {'monster_type': 'not-a-type'})
