@@ -187,5 +187,39 @@
     "book_slug": null,
     "method": "Strangled Cacus to death in his Aventine cavern after the giant stole Geryon's red cattle",
     "is_myth": true
+  },
+  {
+    "monster_slug": "ma-gasket",
+    "defeated_by_slug": "leo-valdez",
+    "god_slugs": [],
+    "book_slug": "the-lost-hero",
+    "method": "Leo Valdez operates automated monorail machinery and heavy crane equipment to drop engine blocks on Ma Gasket.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "sump",
+    "defeated_by_slug": "leo-valdez",
+    "god_slugs": [],
+    "book_slug": "the-lost-hero",
+    "method": "Leo tricks Sump into a mechanical trap and crushes him with heavy assembly line machinery.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "torque",
+    "defeated_by_slug": "leo-valdez",
+    "god_slugs": [],
+    "book_slug": "the-lost-hero",
+    "method": "Leo manipulates autoplant equipment to smash Torque with industrial machinery.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "enceladus",
+    "defeated_by_slug": "jason-grace",
+    "god_slugs": [
+      "zeus"
+    ],
+    "book_slug": "the-lost-hero",
+    "method": "Jason Grace prays to Jupiter, driving his weapon into Enceladus while a massive lightning bolt splits the earth and drops the giant into Tartarus.",
+    "is_myth": false
   }
 ]

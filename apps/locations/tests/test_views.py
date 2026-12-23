@@ -1,3 +1,6 @@
+from io import StringIO
+
+from django.core.management import call_command
 from django.urls import reverse
 
 from apps.core.tests.base import BaseAPITestCase
@@ -29,6 +32,24 @@ class LocationListViewTests(BaseAPITestCase):
     def test_detail_returns_200(self):
         response = self.client.get(reverse('location-detail', kwargs={'slug': 'the-underworld'}))
         self.assertEqual(response.status_code, 200)
+
+    def test_seeded_chateau_frontenac_detail_shows_boreas_as_controller(self):
+        for command in (
+            'seed_books',
+            'seed_gods',
+            'seed_titans',
+            'seed_characters',
+            'seed_monsters',
+        ):
+            call_command(command, stdout=StringIO())
+        call_command('seed_locations', stdout=StringIO())
+
+        response = self.client.get(reverse('location-detail', kwargs={'slug': 'chateau-frontenac'}))
+
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(
+            response.data['controlled_by'], {'type': 'god', 'slug': 'boreas', 'name': 'Boreas'}
+        )
 
     def test_detail_returns_404_for_unknown(self):
         response = self.client.get(reverse('location-detail', kwargs={'slug': 'no-place'}))

@@ -45,6 +45,17 @@ class MonsterListViewTests(BaseAPITestCase):
         response = self.client.get(reverse('monster-list'), {'defeated_by': 'percy-jackson'})
         self.assertEqual(len(response.data['data']), 1)
 
+    def test_seeded_the_lost_hero_zeus_defeat_is_filterable(self):
+        for command in ('seed_books', 'seed_gods', 'seed_titans', 'seed_characters'):
+            call_command(command, stdout=StringIO())
+        call_command('seed_monsters', stdout=StringIO())
+        call_command('seed_monster_defeats', stdout=StringIO())
+
+        response = self.client.get(reverse('monster-list'), {'defeated_by_god': 'zeus'})
+
+        self.assertEqual(response.status_code, 200)
+        self.assertIn('enceladus', {item['slug'] for item in response.data['data']})
+
     def test_filter_by_defeat_book(self):
         percy = make_character(name='Percy Jackson')
         book = make_book(title='The Sea of Monsters', book_number=2)
@@ -109,6 +120,10 @@ class MonsterListViewTests(BaseAPITestCase):
                 'thoon',
                 'lycaon',
                 'arachne',
+                'ma-gasket',
+                'sump',
+                'torque',
+                'dylan',
             },
         )
         self.assertNotIn('damasen', slugs)

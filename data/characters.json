@@ -1828,7 +1828,8 @@
     "lore_notes": "Leads Cabin 9 forge work during the Battle of Manhattan.",
     "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-lost-hero"
     ],
     "mortal_parent_name": "Mrs. Mason"
   },
@@ -3199,7 +3200,8 @@
     "first_appearance_book_slug": "the-titans-curse",
     "books_appeared_in_slugs": [
       "the-titans-curse",
-      "the-demigod-files"
+      "the-demigod-files",
+      "the-lost-hero"
     ],
     "mortal_parent_name": null
   },
@@ -4864,6 +4866,590 @@
       "the-mark-of-athena",
       "the-blood-of-olympus",
       "the-house-of-hades"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Tristan McLean",
+    "expected_slug": "tristan-mclean",
+    "wiki_url": "https://riordan.fandom.com/wiki/Tristan_McLean",
+    "aliases": [
+      "Tristan McLean"
+    ],
+    "character_type": "mortal",
+    "species": "human",
+    "gender": "male",
+    "status": "alive",
+    "greek_or_roman": "neither",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": null,
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "dark",
+      "hair_description": "handsome movie star features with dark hair",
+      "eye_color": "brown",
+      "build": "slender",
+      "height": "tall",
+      "notable_features": [
+        "Cherokee heritage",
+        "film star appearance"
+      ]
+    },
+    "personality_traits": [
+      "caring",
+      "artistic",
+      "troubled by visions",
+      "protective"
+    ],
+    "special_states": [
+      "Kidnapped by Enceladus and held hostage on Mount Diablo, rescued by Piper, Jason, and Leo in The Lost Hero."
+    ],
+    "quote": null,
+    "description": "A famous Cherokee movie star and father of Piper McLean who is kidnapped by the giant Enceladus to force Piper to betray her friends.",
+    "lore_notes": "Father of Piper McLean with Aphrodite.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Drew Tanaka",
+    "expected_slug": "drew-tanaka",
+    "wiki_url": "https://riordan.fandom.com/wiki/Drew_Tanaka",
+    "aliases": [
+      "Drew"
+    ],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "female",
+    "status": "alive",
+    "greek_or_roman": "greek",
+    "age_first_appearance": 16,
+    "empathy_link_slug": null,
+    "cabin_number": 10,
+    "affiliation": [
+      "camp_half_blood"
+    ],
+    "fatal_flaw": "vanity and cruel gossip",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "dark",
+      "hair_description": "long dark hair",
+      "eye_color": "brown",
+      "build": "slender",
+      "height": "average",
+      "notable_features": [
+        "heavy makeup",
+        "designer clothes"
+      ]
+    },
+    "personality_traits": [
+      "tyrannical",
+      "vain",
+      "gossipy",
+      "spiteful"
+    ],
+    "special_states": [],
+    "quote": null,
+    "description": "A demigod daughter of Aphrodite and former head counselor of Cabin 10 who rules through charmspeak until challenged and deposed by Piper McLean.",
+    "lore_notes": "Daughter of Aphrodite with charmspeak ability.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Clovis",
+    "expected_slug": "clovis",
+    "wiki_url": "https://riordan.fandom.com/wiki/Clovis",
+    "aliases": [
+      "Counselor of Hypnos Cabin"
+    ],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "male",
+    "status": "alive",
+    "greek_or_roman": "greek",
+    "age_first_appearance": 15,
+    "empathy_link_slug": null,
+    "cabin_number": 15,
+    "affiliation": [
+      "camp_half_blood"
+    ],
+    "fatal_flaw": "extreme drowsiness",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "blond",
+      "hair_description": "disheveled blond hair",
+      "eye_color": "blue",
+      "build": "chubby",
+      "height": "average",
+      "notable_features": [
+        "pajamas",
+        "fluffy pillow",
+        "drooping eyelids"
+      ]
+    },
+    "personality_traits": [
+      "sleepy",
+      "knowledgeable about dreams",
+      "easygoing"
+    ],
+    "special_states": [],
+    "quote": null,
+    "description": "A demigod son of Hypnos and head counselor of Cabin 15 who helps Jason understand his lost memories and divine dream mechanics.",
+    "lore_notes": "Son of Hypnos who sleeps constantly in Cabin 15.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Nyssa Barrera",
+    "expected_slug": "nyssa-barrera",
+    "wiki_url": "https://riordan.fandom.com/wiki/Nyssa_Barrera",
+    "aliases": [
+      "Nyssa"
+    ],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "female",
+    "status": "alive",
+    "greek_or_roman": "greek",
+    "age_first_appearance": 16,
+    "empathy_link_slug": null,
+    "cabin_number": 9,
+    "affiliation": [
+      "camp_half_blood"
+    ],
+    "fatal_flaw": null,
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "dark",
+      "hair_description": "dark hair tied back",
+      "eye_color": "brown",
+      "build": "muscular",
+      "height": "average",
+      "notable_features": [
+        "grease smudges",
+        "tool belt"
+      ]
+    },
+    "personality_traits": [
+      "practical",
+      "hardworking",
+      "determined"
+    ],
+    "special_states": [],
+    "quote": null,
+    "description": "A demigod daughter of Hephaestus and senior member of Cabin 9 who assists Leo Valdez in the armory and forge.",
+    "lore_notes": "Daughter of Hephaestus.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Butch Walker",
+    "expected_slug": "butch-walker",
+    "wiki_url": "https://riordan.fandom.com/wiki/Butch_Walker",
+    "aliases": [
+      "Butch"
+    ],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "male",
+    "status": "alive",
+    "greek_or_roman": "greek",
+    "age_first_appearance": 17,
+    "empathy_link_slug": null,
+    "cabin_number": 14,
+    "affiliation": [
+      "camp_half_blood"
+    ],
+    "fatal_flaw": null,
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "shaved",
+      "hair_description": "shaved head",
+      "eye_color": "brown",
+      "build": "burly and muscular",
+      "height": "tall",
+      "notable_features": [
+        "rainbow tattoo on arm"
+      ]
+    },
+    "personality_traits": [
+      "tough",
+      "protective of pegasi",
+      "straightforward"
+    ],
+    "special_states": [],
+    "quote": null,
+    "description": "A burly demigod son of Iris and counselor of Cabin 14 who flies the pegasus chariot to rescue Jason, Piper, and Leo at the Grand Canyon.",
+    "lore_notes": "Son of Iris with a rainbow tattoo.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Zethes",
+    "expected_slug": "zethes",
+    "wiki_url": "https://riordan.fandom.com/wiki/Zethes",
+    "aliases": [
+      "Boread"
+    ],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "male",
+    "status": "immortal",
+    "greek_or_roman": "greek",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": "vanity and obsession with girls",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "dark",
+      "hair_description": "spiky hair, disco style",
+      "eye_color": "brown",
+      "build": "muscular",
+      "height": "tall",
+      "notable_features": [
+        "purple feathered wings",
+        "carrying a sword"
+      ]
+    },
+    "personality_traits": [
+      "flirtatious",
+      "vain",
+      "arrogant",
+      "hot-headed"
+    ],
+    "special_states": [],
+    "quote": null,
+    "description": "A purple-winged demigod son of Boreas and brother of Calais who guards Boreas's palace in Quebec and flirts with Piper McLean.",
+    "lore_notes": "Boread son of Boreas.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Calais",
+    "expected_slug": "calais",
+    "wiki_url": "https://riordan.fandom.com/wiki/Calais",
+    "aliases": [
+      "Cal",
+      "Boread"
+    ],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "male",
+    "status": "immortal",
+    "greek_or_roman": "greek",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": "obsession with hockey and smashing things",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "dark",
+      "hair_description": "shaggy dark hair",
+      "eye_color": "brown",
+      "build": "large and heavy",
+      "height": "tall",
+      "notable_features": [
+        "purple feathered wings",
+        "missing teeth",
+        "hockey jersey"
+      ]
+    },
+    "personality_traits": [
+      "simple-minded",
+      "aggressive",
+      "obsessed with hockey"
+    ],
+    "special_states": [],
+    "quote": null,
+    "description": "A purple-winged demigod son of Boreas and brother of Zethes who loves hockey and smashing things.",
+    "lore_notes": "Boread son of Boreas.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Midas",
+    "expected_slug": "midas",
+    "wiki_url": "https://riordan.fandom.com/wiki/Midas",
+    "aliases": [
+      "Midas"
+    ],
+    "character_type": "mortal",
+    "species": "human",
+    "gender": "male",
+    "status": "deceased",
+    "greek_or_roman": "greek",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": "unquenchable greed",
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "gray",
+      "hair_description": "gray hair under a velvet red cap",
+      "eye_color": "brown",
+      "build": "rotund",
+      "height": "average",
+      "notable_features": [
+        "donkey ears hidden under cap",
+        "golden touch"
+      ]
+    },
+    "personality_traits": [
+      "greedy",
+      "arrogant",
+      "materialistic",
+      "foolish"
+    ],
+    "special_states": [
+      "Resurrected from the Underworld by Gaea, turns Leo and Piper to gold before being struck by lightning in The Lost Hero."
+    ],
+    "quote": null,
+    "description": "The ancient king of Phrygia with the golden touch, resurrected by Gaea in Omaha, who turns Leo and Piper into gold statues.",
+    "lore_notes": "Resurrected ancient king.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Lityerses",
+    "expected_slug": "lityerses",
+    "wiki_url": "https://riordan.fandom.com/wiki/Lityerses",
+    "aliases": [
+      "Lit"
+    ],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "male",
+    "status": "alive",
+    "greek_or_roman": "greek",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": "bloodlust and arrogance",
+    "can_see_through_mist": true,
+    "has_adhd": true,
+    "has_dyslexia": true,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "blond",
+      "hair_description": "cropped blond hair",
+      "eye_color": "blue",
+      "build": "athletic swordsman",
+      "height": "tall",
+      "notable_features": [
+        "wearing sword-fighting tunic",
+        "twin swords"
+      ]
+    },
+    "personality_traits": [
+      "bloodthirsty",
+      "arrogant",
+      "skilled in combat"
+    ],
+    "special_states": [
+      "Resurrected by Gaea to serve his father Midas in Omaha."
+    ],
+    "quote": null,
+    "description": "The demigod son of Midas known as the Reaper of Men, resurrected by Gaea to fight as a master swordsman in Omaha.",
+    "lore_notes": "Demigod son of Midas.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Mellie",
+    "expected_slug": "mellie",
+    "wiki_url": "https://riordan.fandom.com/wiki/Mellie",
+    "aliases": [
+      "Mellie the Aura"
+    ],
+    "character_type": "nymph",
+    "species": "nymph",
+    "gender": "female",
+    "status": "alive",
+    "greek_or_roman": "greek",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": null,
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "white",
+      "hair_description": "breezy white floating hair",
+      "eye_color": "blue",
+      "build": "petite",
+      "height": "short",
+      "notable_features": [
+        "floating aura form",
+        "wind-like dress"
+      ]
+    },
+    "personality_traits": [
+      "nervous",
+      "kind-hearted",
+      "helpful",
+      "resourceful"
+    ],
+    "special_states": [],
+    "quote": null,
+    "description": "A gentle wind nymph (aura) and assistant to Aeolus who helps Jason, Piper, and Leo escape when Aeolus orders their death.",
+    "lore_notes": "Aura breeze nymph.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Jane",
+    "expected_slug": "jane",
+    "wiki_url": "https://riordan.fandom.com/wiki/Jane",
+    "aliases": [
+      "Ms. Jane"
+    ],
+    "character_type": "mortal",
+    "species": "human",
+    "gender": "female",
+    "status": "alive",
+    "greek_or_roman": "neither",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": null,
+    "can_see_through_mist": false,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "brown",
+      "hair_description": "strict bun",
+      "eye_color": "brown",
+      "build": "slim",
+      "height": "average",
+      "notable_features": [
+        "business suit",
+        "strict demeanor"
+      ]
+    },
+    "personality_traits": [
+      "strict",
+      "controlling",
+      "unloving"
+    ],
+    "special_states": [
+      "Controlled by Medea's charmspeak magic to manipulate Tristan McLean."
+    ],
+    "quote": null,
+    "description": "Tristan McLean's stern mortal assistant who falls under Medea's magical control to isolate Tristan McLean.",
+    "lore_notes": "Mortal assistant controlled by Medea.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
     ],
     "mortal_parent_name": null
   }

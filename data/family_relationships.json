@@ -2952,5 +2952,103 @@
     "to_type": "god",
     "to_slug": "eros",
     "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "aphrodite",
+    "to_type": "character",
+    "to_slug": "drew-tanaka",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "hypnos",
+    "to_type": "character",
+    "to_slug": "clovis",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "hephaestus",
+    "to_type": "character",
+    "to_slug": "nyssa-barrera",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "iris",
+    "to_type": "character",
+    "to_slug": "butch-walker",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "boreas",
+    "to_type": "character",
+    "to_slug": "zethes",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "boreas",
+    "to_type": "character",
+    "to_slug": "calais",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "character",
+    "from_slug": "zethes",
+    "to_type": "character",
+    "to_slug": "calais",
+    "relationship_type": "sibling_of"
+  },
+  {
+    "from_type": "character",
+    "from_slug": "midas",
+    "to_type": "character",
+    "to_slug": "lityerses",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "character",
+    "from_slug": "tristan-mclean",
+    "to_type": "character",
+    "to_slug": "piper-mclean",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "boreas",
+    "to_type": "character",
+    "to_slug": "mellie",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "monster",
+    "from_slug": "typhon",
+    "to_type": "monster",
+    "to_slug": "dylan",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "monster",
+    "from_slug": "echidna",
+    "to_type": "monster",
+    "to_slug": "dylan",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "monster",
+    "from_slug": "ma-gasket",
+    "to_type": "monster",
+    "to_slug": "sump",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "monster",
+    "from_slug": "ma-gasket",
+    "to_type": "monster",
+    "to_slug": "torque",
+    "relationship_type": "parent_of"
   }
 ]

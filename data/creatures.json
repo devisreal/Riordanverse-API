@@ -459,5 +459,35 @@
       "the-mark-of-athena",
       "the-house-of-hades"
     ]
+  },
+  {
+    "name": "Storm Spirits",
+    "expected_slug": "storm-spirits",
+    "wiki_url": "https://riordan.fandom.com/wiki/Storm_Spirit",
+    "description": "Chaotic storm spirits (anemoi thuellai) taking the shape of dark wind vortexes or smoky humanoids, serving Aeolus, Medea, or Gaea.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ]
+  },
+  {
+    "name": "Earthborn",
+    "expected_slug": "earthborn",
+    "wiki_url": "https://riordan.fandom.com/wiki/Gegeines",
+    "description": "Six-armed earthborn giants who wear loincloths and hurl heavy boulders, created by Gaea to serve the Gigantes.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ]
+  },
+  {
+    "name": "Lycanthropes",
+    "expected_slug": "lycanthropes",
+    "wiki_url": "https://riordan.fandom.com/wiki/Lycanthrope",
+    "description": "Savage lupine shapeshifters led by King Lycaon who serve Gaea as hunting packs across North America.",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ]
   }
 ]

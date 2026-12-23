@@ -1376,5 +1376,139 @@
       "the-house-of-hades"
     ],
     "description": "The giant spider monster who guards the Athena Parthenos in Rome, tricked into weaving her own trap by Annabeth Chase before dragging Percy and Annabeth into Tartarus."
+  },
+  {
+    "name": "Ma Gasket",
+    "expected_slug": "ma-gasket",
+    "wiki_url": "https://riordan.fandom.com/wiki/Ma_Gasket",
+    "aliases": [
+      "Gasket"
+    ],
+    "monster_type": "cyclops",
+    "allegiance": "gaea_army",
+    "serves_gaea": true,
+    "origin_myth": "Ancient Northern Cyclops matriarch.",
+    "physical_description": "A massive one-eyed Cyclops wearing a chain-mail muumuu and carrying heavy iron wrenches.",
+    "abilities": [
+      "superhuman strength",
+      "fire resistance",
+      "metalworking"
+    ],
+    "weaknesses": [
+      "vulnerable single eye",
+      "susceptible to mechanical traps"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Poseidon",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "description": "The matriarch of a trio of Northern Cyclopes in Detroit who attempts to cook Jason, Piper, and Leo before being crushed by factory machinery."
+  },
+  {
+    "name": "Sump",
+    "expected_slug": "sump",
+    "wiki_url": "https://riordan.fandom.com/wiki/Sump",
+    "aliases": [
+      "Sourt"
+    ],
+    "monster_type": "cyclops",
+    "allegiance": "gaea_army",
+    "serves_gaea": true,
+    "origin_myth": "Northern Cyclops son of Mama Gasket.",
+    "physical_description": "A tall, brute Cyclops with greasy hair and leather smithing clothes.",
+    "abilities": [
+      "superhuman strength",
+      "fire immunity",
+      "blacksmithing"
+    ],
+    "weaknesses": [
+      "low intelligence",
+      "single eye"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Poseidon",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "description": "A Northern Cyclops in Detroit who assists Mama Gasket in trapping demigods before being outwitted by Leo Valdez."
+  },
+  {
+    "name": "Torque",
+    "expected_slug": "torque",
+    "wiki_url": "https://riordan.fandom.com/wiki/Torque",
+    "aliases": [],
+    "monster_type": "cyclops",
+    "allegiance": "gaea_army",
+    "serves_gaea": true,
+    "origin_myth": "Northern Cyclops son of Mama Gasket.",
+    "physical_description": "A heavy-set Cyclops with tool belts and crude iron weapons.",
+    "abilities": [
+      "superhuman strength",
+      "fire resistance"
+    ],
+    "weaknesses": [
+      "single eye",
+      "slow reflexes"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Poseidon",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "description": "A Northern Cyclops in Detroit defeated when Leo operates heavy factory cranes against his group."
+  },
+  {
+    "name": "Dylan",
+    "expected_slug": "dylan",
+    "wiki_url": "https://riordan.fandom.com/wiki/Dylan",
+    "aliases": [
+      "Dylan the Ventus"
+    ],
+    "monster_type": "nature_spirit",
+    "allegiance": "gaea_army",
+    "serves_gaea": true,
+    "origin_myth": "Anemoi Thuellai storm spirit serving Medea and Gaea.",
+    "physical_description": "A swirling dark storm spirit with smoky lightning tendrils and glowing eyes.",
+    "abilities": [
+      "flight",
+      "lightning manipulation",
+      "wind vortex generation",
+      "shapeshifting"
+    ],
+    "weaknesses": [
+      "imperial gold",
+      "celestial bronze"
+    ],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "spoils_of_war": null,
+    "parent_entity": "Typhon and Echidna",
+    "disguise_form": "Wilderness School student in a denim jacket",
+    "first_appearance_book_slug": "the-lost-hero",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "description": "A rogue storm spirit (ventus) disguised as a Wilderness School student who ambushes Jason, Piper, and Leo on the Grand Canyon Skywalk."
   }
 ]

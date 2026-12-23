@@ -512,5 +512,57 @@
         "slug": "chimera"
       }
     ]
+  },
+  {
+    "title": "Quest to Rescue Hera",
+    "expected_slug": "quest-to-rescue-hera",
+    "wiki_url": "https://riordan.fandom.com/wiki/Quest_for_Hera",
+    "book_slug": "the-lost-hero",
+    "prophecy_slug": "the-lost-hero-prophecy",
+    "led_by_slug": "jason-grace",
+    "objective": "Rescue Hera from her earthen cage at the Wolf House and free Tristan McLean from Enceladus before the winter solstice.",
+    "initiated_by": "rachel-elizabeth-dare",
+    "location_slugs": [
+      "camp-half-blood",
+      "grand-canyon",
+      "monocle-motors",
+      "chateau-frontenac",
+      "aeolia",
+      "medeas-department-store",
+      "midas-mansion",
+      "mount-diablo",
+      "the-wolf-house"
+    ],
+    "monster_slugs": [
+      "lycaon",
+      "enceladus",
+      "porphyrion"
+    ],
+    "item_slugs": [
+      "ivlivs",
+      "katoptris",
+      "leos-magical-toolbelt",
+      "heras-cage"
+    ],
+    "description": "The winter demigod quest across North America led by Jason Grace, Piper McLean, and Leo Valdez to free Hera and rescue Tristan McLean.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "gleeson-hedge"
+      }
+    ],
+    "casualties": []
   }
 ]

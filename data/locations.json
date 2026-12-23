@@ -947,5 +947,206 @@
     "earlier_mention_book_slug": null,
     "description": "A high hill dotted with marble temples, altars, and statues dedicated to the Roman pantheon overlooking the legion's camp.",
     "location_order": 350
+  },
+  {
+    "name": "Grand Canyon",
+    "expected_slug": "grand-canyon",
+    "wiki_url": "https://riordan.fandom.com/wiki/Grand_Canyon",
+    "location_type": "mountain",
+    "real_world_location": "Grand Canyon, Arizona",
+    "mythological_significance": "Site of storm spirit (venti) ambush during Wilderness School field trip.",
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Ambush at the Grand Canyon"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "first_appearance_locator": "Chapter 1, Jason POV",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "The steep geological gorge in Arizona where Jason Grace, Piper McLean, and Leo Valdez are attacked on the glass Skywalk by storm spirits.",
+    "location_order": 351
+  },
+  {
+    "name": "Bunker 9",
+    "expected_slug": "bunker-9",
+    "wiki_url": "https://riordan.fandom.com/wiki/Bunker_9",
+    "location_type": "hotel_or_building",
+    "real_world_location": "Camp Half-Blood woods, Long Island, New York",
+    "mythological_significance": "Secret subterranean workshop of Cabin 9 built during the American Civil War.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Taming of Festus",
+      "Discovery of Bunker 9 and Argo II schematics"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": "leo-valdez",
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "first_appearance_locator": "Chapter 15, Leo POV",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "The Hephaestus cabin's hidden workshop in the Camp Half-Blood woods, a sprawling forge cavern filled with ancient blueprints, weapons, and the construction site of the Argo II.",
+    "location_order": 352
+  },
+  {
+    "name": "Monocle Motors",
+    "expected_slug": "monocle-motors",
+    "wiki_url": "https://riordan.fandom.com/wiki/Monocle_Motors",
+    "location_type": "hotel_or_building",
+    "real_world_location": "Detroit, Michigan",
+    "mythological_significance": "Abandoned monorail autoplant used as a lair by Northern Cyclopes.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Skirmish at Monocle Motors"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "first_appearance_locator": "Chapter 16, Leo POV",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "An abandoned industrial automotive plant in Detroit where three Cyclopes trap Jason, Piper, and Leo before Leo tricks them using heavy machinery.",
+    "location_order": 353
+  },
+  {
+    "name": "Château Frontenac",
+    "expected_slug": "chateau-frontenac",
+    "wiki_url": "https://riordan.fandom.com/wiki/Ch%C3%A2teau_Frontenac",
+    "location_type": "divine_realm",
+    "real_world_location": "Quebec City, Quebec, Canada",
+    "mythological_significance": "Court and stronghold of Boreas, the North Wind god.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Confrontation at Château Frontenac"
+    ],
+    "controlled_by_god_slug": "boreas",
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "first_appearance_locator": "Chapter 23, Jason POV",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "A frozen penthouse ice palace atop Quebec City where Boreas, Khione, Zethes, and Calais hold court.",
+    "location_order": 354
+  },
+  {
+    "name": "Aeolia",
+    "expected_slug": "aeolia",
+    "wiki_url": "https://riordan.fandom.com/wiki/Aeolia",
+    "location_type": "mythical_island",
+    "real_world_location": "Above North America (floating)",
+    "mythological_significance": "Floating bronze-walled island realm of Aeolus, Master of the Winds.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Audience with Aeolus"
+    ],
+    "controlled_by_god_slug": "aeolus",
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "first_appearance_locator": "Chapter 31, Jason POV",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "A floating island enclosed by bronze walls operating as a chaotic 24/7 TV weather broadcasting station managed by Aeolus.",
+    "location_order": 355
+  },
+  {
+    "name": "Medea's Department Store",
+    "expected_slug": "medeas-department-store",
+    "wiki_url": "https://riordan.fandom.com/wiki/Medea%27s_Department_Store",
+    "location_type": "hotel_or_building",
+    "real_world_location": "Chicago, Illinois",
+    "mythological_significance": "Underworld-resurrected sorceress Medea's magical emporium.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Escape from Medea's Department Store"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": "medea",
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "first_appearance_locator": "Chapter 32, Piper POV",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "An eerie luxury department store in Chicago where Medea uses charmspeak potions to trap demigods and monster pets.",
+    "location_order": 356
+  },
+  {
+    "name": "Midas's Mansion",
+    "expected_slug": "midas-mansion",
+    "wiki_url": null,
+    "location_type": "hotel_or_building",
+    "real_world_location": "Omaha, Nebraska",
+    "mythological_significance": "Gaea-resurrected King Midas's gold-plated estate.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Clash at Midas's Mansion"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": "midas",
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-lost-hero",
+    "first_appearance_locator": "Chapter 35, Jason POV",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "A luxurious estate in Omaha, Nebraska, filled with gold-turned statues, owned by the resurrected King Midas and his son Lit.",
+    "location_order": 357
+  },
+  {
+    "name": "Mount Diablo",
+    "expected_slug": "mount-diablo",
+    "wiki_url": "https://riordan.fandom.com/wiki/Mount_Diablo",
+    "location_type": "mountain",
+    "real_world_location": "Contra Costa County, California",
+    "mythological_significance": "Lair of the giant Enceladus and site of Tristan McLean's captivity.",
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Battle of Mount Diablo"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": "enceladus",
+    "first_appearance_book_slug": "the-lost-hero",
+    "first_appearance_locator": "Chapter 43, Piper POV",
+    "books_appeared_in_slugs": [
+      "the-lost-hero"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "A prominent mountain peak in the San Francisco Bay Area where Enceladus holds Tristan McLean hostage before being defeated.",
+    "location_order": 358
   }
 ]

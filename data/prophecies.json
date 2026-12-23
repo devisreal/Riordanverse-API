@@ -338,5 +338,41 @@
         "slug": "heracles"
       }
     ]
+  },
+  {
+    "title": "Prophecy of the Lost Hero",
+    "expected_slug": "the-lost-hero-prophecy",
+    "wiki_url": null,
+    "text": "Child of lightning, beware the earth,\nThe giants' revenge the seven shall birth,\nThe forge and dove shall break the cage,\nAnd death unleash through Hera's rage.",
+    "oracle_type": "Oracle of Delphi",
+    "delivered_by_slug": "rachel-elizabeth-dare",
+    "fulfilled_in_book_slug": "the-lost-hero",
+    "books_relevant_to_slugs": [
+      "the-lost-hero"
+    ],
+    "interpretation_notes": "The child of lightning is Jason Grace, son of Jupiter. 'Beware the earth' warns against Gaea. 'Giants' revenge' signifies the rising Gigantes, while 'the seven' references the Great Prophecy. 'Forge and dove' refer to Leo Valdez (son of Hephaestus) and Piper McLean (daughter of Aphrodite) who break Hera's earthen cage. 'Hera's rage' refers to Hera releasing her divine form at the Wolf House to vaporize the surrounding monsters.",
+    "description": "The quest prophecy delivered by Rachel Elizabeth Dare at Camp Half-Blood calling for Jason, Piper, and Leo to liberate Hera from her earthen cage before the winter solstice.",
+    "subjects": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "god",
+        "slug": "hera"
+      },
+      {
+        "type": "god",
+        "slug": "gaea"
+      }
+    ]
   }
 ]

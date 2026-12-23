@@ -26,19 +26,22 @@ class SeedPropheciesCommandTests(TestCase):
         call_command('seed_prophecies', stdout=cls.output)
 
     def test_seed_creates_prophecies_and_resolves_typed_subjects(self):
-        self.assertEqual(Prophecy.objects.count(), 11)
+        self.assertEqual(Prophecy.objects.count(), 12)
         self.assertEqual(Prophecy.objects.filter(wiki_url__isnull=False).count(), 6)
         self.assertEqual(
             Prophecy.objects.get(slug='the-great-prophecy').wiki_url,
             'https://riordan.fandom.com/wiki/Great_Prophecy',
         )
-        self.assertEqual(ProphecySubject.objects.count(), 39)
+        self.assertEqual(ProphecySubject.objects.count(), 44)
         self.assertNotIn('[WARN]', self.output.getvalue())
 
         lightning = Prophecy.objects.get(slug='the-lightning-thief-prophecy')
         self.assertTrue(lightning.subject_records.filter(subject_god__slug='ares').exists())
         titan_curse = Prophecy.objects.get(slug='the-titans-curse-prophecy')
         self.assertTrue(titan_curse.subject_records.filter(subject_titan__slug='atlas').exists())
+
+        lost_hero = Prophecy.objects.get(slug='the-lost-hero-prophecy')
+        self.assertEqual(lost_hero.delivered_by.slug, 'rachel-elizabeth-dare')
 
         seven = Prophecy.objects.get(slug='the-prophecy-of-the-seven')
         self.assertEqual(seven.fulfilled_in.slug, 'the-blood-of-olympus')
@@ -66,8 +69,8 @@ class SeedPropheciesCommandTests(TestCase):
 
     def test_seed_command_is_idempotent(self):
         call_command('seed_prophecies', stdout=StringIO())
-        self.assertEqual(Prophecy.objects.count(), 11)
-        self.assertEqual(ProphecySubject.objects.count(), 39)
+        self.assertEqual(Prophecy.objects.count(), 12)
+        self.assertEqual(ProphecySubject.objects.count(), 44)
 
     def test_unresolved_references_warn_and_are_skipped(self):
         entry = {
