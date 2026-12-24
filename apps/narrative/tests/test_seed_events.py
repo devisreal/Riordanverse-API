@@ -33,16 +33,16 @@ class SeedEventsCommandTests(TestCase):
     def test_seed_events_resolves_references_and_is_idempotent(self):
         outputs = self.seed_all()
 
-        self.assertEqual(Event.objects.count(), 46)
+        self.assertEqual(Event.objects.count(), 54)
         self.assertEqual(Event.objects.filter(wiki_url__isnull=False).count(), 25)
         self.assertEqual(
             Event.objects.get(slug='battle-of-the-st-louis-arch').wiki_url,
             'https://riordan.fandom.com/wiki/The_Last_Olympian#The_River_Styx',
         )
-        self.assertEqual(EventCasualty.objects.count(), 13)
+        self.assertEqual(EventCasualty.objects.count(), 15)
         self.assertEqual(
             sum(event.participant_characters.count() for event in Event.objects.all()),
-            174,
+            198,
         )
         output = outputs[-1]
         self.assertNotIn('[WARN]', output)
@@ -73,9 +73,9 @@ class SeedEventsCommandTests(TestCase):
 
         rerun = StringIO()
         call_command('seed_events', stdout=rerun)
-        self.assertEqual(Event.objects.count(), 46)
-        self.assertEqual(EventCasualty.objects.count(), 13)
-        self.assertIn('46 updated', rerun.getvalue())
+        self.assertEqual(Event.objects.count(), 54)
+        self.assertEqual(EventCasualty.objects.count(), 15)
+        self.assertIn('54 updated', rerun.getvalue())
 
     def test_null_wiki_url_does_not_clear_existing_event_url(self):
         event = make_event(

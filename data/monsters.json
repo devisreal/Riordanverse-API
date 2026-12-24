@@ -1527,5 +1527,34 @@
     "books_appeared_in_slugs": [
       "the-mark-of-athena"
     ]
+  },
+  {
+    "name": "Kerkopes",
+    "expected_slug": "kerkopes",
+    "wiki_url": "https://riordan.fandom.com/wiki/Kerkopes",
+    "aliases": [
+      "Akmon",
+      "Passalos",
+      "Cercopes"
+    ],
+    "monster_type": "mythic_beast",
+    "allegiance": "independent",
+    "serves_gaea": false,
+    "origin_myth": null,
+    "physical_description": null,
+    "abilities": [],
+    "weaknesses": [],
+    "notable_victims": [],
+    "can_reform": false,
+    "reform_time": null,
+    "reform_location": null,
+    "spoils_of_war": null,
+    "parent_entity": "Oceanus and Theia",
+    "disguise_form": null,
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "description": "The twin dwarf thieves Akmon and Passalos, who rob the Argo II in Bologna."
   }
 ]

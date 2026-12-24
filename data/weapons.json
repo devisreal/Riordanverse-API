@@ -2374,5 +2374,69 @@
     "books_appeared_in_slugs": [
       "the-mark-of-athena"
     ]
+  },
+  {
+    "name": "Death Mist",
+    "expected_slug": "death-mist",
+    "wiki_url": "https://riordan.fandom.com/wiki/Death_Mist",
+    "true_name": null,
+    "weapon_type": "magical_item",
+    "material": "enchanted",
+    "form": [
+      "mist",
+      "veil",
+      "artifact"
+    ],
+    "abilities": [
+      "cloaks demigods in the appearance of death",
+      "grants invisibility to monsters in Tartarus"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": true,
+    "owner_history": [
+      "akhlys"
+    ],
+    "forged_by_notes": "Granted by Akhlys on her desolate crag in Tartarus.",
+    "origin_story": "A primordial veil of death granted by Akhlys that wraps demigods in an ethereal shroud of mortality.",
+    "description": "Akhlys’s Death Mist, which she grants to Percy and Annabeth in Tartarus.",
+    "owner_primary_character_slug": null,
+    "owner_primary_god_slug": "akhlys",
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": "akhlys",
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ]
+  },
+  {
+    "name": "Iapetus' Spear",
+    "expected_slug": "iapetus-spear",
+    "wiki_url": "https://riordan.fandom.com/wiki/Iapetus%27_Spear",
+    "true_name": null,
+    "weapon_type": "spear",
+    "material": null,
+    "form": [],
+    "abilities": [],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": false,
+    "owner_history": [
+      "iapetus"
+    ],
+    "forged_by_notes": null,
+    "origin_story": null,
+    "description": "Iapetus's spear, which he fights with in The Demigod Files, carries as Bob, and breaks in The House of Hades.",
+    "owner_primary_character_slug": null,
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": "iapetus",
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-demigod-files",
+    "books_appeared_in_slugs": [
+      "the-demigod-files",
+      "the-house-of-hades"
+    ]
   }
 ]

@@ -37,8 +37,10 @@ class SeedCharactersCommandTests(TestCase):
             phaethon.special_states,
             ["Struck down by Zeus's lightning bolt to stop the sun chariot from burning the Earth"],
         )
-        self.assertEqual(Character.objects.count(), 136)
-        self.assertEqual(Character.objects.filter(wiki_url__isnull=False).count(), 117)
+        self.assertEqual(Character.objects.count(), 139)
+        self.assertEqual(Character.objects.filter(wiki_url__isnull=False).count(), 120)
+        leila = Character.objects.get(slug='leila')
+        self.assertEqual(leila.first_appearance_book.slug, 'the-house-of-hades')
         midas = Character.objects.get(slug='midas')
         self.assertEqual(midas.character_type, 'demigod')
         self.assertEqual(midas.species, 'demigod')
@@ -66,9 +68,9 @@ class SeedCharactersCommandTests(TestCase):
 
         rerun_output = StringIO()
         call_command('seed_characters', stdout=rerun_output)
-        self.assertEqual(Character.objects.count(), 136)
+        self.assertEqual(Character.objects.count(), 139)
         self.assertIn(
-            'Characters seeded: 0 created, 136 updated, 0 errors.', rerun_output.getvalue()
+            'Characters seeded: 0 created, 139 updated, 0 errors.', rerun_output.getvalue()
         )
 
     def test_missing_wiki_url_does_not_clear_existing_value(self):

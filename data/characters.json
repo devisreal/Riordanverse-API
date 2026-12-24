@@ -212,7 +212,8 @@
       "the-last-olympian",
       "the-demigod-files",
       "percy-jackson-and-the-singer-of-apollo",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-house-of-hades"
     ],
     "mortal_parent_name": null
   },
@@ -605,7 +606,8 @@
       "the-demigod-files",
       "the-lost-hero",
       "the-blood-of-olympus",
-      "the-mark-of-athena"
+      "the-mark-of-athena",
+      "the-house-of-hades"
     ],
     "mortal_parent_name": null
   },
@@ -1036,7 +1038,8 @@
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
       "the-lost-hero",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-house-of-hades"
     ],
     "mortal_parent_name": "Mr. Dare (Wealthy Land Developer)"
   },
@@ -3683,7 +3686,8 @@
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
       "the-battle-of-the-labyrinth",
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "the-house-of-hades"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/Pasipha%C3%AB"
   },
@@ -5188,7 +5192,8 @@
     "lore_notes": "Boread son of Boreas.",
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
-      "the-lost-hero"
+      "the-lost-hero",
+      "the-house-of-hades"
     ],
     "mortal_parent_name": null
   },
@@ -5241,7 +5246,8 @@
     "lore_notes": "Boread son of Boreas.",
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
-      "the-lost-hero"
+      "the-lost-hero",
+      "the-house-of-hades"
     ],
     "mortal_parent_name": null
   },
@@ -5929,5 +5935,145 @@
     "books_appeared_in_slugs": [
       "the-mark-of-athena"
     ]
+  },
+  {
+    "name": "Small Bob",
+    "expected_slug": "small-bob",
+    "wiki_url": "https://riordan.fandom.com/wiki/Small_Bob",
+    "aliases": [
+      "Small Bob the Cat"
+    ],
+    "character_type": "creature",
+    "species": "other",
+    "gender": "male",
+    "status": "alive",
+    "greek_or_roman": "neither",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": null,
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "calico",
+      "hair_description": "translucent fur over skeletal bones",
+      "eye_color": "glowing yellow",
+      "build": "slender kitten",
+      "height": "small",
+      "notable_features": [
+        "skeletal bones visible beneath translucent skin",
+        "purrs loudly",
+        "can transform into a giant saber-toothed tiger in battle"
+      ]
+    },
+    "personality_traits": [
+      "loyal",
+      "affectionate toward Bob",
+      "ferocious in combat"
+    ],
+    "special_states": [
+      "Purified in Tartarus to become Bob's constant feline companion."
+    ],
+    "quote": null,
+    "description": "A skeletal cat Bob finds in Tartarus and names after himself.",
+    "lore_notes": "Skeletal cat companion of Bob and Percy/Annabeth in Tartarus.",
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Gale",
+    "expected_slug": "gale",
+    "wiki_url": "https://riordan.fandom.com/wiki/Gale",
+    "aliases": [],
+    "character_type": "creature",
+    "species": "other",
+    "gender": "unknown",
+    "status": "immortal",
+    "greek_or_roman": "neither",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": null,
+    "can_see_through_mist": false,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": null,
+      "hair_description": null,
+      "eye_color": null,
+      "build": null,
+      "height": null,
+      "notable_features": []
+    },
+    "personality_traits": [],
+    "special_states": [],
+    "quote": null,
+    "description": "Hecate's polecat, once a witch; Hazel meets her with Hecate.",
+    "lore_notes": null,
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Leila",
+    "expected_slug": "leila",
+    "wiki_url": "https://riordan.fandom.com/wiki/Leila",
+    "aliases": [],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "unknown",
+    "status": "alive",
+    "greek_or_roman": "roman",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [
+      "camp_jupiter"
+    ],
+    "fatal_flaw": null,
+    "can_see_through_mist": false,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": true,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": null,
+      "hair_description": null,
+      "eye_color": null,
+      "build": null,
+      "height": null,
+      "notable_features": []
+    },
+    "personality_traits": [],
+    "special_states": [],
+    "quote": null,
+    "description": "A daughter of Ceres whom Jason sees among the Romans in New York in a dream.",
+    "lore_notes": null,
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "mortal_parent_name": null
   }
 ]

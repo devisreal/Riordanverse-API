@@ -266,7 +266,8 @@
       "the-titans-curse",
       "the-last-olympian",
       "the-son-of-neptune",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-house-of-hades"
     ],
     "weapon_slugs": [
       "clarisses-electric-spear"
@@ -318,7 +319,8 @@
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
       "the-blood-of-olympus",
-      "the-mark-of-athena"
+      "the-mark-of-athena",
+      "the-house-of-hades"
     ],
     "weapon_slugs": [
       "aegis"
@@ -2182,6 +2184,180 @@
     "first_appearance_book_slug": "the-mark-of-athena",
     "books_appeared_in_slugs": [
       "the-mark-of-athena"
+    ],
+    "weapon_slugs": []
+  },
+  {
+    "name": "Triptolemus",
+    "expected_slug": "triptolemus",
+    "wiki_url": "https://riordan.fandom.com/wiki/Triptolemus",
+    "roman_name": "Triptolemus",
+    "mythology": "greek",
+    "tier": "minor",
+    "affiliation": "neutral",
+    "status": "immortal",
+    "domains": [
+      "agriculture",
+      "grain",
+      "farming"
+    ],
+    "symbols": [
+      "winged_chariot",
+      "serpent",
+      "plow"
+    ],
+    "sacred_animals": [
+      "serpent"
+    ],
+    "sacred_plants": [
+      "barley",
+      "wheat"
+    ],
+    "sacred_items": [
+      "winged_chariot"
+    ],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "exempt",
+    "greek_aspect_personality": "Grumpy, obsessive about agricultural perfection and grain quality, demanding of proper demigod respect.",
+    "roman_aspect_personality": null,
+    "roman_only": false,
+    "home": "Venice, Italy",
+    "description": "A mortal made a god by Demeter who turns Nico into corn in Venice, then gives the crew barley to survive the Necromanteion.",
+    "weapon_slugs": [],
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ]
+  },
+  {
+    "name": "Favonius",
+    "expected_slug": "favonius",
+    "wiki_url": "https://riordan.fandom.com/wiki/Favonius",
+    "roman_name": "Favonius",
+    "mythology": "roman",
+    "tier": "minor",
+    "affiliation": "neutral",
+    "status": "immortal",
+    "domains": [
+      "west_wind",
+      "breezes",
+      "spring"
+    ],
+    "symbols": [
+      "wind",
+      "flowers"
+    ],
+    "sacred_animals": [],
+    "sacred_plants": [],
+    "sacred_items": [],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "exempt",
+    "greek_aspect_personality": null,
+    "roman_aspect_personality": "Polite, melancholic, reflective on ancient love, and helpful toward Roman demigods.",
+    "roman_only": true,
+    "home": "Split, Croatia",
+    "description": "The Roman god of the west wind and Cupid's servant at Diocletian's Palace in Split.",
+    "weapon_slugs": [],
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ]
+  },
+  {
+    "name": "Notus",
+    "expected_slug": "notus",
+    "wiki_url": "https://riordan.fandom.com/wiki/Notus",
+    "roman_name": "Auster",
+    "mythology": "greek",
+    "tier": "minor",
+    "affiliation": "neutral",
+    "status": "immortal",
+    "domains": [
+      "south_wind",
+      "summer_storms",
+      "heat"
+    ],
+    "symbols": [
+      "wind",
+      "fog"
+    ],
+    "sacred_animals": [],
+    "sacred_plants": [],
+    "sacred_items": [],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "exempt",
+    "greek_aspect_personality": "Fiery, passionate, testing, and demanding of resolution from demigod leaders.",
+    "roman_aspect_personality": "Austere, strict, imposing, and stern.",
+    "roman_only": false,
+    "home": "Southern Mediterranean / Africa",
+    "description": "The Greek god of the south wind, whom Jason meets as Auster.",
+    "weapon_slugs": [],
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ]
+  },
+  {
+    "name": "Geras",
+    "expected_slug": "geras",
+    "wiki_url": "https://riordan.fandom.com/wiki/Geras",
+    "roman_name": null,
+    "mythology": "greek",
+    "tier": "minor",
+    "affiliation": "independent",
+    "status": "immortal",
+    "domains": [],
+    "symbols": [],
+    "sacred_animals": [],
+    "sacred_plants": [],
+    "sacred_items": [],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "not_applicable",
+    "greek_aspect_personality": null,
+    "roman_aspect_personality": null,
+    "roman_only": false,
+    "home": null,
+    "description": "The Greek god of old age, a son of Nyx who confronts Percy and Annabeth near the Mansion of Night.",
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "weapon_slugs": []
+  },
+  {
+    "name": "Eris",
+    "expected_slug": "eris",
+    "wiki_url": "https://riordan.fandom.com/wiki/Eris",
+    "roman_name": null,
+    "mythology": "greek",
+    "tier": "minor",
+    "affiliation": "independent",
+    "status": "immortal",
+    "domains": [],
+    "symbols": [],
+    "sacred_animals": [],
+    "sacred_plants": [],
+    "sacred_items": [],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "not_applicable",
+    "greek_aspect_personality": null,
+    "roman_aspect_personality": null,
+    "roman_only": false,
+    "home": null,
+    "description": "The Greek goddess of strife, a daughter of Nyx who confronts Percy and Annabeth near the Mansion of Night.",
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
     ],
     "weapon_slugs": []
   }

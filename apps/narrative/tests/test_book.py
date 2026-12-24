@@ -414,6 +414,25 @@ class BookListViewTests(BaseAPITestCase):
         self.assertEqual(response.status_code, 200)
         self.assertIn('karpoi', [item['slug'] for item in response.data['data']])
 
+    def test_house_of_hades_creature_subresource_includes_new_creatures(self):
+        for command in (
+            'seed_books',
+            'seed_gods',
+            'seed_titans',
+            'seed_characters',
+            'seed_monsters',
+        ):
+            call_command(command, stdout=StringIO())
+        call_command('seed_creatures', stdout=StringIO())
+
+        response = self.client.get(
+            reverse('book-creature-list', kwargs={'slug': 'the-house-of-hades'})
+        )
+
+        self.assertEqual(response.status_code, 200)
+        slugs = {item['slug'] for item in response.data['data']}
+        self.assertTrue({'katobleps', 'arai'}.issubset(slugs))
+
     def test_book_creature_subresource_returns_404_for_unknown_book(self):
         response = self.client.get(reverse('book-creature-list', kwargs={'slug': 'missing-book'}))
 

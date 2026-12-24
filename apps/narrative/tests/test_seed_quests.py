@@ -37,14 +37,14 @@ class SeedQuestsCommandTests(TestCase):
     def test_seed_resolves_typed_links_and_is_idempotent(self):
         outputs = self.seed_all()
 
-        self.assertEqual(Quest.objects.count(), 15)
-        self.assertEqual(Quest.objects.filter(wiki_url__isnull=False).count(), 14)
+        self.assertEqual(Quest.objects.count(), 16)
+        self.assertEqual(Quest.objects.filter(wiki_url__isnull=False).count(), 15)
         self.assertEqual(
             Quest.objects.get(slug='quest-for-zeuss-master-bolt').wiki_url,
             'https://riordan.fandom.com/wiki/Quest_for_the_Master_Bolt',
         )
-        self.assertEqual(QuestParticipant.objects.count(), 42)
-        self.assertEqual(QuestCasualty.objects.count(), 10)
+        self.assertEqual(QuestParticipant.objects.count(), 51)
+        self.assertEqual(QuestCasualty.objects.count(), 12)
         warnings = {
             command: output
             for command, output in zip(self.seed_commands, outputs, strict=True)
@@ -71,6 +71,10 @@ class SeedQuestsCommandTests(TestCase):
         self.assertIn(
             'athena-parthenos', athena_quest.items_recovered.values_list('slug', flat=True)
         )
+
+        hoh_quest = Quest.objects.get(slug='quest-to-the-doors-of-death')
+        self.assertEqual(hoh_quest.led_by.slug, 'jason-grace')
+        self.assertEqual(hoh_quest.prophecy.slug, 'the-prophecy-of-the-seven')
 
         thanatos_quest = Quest.objects.get(slug='quest-for-thanatos')
         self.assertEqual(thanatos_quest.led_by.slug, 'frank-zhang')
@@ -102,10 +106,10 @@ class SeedQuestsCommandTests(TestCase):
 
         rerun = StringIO()
         call_command('seed_quests', stdout=rerun)
-        self.assertEqual(Quest.objects.count(), 15)
-        self.assertEqual(QuestParticipant.objects.count(), 42)
-        self.assertEqual(QuestCasualty.objects.count(), 10)
-        self.assertIn('15 updated', rerun.getvalue())
+        self.assertEqual(Quest.objects.count(), 16)
+        self.assertEqual(QuestParticipant.objects.count(), 51)
+        self.assertEqual(QuestCasualty.objects.count(), 12)
+        self.assertIn('16 updated', rerun.getvalue())
 
     def test_null_wiki_url_does_not_clear_existing_quest_url(self):
         quest = make_quest(

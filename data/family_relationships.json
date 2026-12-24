@@ -3155,5 +3155,54 @@
     "to_type": "monster",
     "to_slug": "skolopendra",
     "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "nyx",
+    "to_type": "god",
+    "to_slug": "geras",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "nyx",
+    "to_type": "god",
+    "to_slug": "eris",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "nyx",
+    "to_type": "creature",
+    "to_slug": "arai",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "demeter",
+    "to_type": "character",
+    "to_slug": "leila",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "boreas",
+    "to_type": "god",
+    "to_slug": "notus",
+    "relationship_type": "sibling_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "boreas",
+    "to_type": "god",
+    "to_slug": "favonius",
+    "relationship_type": "sibling_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "notus",
+    "to_type": "god",
+    "to_slug": "favonius",
+    "relationship_type": "sibling_of"
   }
 ]

@@ -652,5 +652,90 @@
       }
     ],
     "casualties": []
+  },
+  {
+    "title": "Quest to the Doors of Death",
+    "expected_slug": "quest-to-the-doors-of-death",
+    "wiki_url": "https://riordan.fandom.com/wiki/Quest_to_the_Doors_of_Death",
+    "book_slug": "the-house-of-hades",
+    "prophecy_slug": "the-prophecy-of-the-seven",
+    "led_by_slug": "jason-grace",
+    "objective": "Traverse Tartarus and sail across the Mediterranean to the House of Hades in Epirus to seal the Doors of Death from both sides and rescue Percy Jackson and Annabeth Chase.",
+    "initiated_by": "hecate",
+    "location_slugs": [
+      "argo-ii",
+      "bologna",
+      "venice",
+      "split",
+      "tartarus",
+      "shrine-of-akhlys",
+      "damasens-hut",
+      "mansion-of-night",
+      "house-of-hades",
+      "doors-of-death"
+    ],
+    "monster_slugs": [
+      "kelli",
+      "arachne",
+      "clytius",
+      "kerkopes"
+    ],
+    "item_slugs": [
+      "diocletians-scepter",
+      "archimedes-sphere",
+      "athena-parthenos",
+      "leos-magical-toolbelt",
+      "cornucopia",
+      "death-mist"
+    ],
+    "description": "The Seven, Nico, and Gleeson Hedge travel through Tartarus and across the Mediterranean to reach the House of Hades and seal the Doors of Death.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "character",
+        "slug": "gleeson-hedge"
+      }
+    ],
+    "casualties": [
+      {
+        "type": "titan",
+        "slug": "iapetus"
+      },
+      {
+        "type": "monster",
+        "slug": "damasen"
+      }
+    ]
   }
 ]
