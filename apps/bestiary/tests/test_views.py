@@ -55,6 +55,10 @@ class MonsterListViewTests(BaseAPITestCase):
 
         self.assertEqual(response.status_code, 200)
         self.assertIn('enceladus', {item['slug'] for item in response.data['data']})
+        terminus_response = self.client.get(
+            reverse('monster-list'), {'defeated_by_god': 'terminus'}
+        )
+        self.assertIn('polybotes', {item['slug'] for item in terminus_response.data['data']})
 
     def test_filter_by_defeat_book(self):
         percy = make_character(name='Percy Jackson')

@@ -2244,5 +2244,71 @@
     "books_appeared_in_slugs": [
       "the-lost-hero"
     ]
+  },
+  {
+    "name": "Frank's Stick",
+    "expected_slug": "franks-stick",
+    "wiki_url": "https://riordan.fandom.com/wiki/Frank%27s_Stick",
+    "true_name": null,
+    "weapon_type": "magical_item",
+    "material": "wood",
+    "form": [
+      "stick"
+    ],
+    "abilities": [
+      "Burns with intense heat to melt Thanatos’s chains",
+      "Bound to Frank Zhang’s life force"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": false,
+    "owner_history": [
+      "frank-zhang"
+    ],
+    "forged_by_notes": null,
+    "origin_story": null,
+    "description": "A piece of wood bound to Frank’s life and used to free Thanatos.",
+    "owner_primary_character_slug": null,
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
+    ]
+  },
+  {
+    "name": "Gorgon Blood",
+    "expected_slug": "gorgon-blood",
+    "wiki_url": "https://riordan.fandom.com/wiki/Gorgon_Blood",
+    "true_name": null,
+    "weapon_type": "magical_item",
+    "material": "enchanted",
+    "form": [
+      "vial"
+    ],
+    "abilities": [
+      "One vial heals; the other is lethal poison"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": false,
+    "owner_history": [
+      "frank-zhang",
+      "percy-jackson"
+    ],
+    "forged_by_notes": null,
+    "origin_story": null,
+    "description": "Gorgon blood used by Percy in his gamble with Phineas.",
+    "owner_primary_character_slug": null,
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
+    ]
   }
 ]

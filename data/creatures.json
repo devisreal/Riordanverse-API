@@ -489,5 +489,46 @@
     "books_appeared_in_slugs": [
       "the-lost-hero"
     ]
+  },
+  {
+    "name": "Basilisks",
+    "expected_slug": "basilisks",
+    "wiki_url": "https://riordan.fandom.com/wiki/Basilisk",
+    "description": "Basilisks hatch from Polybotes’s hair.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
+    ]
+  },
+  {
+    "name": "Gryphons",
+    "expected_slug": "gryphons",
+    "wiki_url": "https://riordan.fandom.com/wiki/Gryphon",
+    "description": "Gryphons inhabit the northern mountains and guard their nests.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
+    ]
+  },
+  {
+    "name": "Hyperborean Giants",
+    "expected_slug": "hyperborean-giants",
+    "wiki_url": "https://riordan.fandom.com/wiki/Hyperborean_Giant",
+    "description": "Blue-skinned northern giants; they are peaceful in this book.",
+    "first_appearance_book_slug": "the-last-olympian",
+    "books_appeared_in_slugs": [
+      "the-last-olympian",
+      "the-son-of-neptune"
+    ]
+  },
+  {
+    "name": "Karpoi",
+    "expected_slug": "karpoi",
+    "wiki_url": "https://riordan.fandom.com/wiki/Karpos",
+    "description": "Grain spirits, children of Gaea and Tartarus, who capture Hazel and later join the attack on Camp Jupiter.",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
+    ]
   }
 ]

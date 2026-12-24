@@ -564,5 +564,52 @@
       }
     ],
     "casualties": []
+  },
+  {
+    "title": "Quest for Thanatos",
+    "expected_slug": "quest-for-thanatos",
+    "wiki_url": "https://riordan.fandom.com/wiki/Quest_for_Thanatos",
+    "book_slug": "the-son-of-neptune",
+    "prophecy_slug": "the-son-of-neptune-prophecy",
+    "led_by_slug": "frank-zhang",
+    "objective": "Travel to Alaska, free Thanatos, recover the Twelfth Legion’s eagle, and return to defend Camp Jupiter.",
+    "initiated_by": "ares",
+    "location_slugs": [
+      "camp-jupiter",
+      "hubbard-glacier",
+      "anchorage",
+      "zhang-mansion",
+      "seattle",
+      "portland",
+      "rainbow-organic-foods"
+    ],
+    "monster_slugs": [
+      "stheno",
+      "euryale",
+      "alcyoneus",
+      "polybotes"
+    ],
+    "item_slugs": [
+      "riptide",
+      "franks-stick",
+      "gorgon-blood",
+      "twelfth-legions-eagle"
+    ],
+    "description": "Frank, Percy, and Hazel travel to Alaska to free Thanatos and recover the legion’s eagle.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      }
+    ],
+    "casualties": []
   }
 ]

@@ -1305,5 +1305,261 @@
       }
     ],
     "casualties": []
+  },
+  {
+    "name": "Skirmish at the Caldecott Tunnel",
+    "expected_slug": "skirmish-at-the-caldecott-tunnel",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "June, before the Feast of Fortuna",
+    "date_precision": "approximate",
+    "chronology_order": 320,
+    "book_slug": "the-son-of-neptune",
+    "location_slug": "the-caldecott-tunnel",
+    "significance": "Introduces Percy to the Roman demigods and establishes Juno’s presence at Camp Jupiter.",
+    "description": "Percy arrives at the Caldecott Tunnel fleeing the Gorgons Stheno and Euryale while carrying Juno.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "god",
+        "slug": "hera"
+      },
+      {
+        "type": "monster",
+        "slug": "stheno"
+      },
+      {
+        "type": "monster",
+        "slug": "euryale"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "War Games at Camp Jupiter",
+    "expected_slug": "war-games-at-camp-jupiter",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "June, before the Feast of Fortuna",
+    "date_precision": "approximate",
+    "chronology_order": 330,
+    "book_slug": "the-son-of-neptune",
+    "location_slug": "field-of-mars",
+    "significance": "The Fifth Cohort wins the war games, leading Mars Ultor to assign Frank the Alaska quest.",
+    "description": "The Fifth Cohort competes in siege mock battles on the Field of Mars.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "hannibal"
+      },
+      {
+        "type": "god",
+        "slug": "ares"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Skirmish at Rainbow Organic Foods",
+    "expected_slug": "skirmish-at-rainbow-organic-foods",
+    "wiki_url": null,
+    "event_type": "quest_event",
+    "in_universe_timeframe": "June, before the Feast of Fortuna",
+    "date_precision": "approximate",
+    "chronology_order": 340,
+    "book_slug": "the-son-of-neptune",
+    "location_slug": "rainbow-organic-foods",
+    "significance": "Iris provides directions toward Portland and the prophet Phineas.",
+    "description": "Percy, Frank, and Hazel visit Iris's organic grocery store in Mendocino seeking divine counsel.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "god",
+        "slug": "iris"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Gamble with Phineas",
+    "expected_slug": "gamble-with-phineas",
+    "wiki_url": null,
+    "event_type": "quest_event",
+    "in_universe_timeframe": "June, before the Feast of Fortuna",
+    "date_precision": "approximate",
+    "chronology_order": 350,
+    "book_slug": "the-son-of-neptune",
+    "location_slug": "portland",
+    "significance": "Percy saves Ella, defeats Phineas, and learns Thanatos is held at Hubbard Glacier.",
+    "description": "Percy Jackson wagers his life against Phineas in Portland using two vials of Gorgon blood.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "phineas"
+      },
+      {
+        "type": "character",
+        "slug": "ella"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Attack on the Zhang Mansion",
+    "expected_slug": "attack-on-the-zhang-mansion",
+    "wiki_url": "https://riordan.fandom.com/wiki/Attack_on_the_Zhang_Mansion",
+    "event_type": "battle",
+    "in_universe_timeframe": "June, before the Feast of Fortuna",
+    "date_precision": "approximate",
+    "chronology_order": 360,
+    "book_slug": "the-son-of-neptune",
+    "location_slug": "zhang-mansion",
+    "significance": "Frank learns about his shape-shifting gift, and Grandmother Zhang gives him his family firestick.",
+    "description": "The quest trio defends the Zhang mansion in Vancouver against Karpoi grain spirits.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "grandma-zhang"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Battle of Hubbard Glacier",
+    "expected_slug": "battle-of-hubbard-glacier",
+    "wiki_url": "https://riordan.fandom.com/wiki/Battle_of_Hubbard_Glacier",
+    "event_type": "battle",
+    "in_universe_timeframe": "June, before the Feast of Fortuna",
+    "date_precision": "approximate",
+    "chronology_order": 370,
+    "book_slug": "the-son-of-neptune",
+    "location_slug": "hubbard-glacier",
+    "significance": "Frank frees Thanatos; Frank and Hazel defeat Alcyoneus in Canada.",
+    "description": "The climactic northern confrontation to liberate Thanatos and defeat Alcyoneus.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "god",
+        "slug": "thanatos"
+      },
+      {
+        "type": "monster",
+        "slug": "alcyoneus"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Battle of New Rome",
+    "expected_slug": "battle-of-new-rome",
+    "wiki_url": "https://riordan.fandom.com/wiki/Battle_of_New_Rome",
+    "event_type": "battle",
+    "in_universe_timeframe": "June 24, 2010 (Feast of Fortuna)",
+    "date_precision": "exact",
+    "chronology_order": 380,
+    "book_slug": "the-son-of-neptune",
+    "location_slug": "new-rome",
+    "significance": "The legion defeats Polybotes and saves New Rome.",
+    "description": "The assault on New Rome by Polybotes's monster army and its defense by the Roman legion and returning quest trio.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano"
+      },
+      {
+        "type": "god",
+        "slug": "terminus"
+      },
+      {
+        "type": "monster",
+        "slug": "polybotes"
+      },
+      {
+        "type": "character",
+        "slug": "tyson"
+      }
+    ],
+    "casualties": []
   }
 ]

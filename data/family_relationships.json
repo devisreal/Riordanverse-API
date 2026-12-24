@@ -3050,5 +3050,12 @@
     "to_type": "monster",
     "to_slug": "torque",
     "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "character",
+    "from_slug": "marie-levesque",
+    "to_type": "character",
+    "to_slug": "hazel-levesque",
+    "relationship_type": "parent_of"
   }
 ]
