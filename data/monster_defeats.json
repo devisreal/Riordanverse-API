@@ -299,5 +299,23 @@
     "book_slug": "the-mark-of-athena",
     "method": "Annabeth tricks her into weaving a trap for herself, and she falls into Tartarus.",
     "is_myth": false
+  },
+  {
+    "monster_slug": "kelli",
+    "defeated_by_slug": "percy-jackson",
+    "god_slugs": [],
+    "book_slug": "the-house-of-hades",
+    "method": "Percy and Annabeth, with Bob's help, defeat her and the other empousai in Tartarus.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "clytius",
+    "defeated_by_slug": "hazel-levesque",
+    "god_slugs": [
+      "hecate"
+    ],
+    "book_slug": "the-house-of-hades",
+    "method": "Hecate kills him in the House of Hades with Hazel’s help.",
+    "is_myth": false
   }
 ]

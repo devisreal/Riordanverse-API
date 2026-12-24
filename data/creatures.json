@@ -530,5 +530,25 @@
     "books_appeared_in_slugs": [
       "the-son-of-neptune"
     ]
+  },
+  {
+    "name": "Arai",
+    "expected_slug": "arai",
+    "wiki_url": "https://riordan.fandom.com/wiki/Arai",
+    "description": "Curse spirits, daughters of Nyx, in Tartarus.",
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ]
+  },
+  {
+    "name": "Katobleps",
+    "expected_slug": "katobleps",
+    "wiki_url": "https://riordan.fandom.com/wiki/Katobleps",
+    "description": "A creature from the katobleps herd Frank destroys in Venice.",
+    "first_appearance_book_slug": "the-house-of-hades",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ]
   }
 ]

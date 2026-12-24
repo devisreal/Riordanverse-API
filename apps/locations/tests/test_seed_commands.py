@@ -24,8 +24,8 @@ class SeedLocationsCommandTests(TestCase):
         output = StringIO()
         call_command('seed_locations', stdout=output)
 
-        self.assertEqual(Location.objects.count(), 58, output.getvalue())
-        self.assertEqual(Location.objects.filter(wiki_url__isnull=False).count(), 47)
+        self.assertEqual(Location.objects.count(), 66, output.getvalue())
+        self.assertEqual(Location.objects.filter(wiki_url__isnull=False).count(), 53)
         self.assertEqual(Location.objects.get(slug='argo-ii').location_type, 'ship')
         self.assertEqual(
             Location.objects.get(slug='princess-andromeda').location_type,
@@ -48,6 +48,11 @@ class SeedLocationsCommandTests(TestCase):
         tartarus = Location.objects.get(slug='tartarus')
         self.assertEqual(tartarus.controlled_by_god.slug, 'tartarus')
         self.assertIsNone(tartarus.controlled_by_titan)
+        doors = Location.objects.get(slug='doors-of-death')
+        self.assertEqual(doors.controlled_by_god.slug, 'thanatos')
+        self.assertIsNone(doors.controlled_by_titan)
+        self.assertIsNone(doors.controlled_by_character)
+        self.assertIsNone(doors.controlled_by_monster)
         brooklyn_zoo = Location.objects.get(slug='brooklyn-zoo')
         self.assertIsNone(brooklyn_zoo.wiki_url)
         self.assertEqual(
@@ -81,8 +86,8 @@ class SeedLocationsCommandTests(TestCase):
 
         rerun = StringIO()
         call_command('seed_locations', stdout=rerun)
-        self.assertEqual(Location.objects.count(), 58)
-        self.assertIn('58 updated', rerun.getvalue())
+        self.assertEqual(Location.objects.count(), 66)
+        self.assertIn('66 updated', rerun.getvalue())
 
     def test_seed_uses_explicit_expected_slug(self):
         entry = {

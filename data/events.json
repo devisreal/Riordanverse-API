@@ -1829,5 +1829,286 @@
       }
     ],
     "casualties": []
+  },
+  {
+    "name": "Skirmish at Bologna",
+    "expected_slug": "skirmish-at-bologna",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "July",
+    "date_precision": "approximate",
+    "chronology_order": 470,
+    "book_slug": "the-house-of-hades",
+    "location_slug": "bologna",
+    "significance": "Recovers Leo's magical toolbelt and provides an unexpected disturbance to Octavian's Roman army.",
+    "description": "Leo Valdez and Jason Grace chase the Kerkopes through Bologna to recover what they stole from the *Argo II*.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "monster",
+        "slug": "kerkopes"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Battle of the Empousai in Tartarus",
+    "expected_slug": "battle-of-the-empousai-in-tartarus",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "July",
+    "date_precision": "approximate",
+    "chronology_order": 480,
+    "book_slug": "the-house-of-hades",
+    "location_slug": "tartarus",
+    "significance": "Establishes Bob as a loyal ally in Tartarus and saves Percy and Annabeth from destruction.",
+    "description": "Percy Jackson and Annabeth Chase are trapped by empousai in Tartarus until Bob intervenes.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "titan",
+        "slug": "iapetus"
+      },
+      {
+        "type": "monster",
+        "slug": "kelli"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Skirmish at Venice",
+    "expected_slug": "skirmish-at-venice",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "July",
+    "date_precision": "approximate",
+    "chronology_order": 490,
+    "book_slug": "the-house-of-hades",
+    "location_slug": "venice",
+    "significance": "Transforms Frank into a decisive leader and secures the cure for Hazel and Nico.",
+    "description": "Frank Zhang fights katobleps monsters through the canals of Venice.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "god",
+        "slug": "triptolemus"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Confrontation with Cupid",
+    "expected_slug": "confrontation-with-cupid",
+    "wiki_url": null,
+    "event_type": "quest_event",
+    "in_universe_timeframe": "July",
+    "date_precision": "approximate",
+    "chronology_order": 500,
+    "book_slug": "the-house-of-hades",
+    "location_slug": "split",
+    "significance": "Forces Nico's emotional truth and secures Diocletian's Scepter for the battle of Epirus.",
+    "description": "Jason Grace and Nico di Angelo are ambushed by the invisible god Cupid in Split, Croatia.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "god",
+        "slug": "eros"
+      },
+      {
+        "type": "god",
+        "slug": "favonius"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Confrontation with Akhlys",
+    "expected_slug": "confrontation-with-akhlys",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "July",
+    "date_precision": "approximate",
+    "chronology_order": 510,
+    "book_slug": "the-house-of-hades",
+    "location_slug": "shrine-of-akhlys",
+    "significance": "Grants the Death Mist for stealth in Tartarus while revealing a dark potential in Percy's powers.",
+    "description": "Percy Jackson and Annabeth Chase confront Akhlys on a desolate cliff in Tartarus.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "god",
+        "slug": "akhlys"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Confrontation with Nyx",
+    "expected_slug": "confrontation-with-nyx",
+    "wiki_url": null,
+    "event_type": "quest_event",
+    "in_universe_timeframe": "July",
+    "date_precision": "approximate",
+    "chronology_order": 520,
+    "book_slug": "the-house-of-hades",
+    "location_slug": "mansion-of-night",
+    "significance": "Allows safe passage through the darkest realm of Tartarus without direct combat.",
+    "description": "Annabeth and Percy encounter the primordial goddess Nyx at the Palace of Night.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "god",
+        "slug": "nyx"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Battle of the House of Hades",
+    "expected_slug": "battle-of-the-house-of-hades",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "July",
+    "date_precision": "approximate",
+    "chronology_order": 530,
+    "book_slug": "the-house-of-hades",
+    "location_slug": "house-of-hades",
+    "significance": "Secures the mortal side of the Doors of Death and unites Reyna with the quest crew.",
+    "description": "The demigods assault the subterranean Necromanteion temple complex in Epirus.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano"
+      },
+      {
+        "type": "character",
+        "slug": "pasiphae"
+      },
+      {
+        "type": "monster",
+        "slug": "clytius"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Sacrifice at the Doors of Death",
+    "expected_slug": "sacrifice-at-the-doors-of-death",
+    "wiki_url": null,
+    "event_type": "sacrifice",
+    "in_universe_timeframe": "July",
+    "date_precision": "approximate",
+    "chronology_order": 540,
+    "book_slug": "the-house-of-hades",
+    "location_slug": "doors-of-death",
+    "significance": "Permanently chains and seals the Doors of Death from Tartarus, restoring mortality.",
+    "description": "The climactic sacrifice by Bob and Damasen in Tartarus to seal the Doors of Death.",
+    "participants": [
+      {
+        "type": "titan",
+        "slug": "iapetus"
+      },
+      {
+        "type": "monster",
+        "slug": "damasen"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "small-bob"
+      },
+      {
+        "type": "god",
+        "slug": "tartarus"
+      }
+    ],
+    "casualties": [
+      {
+        "type": "titan",
+        "slug": "iapetus"
+      },
+      {
+        "type": "monster",
+        "slug": "damasen"
+      }
+    ]
   }
 ]

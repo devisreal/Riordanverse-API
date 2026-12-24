@@ -1493,5 +1493,207 @@
     "earlier_mention_book_slug": null,
     "description": "Arachne’s shrine guarding the Athena Parthenos.",
     "location_order": 373
+  },
+  {
+    "name": "House of Hades",
+    "expected_slug": "house-of-hades",
+    "wiki_url": "https://riordan.fandom.com/wiki/House_of_Hades",
+    "location_type": "hotel_or_building",
+    "real_world_location": "Epirus, Greece",
+    "mythological_significance": "Ancient temple of Hades and Persephone housing the mortal anchor of the Doors of Death.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Battle of the House of Hades",
+      "Sealing of the Doors of Death"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": "clytius",
+    "first_appearance_book_slug": "the-house-of-hades",
+    "first_appearance_locator": "Chapter 58, Hazel POV",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "The underground temple complex of Necromanteion in Epirus, Greece, where the mortal anchor of the Doors of Death is guarded by Clytius and Pasiphaë.",
+    "location_order": 374
+  },
+  {
+    "name": "Doors of Death",
+    "expected_slug": "doors-of-death",
+    "wiki_url": "https://riordan.fandom.com/wiki/Doors_of_Death",
+    "location_type": "crossroads",
+    "real_world_location": "Spans Epirus, Greece and Tartarus",
+    "mythological_significance": "The magical gateway controlling the passage of souls between Tartarus and the mortal world.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Sacrifice at the Doors of Death",
+      "Sealing of the Doors of Death"
+    ],
+    "controlled_by_god_slug": "thanatos",
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-house-of-hades",
+    "first_appearance_locator": "Chapter 67, Percy POV",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "earlier_mention_book_slug": "the-son-of-neptune",
+    "description": "The magical elevator doorway spanning Tartarus and the House of Hades that allows monster resurrection until chained and sealed by Bob and Damasen.",
+    "location_order": 375
+  },
+  {
+    "name": "Mansion of Night",
+    "expected_slug": "mansion-of-night",
+    "wiki_url": "https://riordan.fandom.com/wiki/Mansion_of_Night",
+    "location_type": "divine_realm",
+    "real_world_location": "Tartarus",
+    "mythological_significance": "The subterranean obsidian palace of Nyx, primordial goddess of night.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Confrontation with Nyx"
+    ],
+    "controlled_by_god_slug": "nyx",
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-house-of-hades",
+    "first_appearance_locator": "Chapter 55, Annabeth POV",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "The dark obsidian mansion of Nyx in the lowest depths of Tartarus where Percy and Annabeth trick Nyx into darkness.",
+    "location_order": 376
+  },
+  {
+    "name": "Shrine of Akhlys",
+    "expected_slug": "shrine-of-akhlys",
+    "wiki_url": null,
+    "location_type": "divine_realm",
+    "real_world_location": "Tartarus",
+    "mythological_significance": "The desolate cliff of misery where Akhlys resides.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Confrontation with Akhlys"
+    ],
+    "controlled_by_god_slug": "akhlys",
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-house-of-hades",
+    "first_appearance_locator": "Chapter 44, Annabeth POV",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "A dreary cliff-side shrine in Tartarus where Akhlys grants Percy and Annabeth the Death Mist before Percy controls her poison against her.",
+    "location_order": 377
+  },
+  {
+    "name": "Damasen's Hut",
+    "expected_slug": "damasens-hut",
+    "wiki_url": null,
+    "location_type": "forest",
+    "real_world_location": "Tartarus",
+    "mythological_significance": "Homestead of the peaceful giant Damasen in Tartarus.",
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Healing of Percy Jackson"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": "damasen",
+    "first_appearance_book_slug": "the-house-of-hades",
+    "first_appearance_locator": "Chapter 50, Annabeth POV",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "A quiet marshland hut in Tartarus constructed of drakon bone where Damasen tends sheep and heals Percy's gorgon blood poisoning.",
+    "location_order": 378
+  },
+  {
+    "name": "Bologna",
+    "expected_slug": "bologna",
+    "wiki_url": "https://riordan.fandom.com/wiki/Bologna",
+    "location_type": "mortal_city",
+    "real_world_location": "Bologna, Italy",
+    "mythological_significance": "Lair of the Kerkopes.",
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Skirmish at Bologna"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-house-of-hades",
+    "first_appearance_locator": "Chapter 27, Leo POV",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "The Italian city where the Kerkopes rob the *Argo II*, taking Archimedes' sphere and Piper's dagger Katoptris, until Leo defeats them and sends them to New York to slow the Romans.",
+    "location_order": 379
+  },
+  {
+    "name": "Venice",
+    "expected_slug": "venice",
+    "wiki_url": "https://riordan.fandom.com/wiki/Venice",
+    "location_type": "mortal_city",
+    "real_world_location": "Venice, Italy",
+    "mythological_significance": "City infested with katobleps monsters and home to Triptolemus.",
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Skirmish at Venice"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-house-of-hades",
+    "first_appearance_locator": "Chapter 35, Frank POV",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "The famous canal city in Italy where Frank Zhang fights katobleps poisonous bulls and wins Triptolemus's favor to heal Hazel and Nico.",
+    "location_order": 380
+  },
+  {
+    "name": "Split",
+    "expected_slug": "split",
+    "wiki_url": "https://riordan.fandom.com/wiki/Split",
+    "location_type": "mortal_city",
+    "real_world_location": "Split, Croatia",
+    "mythological_significance": "Site of Diocletian's Palace and domain of Cupid.",
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Confrontation with Cupid"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-house-of-hades",
+    "first_appearance_locator": "Chapter 42, Jason POV",
+    "books_appeared_in_slugs": [
+      "the-house-of-hades"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "The coastal Croatian city containing the ancient ruins of Diocletian's Palace where Jason and Nico confront Cupid to retrieve Diocletian's Scepter.",
+    "location_order": 381
   }
 ]

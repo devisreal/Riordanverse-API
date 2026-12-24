@@ -64,6 +64,8 @@ class MonsterListViewTests(BaseAPITestCase):
         )
         dionysus_slugs = {item['slug'] for item in dionysus_response.data['data']}
         self.assertTrue({'otis', 'ephialtes'}.issubset(dionysus_slugs))
+        hecate_response = self.client.get(reverse('monster-list'), {'defeated_by_god': 'hecate'})
+        self.assertIn('clytius', {item['slug'] for item in hecate_response.data['data']})
 
     def test_filter_by_defeat_book(self):
         percy = make_character(name='Percy Jackson')

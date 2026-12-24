@@ -38,8 +38,8 @@ class DivinitySeedCommandTests(TestCase):
             outputs.append(output.getvalue())
 
         self.assertEqual(Book.objects.count(), 22)
-        self.assertEqual(God.objects.count(), 52)
-        self.assertEqual(God.objects.filter(wiki_url__isnull=False).count(), 50)
+        self.assertEqual(God.objects.count(), 57)
+        self.assertEqual(God.objects.filter(wiki_url__isnull=False).count(), 55)
         self.assertEqual(
             God.objects.get(slug='tartarus').wiki_url,
             'https://riordan.fandom.com/wiki/Tartarus_(primordial)',
@@ -49,13 +49,28 @@ class DivinitySeedCommandTests(TestCase):
         self.assertEqual(Titan.objects.get(slug='atlas').display_order, 130)
         self.assertEqual(Titan.objects.get(slug='helios').display_order, 140)
         self.assertEqual(Titan.objects.get(slug='atlas').generation, 'elder_titan')
-        self.assertEqual(Weapon.objects.count(), 69)
+        self.assertEqual(Weapon.objects.count(), 71)
+        spear = Weapon.objects.get(slug='iapetus-spear')
+        self.assertEqual(spear.first_appearance_book.slug, 'the-demigod-files')
+        self.assertEqual(spear.owner_primary_titan.slug, 'iapetus')
         self.assertEqual(
             Titan.objects.get(slug='kronos').wiki_url,
             'https://riordan.fandom.com/wiki/Kronos',
         )
-        self.assertEqual(DivineRelationship.objects.count(), 451)
-        self.assertEqual(Character.objects.count(), 136)
+        self.assertEqual(DivineRelationship.objects.count(), 458)
+        self.assertEqual(Character.objects.count(), 139)
+        for relationship in (
+            {'from_god__slug': 'nyx', 'to_god__slug': 'geras'},
+            {'from_god__slug': 'nyx', 'to_god__slug': 'eris'},
+            {'from_god__slug': 'nyx', 'to_creature__slug': 'arai'},
+            {'from_god__slug': 'demeter', 'to_character__slug': 'leila'},
+        ):
+            self.assertTrue(
+                DivineRelationship.objects.filter(
+                    relationship_type='parent_of', **relationship
+                ).exists(),
+                relationship,
+            )
         for relationship_type, relationship in (
             ('parent_of', {'from_titan__slug': 'kronos', 'to_character__slug': 'aphros'}),
             ('parent_of', {'from_character__slug': 'philyra', 'to_character__slug': 'aphros'}),
@@ -136,8 +151,8 @@ class DivinitySeedCommandTests(TestCase):
         )
         prophecy = Prophecy.objects.get(slug='the-prophecy-of-the-seven')
         self.assertEqual(prophecy.fulfilled_in.slug, 'the-blood-of-olympus')
-        self.assertEqual(Monster.objects.count(), 49)
-        self.assertEqual(Creature.objects.count(), 28)
+        self.assertEqual(Monster.objects.count(), 50)
+        self.assertEqual(Creature.objects.count(), 30)
         for slug in (
             'porphyrion',
             'alcyoneus',
@@ -306,7 +321,7 @@ class DivinitySeedCommandTests(TestCase):
         rerun_relationships = StringIO()
         call_command('seed_divine_relationships', stdout=rerun_relationships)
 
-        self.assertEqual(DivineRelationship.objects.count(), 451)
+        self.assertEqual(DivineRelationship.objects.count(), 458)
         self.assertIn('Exists:', rerun_relationships.getvalue())
 
     def test_seed_titan_preserves_existing_url_when_source_url_is_missing(self):

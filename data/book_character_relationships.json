@@ -998,6 +998,10 @@
       {
         "type": "monster",
         "slug": "damasen"
+      },
+      {
+        "type": "character",
+        "slug": "gleeson-hedge"
       }
     ],
     "antagonists": [
@@ -1040,6 +1044,14 @@
       {
         "type": "god",
         "slug": "eros"
+      },
+      {
+        "type": "monster",
+        "slug": "kelli"
+      },
+      {
+        "type": "monster",
+        "slug": "kerkopes"
       }
     ]
   },
