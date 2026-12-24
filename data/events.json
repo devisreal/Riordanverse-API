@@ -1841,7 +1841,7 @@
     "book_slug": "the-house-of-hades",
     "location_slug": "bologna",
     "significance": "Recovers Leo's magical toolbelt and provides an unexpected disturbance to Octavian's Roman army.",
-    "description": "Leo Valdez and Frank Zhang pursue the Cercopes twins through Bologna to regain stolen gear.",
+    "description": "Leo Valdez and Jason Grace chase the Kerkopes through Bologna to recover what they stole from the *Argo II*.",
     "participants": [
       {
         "type": "character",
@@ -1849,7 +1849,11 @@
       },
       {
         "type": "character",
-        "slug": "frank-zhang"
+        "slug": "jason-grace"
+      },
+      {
+        "type": "monster",
+        "slug": "kerkopes"
       }
     ],
     "casualties": []
