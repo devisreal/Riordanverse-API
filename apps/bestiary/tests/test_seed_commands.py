@@ -8,6 +8,7 @@ from django.core.management import call_command
 from django.test import TestCase
 
 from apps.bestiary.models import Monster, MonsterDefeat
+from apps.divinities.models import God
 
 
 class MonsterSeedCommandTests(TestCase):
@@ -64,8 +65,11 @@ class MonsterSeedCommandTests(TestCase):
         output = StringIO()
         call_command('seed_monsters', stdout=output)
 
-        self.assertEqual(Monster.objects.count(), 44)
-        self.assertEqual(Monster.objects.filter(wiki_url__isnull=False).count(), 43)
+        self.assertEqual(Monster.objects.count(), 48)
+        self.assertEqual(Monster.objects.filter(wiki_url__isnull=False).count(), 47)
+        self.assertIsNone(Monster.objects.get(slug='ma-gasket').parent_entity)
+        self.assertEqual(Monster.objects.get(slug='sump').parent_entity, 'Ma Gasket')
+        self.assertEqual(Monster.objects.get(slug='torque').parent_entity, 'Ma Gasket')
         self.assertEqual(Monster.objects.get(slug='minotaur').name, 'The Minotaur')
         self.assertEqual(
             Monster.objects.get(slug='alecto').wiki_url,
@@ -87,7 +91,7 @@ class MonsterSeedCommandTests(TestCase):
 
         defeat_output = StringIO()
         call_command('seed_monster_defeats', stdout=defeat_output)
-        self.assertEqual(MonsterDefeat.objects.count(), 27)
+        self.assertEqual(MonsterDefeat.objects.count(), 31)
         self.assertNotIn("Unresolved Character 'odysseus'", defeat_output.getvalue())
         self.assertTrue(
             MonsterDefeat.objects.filter(
@@ -104,6 +108,16 @@ class MonsterSeedCommandTests(TestCase):
                 is_myth=False,
             ).exists()
         )
+        lost_hero_enceladus = MonsterDefeat.objects.get(
+            monster__slug='enceladus',
+            defeated_by__slug='jason-grace',
+            book__slug='the-lost-hero',
+        )
+        self.assertEqual(list(lost_hero_enceladus.gods.values_list('slug', flat=True)), ['zeus'])
+        self.assertIn(
+            God.objects.get(slug='zeus'), lost_hero_enceladus.monster.defeated_by_gods.all()
+        )
+
         cerberus_heracles = MonsterDefeat.objects.get(
             monster__slug='cerberus', defeated_by__slug='heracles'
         )
@@ -112,10 +126,10 @@ class MonsterSeedCommandTests(TestCase):
 
         defeat_rerun = StringIO()
         call_command('seed_monster_defeats', stdout=defeat_rerun)
-        self.assertEqual(MonsterDefeat.objects.count(), 27)
-        self.assertIn('27 existing', defeat_rerun.getvalue())
+        self.assertEqual(MonsterDefeat.objects.count(), 31)
+        self.assertIn('31 existing', defeat_rerun.getvalue())
 
         rerun = StringIO()
         call_command('seed_monsters', stdout=rerun)
-        self.assertEqual(Monster.objects.count(), 44)
-        self.assertIn('44 updated', rerun.getvalue())
+        self.assertEqual(Monster.objects.count(), 48)
+        self.assertIn('48 updated', rerun.getvalue())

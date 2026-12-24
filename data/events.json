@@ -1013,5 +1013,297 @@
       }
     ],
     "casualties": []
+  },
+  {
+    "name": "Ambush at the Grand Canyon",
+    "expected_slug": "ambush-at-the-grand-canyon",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "December, before the winter solstice",
+    "date_precision": "approximate",
+    "chronology_order": 240,
+    "book_slug": "the-lost-hero",
+    "location_slug": "grand-canyon",
+    "significance": "Reveals Jason's sky storm powers and amnesia, initiating the events leading to the Prophecy of the Seven.",
+    "description": "Storm spirits (venti) led by Dylan ambush the Wilderness School field trip on the Grand Canyon Skywalk.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "gleeson-hedge"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "butch-walker"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Taming of Festus",
+    "expected_slug": "taming-of-festus",
+    "wiki_url": null,
+    "event_type": "quest_event",
+    "in_universe_timeframe": "December, before the winter solstice",
+    "date_precision": "approximate",
+    "chronology_order": 250,
+    "book_slug": "the-lost-hero",
+    "location_slug": "camp-half-blood",
+    "significance": "Provides airborne transportation for the quest and leads Leo to discover Bunker 9 and his magic tool belt.",
+    "description": "Leo tracks down the loose automaton bronze dragon in the woods of Camp Half-Blood and restores it in Bunker 9.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "monster",
+        "slug": "bronze-dragon"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Skirmish at Monocle Motors",
+    "expected_slug": "skirmish-at-monocle-motors",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "December, before the winter solstice",
+    "date_precision": "approximate",
+    "chronology_order": 260,
+    "book_slug": "the-lost-hero",
+    "location_slug": "monocle-motors",
+    "significance": "Demonstrates Leo's tactical mastery over machinery in combat.",
+    "description": "The demigods crash-land in an abandoned Detroit monorail plant and are captured by three Northern Cyclopes.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Confrontation at Château Frontenac",
+    "expected_slug": "confrontation-at-chateau-frontenac",
+    "wiki_url": null,
+    "event_type": "political_event",
+    "in_universe_timeframe": "December, before the winter solstice",
+    "date_precision": "approximate",
+    "chronology_order": 270,
+    "book_slug": "the-lost-hero",
+    "location_slug": "chateau-frontenac",
+    "significance": "Reveals Khione's allegiance to Gaea and confirms that Jason is Roman.",
+    "description": "Jason, Piper, and Leo meet Boreas and his children in Quebec to negotiate for information and safe passage.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "god",
+        "slug": "boreas"
+      },
+      {
+        "type": "god",
+        "slug": "khione"
+      },
+      {
+        "type": "character",
+        "slug": "zethes"
+      },
+      {
+        "type": "character",
+        "slug": "calais"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Escape from Medea's Department Store",
+    "expected_slug": "escape-from-medeas-department-store",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "December, before the winter solstice",
+    "date_precision": "approximate",
+    "chronology_order": 280,
+    "book_slug": "the-lost-hero",
+    "location_slug": "medeas-department-store",
+    "significance": "Rescues Coach Hedge and reveals Gaea's plan to open the Doors of Death.",
+    "description": "Piper breaks Medea's hypnotic spell on Jason and Leo in a Chicago department store.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "gleeson-hedge"
+      },
+      {
+        "type": "character",
+        "slug": "medea"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Clash at Midas's Mansion",
+    "expected_slug": "clash-at-midas-mansion",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "December, before the winter solstice",
+    "date_precision": "approximate",
+    "chronology_order": 290,
+    "book_slug": "the-lost-hero",
+    "location_slug": "midas-mansion",
+    "significance": "Saves Leo and Piper from solid gold death and destroys Midas's mansion.",
+    "description": "Jason Grace fights King Midas and Lit in Omaha after Midas turns Piper and Leo into gold statues.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "midas"
+      },
+      {
+        "type": "character",
+        "slug": "lityerses"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Battle of Mount Diablo",
+    "expected_slug": "battle-of-mount-diablo",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "December, before the winter solstice",
+    "date_precision": "approximate",
+    "chronology_order": 300,
+    "book_slug": "the-lost-hero",
+    "location_slug": "mount-diablo",
+    "significance": "Slay's Enceladus, rescues Tristan McLean, and destroys Jason's golden coin weapon Ivlivs.",
+    "description": "The heroes fight Enceladus and his Earthborn army at the summit of Mount Diablo to rescue Tristan McLean.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "gleeson-hedge"
+      },
+      {
+        "type": "character",
+        "slug": "tristan-mclean"
+      },
+      {
+        "type": "monster",
+        "slug": "enceladus"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Battle of the Wolf House",
+    "expected_slug": "battle-of-the-wolf-house",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "Winter solstice",
+    "date_precision": "approximate",
+    "chronology_order": 310,
+    "book_slug": "the-lost-hero",
+    "location_slug": "the-wolf-house",
+    "significance": "Frees Hera, prevents Porphyrion from taking her power, and confirms the existence of Camp Jupiter.",
+    "description": "The quest trio and the Hunters of Artemis prevent King Porphyrion from fully awakening at the ruined Wolf House.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "thalia-grace"
+      },
+      {
+        "type": "god",
+        "slug": "hera"
+      },
+      {
+        "type": "monster",
+        "slug": "porphyrion"
+      },
+      {
+        "type": "god",
+        "slug": "khione"
+      }
+    ],
+    "casualties": []
   }
 ]

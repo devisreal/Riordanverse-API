@@ -49,13 +49,30 @@ class DivinitySeedCommandTests(TestCase):
         self.assertEqual(Titan.objects.get(slug='atlas').display_order, 130)
         self.assertEqual(Titan.objects.get(slug='helios').display_order, 140)
         self.assertEqual(Titan.objects.get(slug='atlas').generation, 'elder_titan')
-        self.assertEqual(Weapon.objects.count(), 63)
+        self.assertEqual(Weapon.objects.count(), 65)
         self.assertEqual(
             Titan.objects.get(slug='kronos').wiki_url,
             'https://riordan.fandom.com/wiki/Kronos',
         )
-        self.assertEqual(DivineRelationship.objects.count(), 422)
-        self.assertEqual(Character.objects.count(), 114)
+        self.assertEqual(DivineRelationship.objects.count(), 436)
+        self.assertEqual(Character.objects.count(), 125)
+        tristan = Character.objects.get(slug='tristan-mclean')
+        self.assertTrue(
+            DivineRelationship.objects.filter(
+                from_character=tristan,
+                to_character__slug='piper-mclean',
+                relationship_type='parent_of',
+            ).exists()
+        )
+        tlh = Book.objects.get(slug='the-lost-hero')
+        for slug in ('khione', 'gaea', 'aeolus'):
+            self.assertTrue(tlh.antagonist_records.filter(god__slug=slug).exists(), slug)
+        self.assertTrue(tlh.antagonist_records.filter(character__slug='medea').exists())
+        for slug in ('porphyrion', 'enceladus', 'lycaon'):
+            self.assertTrue(tlh.antagonist_records.filter(monster__slug=slug).exists())
+        self.assertTrue(tlh.antagonist_records.filter(character__slug='midas').exists())
+        self.assertTrue(tlh.antagonist_records.filter(monster__slug='ma-gasket').exists())
+        self.assertTrue(tlh.antagonist_records.filter(monster__slug='dylan').exists())
         lupa = God.objects.get(slug='lupa')
         terminus = God.objects.get(slug='terminus')
         self.assertTrue(lupa.roman_only)
@@ -94,8 +111,8 @@ class DivinitySeedCommandTests(TestCase):
         )
         prophecy = Prophecy.objects.get(slug='the-prophecy-of-the-seven')
         self.assertEqual(prophecy.fulfilled_in.slug, 'the-blood-of-olympus')
-        self.assertEqual(Monster.objects.count(), 44)
-        self.assertEqual(Creature.objects.count(), 21)
+        self.assertEqual(Monster.objects.count(), 48)
+        self.assertEqual(Creature.objects.count(), 24)
         for slug in (
             'porphyrion',
             'alcyoneus',
@@ -264,7 +281,7 @@ class DivinitySeedCommandTests(TestCase):
         rerun_relationships = StringIO()
         call_command('seed_divine_relationships', stdout=rerun_relationships)
 
-        self.assertEqual(DivineRelationship.objects.count(), 422)
+        self.assertEqual(DivineRelationship.objects.count(), 436)
         self.assertIn('Exists:', rerun_relationships.getvalue())
 
     def test_seed_titan_preserves_existing_url_when_source_url_is_missing(self):

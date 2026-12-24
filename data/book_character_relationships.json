@@ -687,6 +687,18 @@
       {
         "type": "god",
         "slug": "aeolus"
+      },
+      {
+        "type": "character",
+        "slug": "midas"
+      },
+      {
+        "type": "monster",
+        "slug": "ma-gasket"
+      },
+      {
+        "type": "monster",
+        "slug": "dylan"
       }
     ]
   },
