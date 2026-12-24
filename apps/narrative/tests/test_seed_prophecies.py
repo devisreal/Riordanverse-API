@@ -26,7 +26,7 @@ class SeedPropheciesCommandTests(TestCase):
         call_command('seed_prophecies', stdout=cls.output)
 
     def test_seed_creates_prophecies_and_resolves_typed_subjects(self):
-        self.assertEqual(Prophecy.objects.count(), 12)
+        self.assertEqual(Prophecy.objects.count(), 13)
         self.assertEqual(Prophecy.objects.filter(wiki_url__isnull=False).count(), 6)
         self.assertEqual(
             Prophecy.objects.get(slug='the-great-prophecy').wiki_url,
@@ -42,6 +42,9 @@ class SeedPropheciesCommandTests(TestCase):
 
         lost_hero = Prophecy.objects.get(slug='the-lost-hero-prophecy')
         self.assertEqual(lost_hero.delivered_by.slug, 'rachel-elizabeth-dare')
+        son_of_neptune = Prophecy.objects.get(slug='the-son-of-neptune-prophecy')
+        self.assertIsNone(son_of_neptune.delivered_by)
+        self.assertTrue(son_of_neptune.text.endswith('or die.'))
 
         seven = Prophecy.objects.get(slug='the-prophecy-of-the-seven')
         self.assertEqual(seven.fulfilled_in.slug, 'the-blood-of-olympus')
@@ -69,7 +72,7 @@ class SeedPropheciesCommandTests(TestCase):
 
     def test_seed_command_is_idempotent(self):
         call_command('seed_prophecies', stdout=StringIO())
-        self.assertEqual(Prophecy.objects.count(), 12)
+        self.assertEqual(Prophecy.objects.count(), 13)
         self.assertEqual(ProphecySubject.objects.count(), 44)
 
     def test_unresolved_references_warn_and_are_skipped(self):

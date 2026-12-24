@@ -91,7 +91,7 @@ class MonsterSeedCommandTests(TestCase):
 
         defeat_output = StringIO()
         call_command('seed_monster_defeats', stdout=defeat_output)
-        self.assertEqual(MonsterDefeat.objects.count(), 31)
+        self.assertEqual(MonsterDefeat.objects.count(), 36)
         self.assertNotIn("Unresolved Character 'odysseus'", defeat_output.getvalue())
         self.assertTrue(
             MonsterDefeat.objects.filter(
@@ -117,6 +117,26 @@ class MonsterSeedCommandTests(TestCase):
         self.assertIn(
             God.objects.get(slug='zeus'), lost_hero_enceladus.monster.defeated_by_gods.all()
         )
+        polybotes = Monster.objects.get(slug='polybotes')
+        polybotes_defeat = MonsterDefeat.objects.get(
+            monster=polybotes, defeated_by__slug='percy-jackson', book__slug='the-son-of-neptune'
+        )
+        self.assertEqual(list(polybotes_defeat.gods.values_list('slug', flat=True)), ['terminus'])
+        self.assertIn(God.objects.get(slug='terminus'), polybotes.defeated_by_gods.all())
+        self.assertTrue(
+            MonsterDefeat.objects.filter(
+                monster__slug='alcyoneus',
+                defeated_by__slug='hazel-levesque',
+                book__slug='the-son-of-neptune',
+            ).exists()
+        )
+        self.assertTrue(
+            MonsterDefeat.objects.filter(
+                monster__slug='ma-gasket',
+                defeated_by__slug='tyson',
+                book__slug='the-son-of-neptune',
+            ).exists()
+        )
 
         cerberus_heracles = MonsterDefeat.objects.get(
             monster__slug='cerberus', defeated_by__slug='heracles'
@@ -126,8 +146,8 @@ class MonsterSeedCommandTests(TestCase):
 
         defeat_rerun = StringIO()
         call_command('seed_monster_defeats', stdout=defeat_rerun)
-        self.assertEqual(MonsterDefeat.objects.count(), 31)
-        self.assertIn('31 existing', defeat_rerun.getvalue())
+        self.assertEqual(MonsterDefeat.objects.count(), 36)
+        self.assertIn('36 existing', defeat_rerun.getvalue())
 
         rerun = StringIO()
         call_command('seed_monsters', stdout=rerun)

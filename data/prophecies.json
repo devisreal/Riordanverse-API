@@ -374,5 +374,20 @@
         "slug": "gaea"
       }
     ]
+  },
+  {
+    "title": "Prophecy of the Son of Neptune",
+    "expected_slug": "the-son-of-neptune-prophecy",
+    "wiki_url": null,
+    "text": "Go to Alaska.\nFind Thanatos and free him.\nCome back by sundown on June twenty-fourth or die.",
+    "oracle_type": "Mars",
+    "delivered_by_slug": null,
+    "fulfilled_in_book_slug": "the-son-of-neptune",
+    "books_relevant_to_slugs": [
+      "the-son-of-neptune"
+    ],
+    "interpretation_notes": "Mars gives the informal prophecy at Octavian’s insistence. Ella also recalls two Sibylline lines about the legion’s crown and the son of Neptune.",
+    "description": "Mars’s informal prophecy directing the quest to Alaska and setting the deadline to return.",
+    "subjects": []
   }
 ]

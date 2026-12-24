@@ -754,6 +754,10 @@
       {
         "type": "character",
         "slug": "octavian"
+      },
+      {
+        "type": "character",
+        "slug": "ella"
       }
     ],
     "antagonists": [

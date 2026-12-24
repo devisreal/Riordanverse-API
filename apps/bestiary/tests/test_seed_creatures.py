@@ -22,8 +22,10 @@ class SeedCreaturesCommandTests(TestCase):
         output = StringIO()
         call_command('seed_creatures', stdout=output)
 
-        self.assertEqual(Creature.objects.count(), 24)
-        self.assertEqual(Creature.objects.filter(wiki_url__isnull=False).count(), 22)
+        self.assertEqual(Creature.objects.count(), 28)
+        self.assertEqual(Creature.objects.filter(wiki_url__isnull=False).count(), 26)
+        hyperboreans = Creature.objects.get(slug='hyperborean-giants')
+        self.assertEqual(hyperboreans.first_appearance_book.slug, 'the-last-olympian')
         self.assertEqual(
             Creature.objects.get(slug='pegasus').wiki_url,
             'https://riordan.fandom.com/wiki/Pegasus_%28species%29',
@@ -96,10 +98,10 @@ class SeedCreaturesCommandTests(TestCase):
 
         rerun = StringIO()
         call_command('seed_creatures', stdout=rerun)
-        self.assertEqual(Creature.objects.count(), 24)
+        self.assertEqual(Creature.objects.count(), 28)
         self.assertEqual(CreatureMember.objects.count(), 20)
         self.assertEqual(satyr.notable_members.count(), 5)
-        self.assertIn('24 updated', rerun.getvalue())
+        self.assertIn('28 updated', rerun.getvalue())
 
     def test_unknown_book_warns_and_keeps_creature(self):
         entries = [

@@ -37,13 +37,13 @@ class SeedQuestsCommandTests(TestCase):
     def test_seed_resolves_typed_links_and_is_idempotent(self):
         outputs = self.seed_all()
 
-        self.assertEqual(Quest.objects.count(), 13)
-        self.assertEqual(Quest.objects.filter(wiki_url__isnull=False).count(), 12)
+        self.assertEqual(Quest.objects.count(), 14)
+        self.assertEqual(Quest.objects.filter(wiki_url__isnull=False).count(), 13)
         self.assertEqual(
             Quest.objects.get(slug='quest-for-zeuss-master-bolt').wiki_url,
             'https://riordan.fandom.com/wiki/Quest_for_the_Master_Bolt',
         )
-        self.assertEqual(QuestParticipant.objects.count(), 38)
+        self.assertEqual(QuestParticipant.objects.count(), 41)
         self.assertEqual(QuestCasualty.objects.count(), 10)
         warnings = {
             command: output
@@ -65,6 +65,13 @@ class SeedQuestsCommandTests(TestCase):
         hera_quest = Quest.objects.get(slug='quest-to-rescue-hera')
         self.assertEqual(hera_quest.led_by.slug, 'jason-grace')
         self.assertIn('heras-cage', hera_quest.items_recovered.values_list('slug', flat=True))
+
+        thanatos_quest = Quest.objects.get(slug='quest-for-thanatos')
+        self.assertEqual(thanatos_quest.led_by.slug, 'frank-zhang')
+        self.assertIn(
+            'twelfth-legions-eagle',
+            thanatos_quest.items_recovered.values_list('slug', flat=True),
+        )
 
         apollo_quest = Quest.objects.get(slug='quest-for-the-singer-of-apollo')
         apollo_link = apollo_quest.participant_records.get(participant_god__slug='apollo')
@@ -89,10 +96,10 @@ class SeedQuestsCommandTests(TestCase):
 
         rerun = StringIO()
         call_command('seed_quests', stdout=rerun)
-        self.assertEqual(Quest.objects.count(), 13)
-        self.assertEqual(QuestParticipant.objects.count(), 38)
+        self.assertEqual(Quest.objects.count(), 14)
+        self.assertEqual(QuestParticipant.objects.count(), 41)
         self.assertEqual(QuestCasualty.objects.count(), 10)
-        self.assertIn('13 updated', rerun.getvalue())
+        self.assertIn('14 updated', rerun.getvalue())
 
     def test_null_wiki_url_does_not_clear_existing_quest_url(self):
         quest = make_quest(

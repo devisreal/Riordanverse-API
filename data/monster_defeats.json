@@ -221,5 +221,47 @@
     "book_slug": "the-lost-hero",
     "method": "Jason Grace prays to Jupiter, driving his weapon into Enceladus while a massive lightning bolt splits the earth and drops the giant into Tartarus.",
     "is_myth": false
+  },
+  {
+    "monster_slug": "stheno",
+    "defeated_by_slug": "percy-jackson",
+    "god_slugs": [],
+    "book_slug": "the-son-of-neptune",
+    "method": "Percy uses the water of the Little Tiber to rip her apart.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "euryale",
+    "defeated_by_slug": "percy-jackson",
+    "god_slugs": [],
+    "book_slug": "the-son-of-neptune",
+    "method": "Percy uses the water of the Little Tiber to rip her apart.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "polybotes",
+    "defeated_by_slug": "percy-jackson",
+    "god_slugs": [
+      "terminus"
+    ],
+    "book_slug": "the-son-of-neptune",
+    "method": "Percy drives Riptide into his chest and smashes him with the broken head of Terminus’s statue.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "alcyoneus",
+    "defeated_by_slug": "hazel-levesque",
+    "god_slugs": [],
+    "book_slug": "the-son-of-neptune",
+    "method": "Frank drags him across the border into Canada with Arion’s help, and Hazel decapitates him.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "ma-gasket",
+    "defeated_by_slug": "tyson",
+    "god_slugs": [],
+    "book_slug": "the-son-of-neptune",
+    "method": "Killed by Tyson during the Battle of New Rome.",
+    "is_myth": false
   }
 ]

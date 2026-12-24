@@ -274,8 +274,8 @@ reference data. [`data/books.json`](data/books.json) contains **22 book records*
 the companion collections *The Demigod Files* and *The Demigod Diaries* and their
 seven individual stories are recorded separately, alongside the five *Heroes of
 Olympus* novels. HOO lore is partial and is being added in phases. This is not a
-count of 22 independently published books. Current seed files include 125 characters,
-49 gods, 48 monsters, 24 creatures, 65 weapons, 43 locations, 11 factions, and 436 typed family relationships;
+count of 22 independently published books. Current seed files include 132 characters,
+49 gods, 48 monsters, 28 creatures, 67 weapons, 49 locations, 14 quests, 13 prophecies, 38 events, 11 factions, 437 typed family relationships, and 36 monster defeats;
 see [API.md](API.md#10-seed-data--current-canonical-json-counts) for the full count table.
 
 The version column identifies the dataset scope in which a source is included;

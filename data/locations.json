@@ -1148,5 +1148,143 @@
     "earlier_mention_book_slug": null,
     "description": "A prominent mountain peak in the San Francisco Bay Area where Enceladus holds Tristan McLean hostage before being defeated.",
     "location_order": 358
+  },
+  {
+    "name": "Hubbard Glacier",
+    "expected_slug": "hubbard-glacier",
+    "wiki_url": "https://riordan.fandom.com/wiki/Hubbard_Glacier",
+    "location_type": "mountain",
+    "real_world_location": "Hubbard Glacier, Alaska",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": "alcyoneus",
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "first_appearance_locator": null,
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "The glacier where Alcyoneus held Thanatos captive.",
+    "location_order": 359
+  },
+  {
+    "name": "Zhang Mansion",
+    "expected_slug": "zhang-mansion",
+    "wiki_url": "https://riordan.fandom.com/wiki/Zhang_Mansion",
+    "location_type": "hotel_or_building",
+    "real_world_location": "Vancouver, British Columbia, Canada",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": "grandma-zhang",
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "first_appearance_locator": null,
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "The Zhang family mansion in Vancouver.",
+    "location_order": 360
+  },
+  {
+    "name": "Seattle",
+    "expected_slug": "seattle",
+    "wiki_url": "https://riordan.fandom.com/wiki/Seattle",
+    "location_type": "mortal_city",
+    "real_world_location": "Seattle, Washington",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "first_appearance_locator": null,
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "The city where the Amazons maintain their headquarters.",
+    "location_order": 361
+  },
+  {
+    "name": "Rainbow Organic Foods & Lifestyles",
+    "expected_slug": "rainbow-organic-foods",
+    "wiki_url": "https://riordan.fandom.com/wiki/Rainbow_Organic_Foods_%26_Lifestyles",
+    "location_type": "hotel_or_building",
+    "real_world_location": "Mendocino, California",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [],
+    "controlled_by_god_slug": "iris",
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "first_appearance_locator": null,
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "Iris’s organic grocery store in Mendocino.",
+    "location_order": 362
+  },
+  {
+    "name": "Portland",
+    "expected_slug": "portland",
+    "wiki_url": "https://riordan.fandom.com/wiki/Portland",
+    "location_type": "mortal_city",
+    "real_world_location": "Portland, Oregon",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "first_appearance_locator": null,
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "The city where Percy encounters Phineas.",
+    "location_order": 363
+  },
+  {
+    "name": "Anchorage",
+    "expected_slug": "anchorage",
+    "wiki_url": "https://riordan.fandom.com/wiki/Anchorage",
+    "location_type": "mortal_city",
+    "real_world_location": "Anchorage, Alaska",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-son-of-neptune",
+    "first_appearance_locator": null,
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "An Alaskan city on the quest route to Hubbard Glacier.",
+    "location_order": 364
   }
 ]
