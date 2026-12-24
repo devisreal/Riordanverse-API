@@ -538,7 +538,8 @@
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
       "the-son-of-neptune",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-mark-of-athena"
     ],
     "mortal_parent_name": "A nature spirit / Nymph"
   },
@@ -603,7 +604,8 @@
       "the-last-olympian",
       "the-demigod-files",
       "the-lost-hero",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-mark-of-athena"
     ],
     "mortal_parent_name": null
   },
@@ -1438,7 +1440,8 @@
     "first_appearance_book_slug": "percy-jacksons-greek-heroes",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-heroes",
-      "the-titans-curse"
+      "the-titans-curse",
+      "the-mark-of-athena"
     ],
     "mortal_parent_name": "Alcmene"
   },
@@ -3798,7 +3801,8 @@
     "description": "Golden warrior giant born from Medusa's neck when decapitated by Perseus. Father of Geryon.",
     "first_appearance_book_slug": "percy-jacksons-greek-heroes",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "the-mark-of-athena"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/Chrysaor"
   },
@@ -5535,7 +5539,8 @@
     "lore_notes": null,
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune"
+      "the-son-of-neptune",
+      "the-mark-of-athena"
     ],
     "mortal_parent_name": null
   },
@@ -5752,5 +5757,177 @@
       "the-son-of-neptune"
     ],
     "mortal_parent_name": null
+  },
+  {
+    "name": "Aphros",
+    "expected_slug": "aphros",
+    "wiki_url": "https://riordan.fandom.com/wiki/Aphros",
+    "aliases": [
+      "Aphros the Ichthyocentaur"
+    ],
+    "character_type": "centaur",
+    "species": "centaur",
+    "gender": "male",
+    "status": "alive",
+    "greek_or_roman": "greek",
+    "age_first_appearance": null,
+    "is_big_three_child": false,
+    "description": "An ichthyocentaur, son of Kronos and Philyra, and brother of Chiron.",
+    "lore_notes": null,
+    "mortal_parent_name": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": null,
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": null,
+      "hair_description": null,
+      "eye_color": null,
+      "build": null,
+      "height": null,
+      "notable_features": []
+    },
+    "personality_traits": [],
+    "special_states": [],
+    "quote": null,
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena"
+    ]
+  },
+  {
+    "name": "Bythos",
+    "expected_slug": "bythos",
+    "wiki_url": "https://riordan.fandom.com/wiki/Bythos",
+    "aliases": [
+      "Bythos the Ichthyocentaur"
+    ],
+    "character_type": "centaur",
+    "species": "centaur",
+    "gender": "male",
+    "status": "alive",
+    "greek_or_roman": "greek",
+    "age_first_appearance": null,
+    "is_big_three_child": false,
+    "description": "An ichthyocentaur trainer and brother of Aphros and Chiron.",
+    "lore_notes": null,
+    "mortal_parent_name": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": null,
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": null,
+      "hair_description": null,
+      "eye_color": null,
+      "build": null,
+      "height": null,
+      "notable_features": []
+    },
+    "personality_traits": [],
+    "special_states": [],
+    "quote": null,
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena"
+    ]
+  },
+  {
+    "name": "Narcissus",
+    "expected_slug": "narcissus",
+    "wiki_url": "https://riordan.fandom.com/wiki/Narcissus",
+    "aliases": [],
+    "character_type": "demigod",
+    "species": "demigod",
+    "gender": "unknown",
+    "status": "alive",
+    "greek_or_roman": "greek",
+    "age_first_appearance": null,
+    "is_big_three_child": false,
+    "description": "A resurrected demigod who uses the crew’s Celestial Bronze shield as a mirror; Leo, Echo, and Hazel take it from him.",
+    "lore_notes": null,
+    "mortal_parent_name": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": null,
+    "can_see_through_mist": false,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": true,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": null,
+      "hair_description": null,
+      "eye_color": null,
+      "build": null,
+      "height": null,
+      "notable_features": []
+    },
+    "personality_traits": [],
+    "special_states": [],
+    "quote": null,
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena"
+    ]
+  },
+  {
+    "name": "Echo",
+    "expected_slug": "echo",
+    "wiki_url": "https://riordan.fandom.com/wiki/Echo",
+    "aliases": [],
+    "character_type": "nymph",
+    "species": "nymph",
+    "gender": "unknown",
+    "status": "alive",
+    "greek_or_roman": "greek",
+    "age_first_appearance": null,
+    "is_big_three_child": false,
+    "description": "An oread who can only repeat others’ words; she still loves Narcissus and helps Leo and Hazel take the shield.",
+    "lore_notes": null,
+    "mortal_parent_name": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": null,
+    "can_see_through_mist": false,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": null,
+      "hair_description": null,
+      "eye_color": null,
+      "build": null,
+      "height": null,
+      "notable_features": []
+    },
+    "personality_traits": [],
+    "special_states": [],
+    "quote": null,
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena"
+    ]
   }
 ]

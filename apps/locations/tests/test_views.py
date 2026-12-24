@@ -108,6 +108,26 @@ class LocationListViewTests(BaseAPITestCase):
         response = self.client.get(reverse('location-list'), {'location_type': 'underworld'})
         self.assertEqual(len(response.data['data']), 1)
 
+    def test_ship_location_filters_return_the_two_seeded_ships(self):
+        for command in (
+            'seed_books',
+            'seed_gods',
+            'seed_titans',
+            'seed_characters',
+            'seed_monsters',
+        ):
+            call_command(command, stdout=StringIO())
+        call_command('seed_locations', stdout=StringIO())
+
+        for query_name in ('location_type', 'type'):
+            with self.subTest(query_name=query_name):
+                response = self.client.get(reverse('location-list'), {query_name: 'ship'})
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(
+                    {item['slug'] for item in response.data['data']},
+                    {'argo-ii', 'princess-andromeda'},
+                )
+
     def test_filter_by_is_hidden_from_mortals(self):
         make_location(name='New York', is_hidden_from_mortals=False)
         response = self.client.get(reverse('location-list'), {'is_hidden_from_mortals': 'true'})

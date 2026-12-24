@@ -65,8 +65,8 @@ class MonsterSeedCommandTests(TestCase):
         output = StringIO()
         call_command('seed_monsters', stdout=output)
 
-        self.assertEqual(Monster.objects.count(), 48)
-        self.assertEqual(Monster.objects.filter(wiki_url__isnull=False).count(), 47)
+        self.assertEqual(Monster.objects.count(), 49)
+        self.assertEqual(Monster.objects.filter(wiki_url__isnull=False).count(), 48)
         self.assertIsNone(Monster.objects.get(slug='ma-gasket').parent_entity)
         self.assertEqual(Monster.objects.get(slug='sump').parent_entity, 'Ma Gasket')
         self.assertEqual(Monster.objects.get(slug='torque').parent_entity, 'Ma Gasket')
@@ -91,7 +91,7 @@ class MonsterSeedCommandTests(TestCase):
 
         defeat_output = StringIO()
         call_command('seed_monster_defeats', stdout=defeat_output)
-        self.assertEqual(MonsterDefeat.objects.count(), 36)
+        self.assertEqual(MonsterDefeat.objects.count(), 40)
         self.assertNotIn("Unresolved Character 'odysseus'", defeat_output.getvalue())
         self.assertTrue(
             MonsterDefeat.objects.filter(
@@ -137,6 +137,17 @@ class MonsterSeedCommandTests(TestCase):
                 book__slug='the-son-of-neptune',
             ).exists()
         )
+        for monster_slug, character_slug in (
+            ('otis', 'jason-grace'),
+            ('ephialtes', 'percy-jackson'),
+        ):
+            defeat = MonsterDefeat.objects.get(
+                monster__slug=monster_slug,
+                defeated_by__slug=character_slug,
+                book__slug='the-mark-of-athena',
+            )
+            self.assertEqual(list(defeat.gods.values_list('slug', flat=True)), ['dionysus'])
+            self.assertIn(God.objects.get(slug='dionysus'), defeat.monster.defeated_by_gods.all())
 
         cerberus_heracles = MonsterDefeat.objects.get(
             monster__slug='cerberus', defeated_by__slug='heracles'
@@ -146,10 +157,10 @@ class MonsterSeedCommandTests(TestCase):
 
         defeat_rerun = StringIO()
         call_command('seed_monster_defeats', stdout=defeat_rerun)
-        self.assertEqual(MonsterDefeat.objects.count(), 36)
-        self.assertIn('36 existing', defeat_rerun.getvalue())
+        self.assertEqual(MonsterDefeat.objects.count(), 40)
+        self.assertIn('40 existing', defeat_rerun.getvalue())
 
         rerun = StringIO()
         call_command('seed_monsters', stdout=rerun)
-        self.assertEqual(Monster.objects.count(), 48)
-        self.assertIn('48 updated', rerun.getvalue())
+        self.assertEqual(Monster.objects.count(), 49)
+        self.assertIn('49 updated', rerun.getvalue())

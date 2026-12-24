@@ -857,6 +857,10 @@
       {
         "type": "character",
         "slug": "reyna-avila-ramirez-arellano"
+      },
+      {
+        "type": "character",
+        "slug": "gleeson-hedge"
       }
     ],
     "antagonists": [
@@ -895,6 +899,10 @@
       {
         "type": "creature",
         "slug": "eidolons"
+      },
+      {
+        "type": "character",
+        "slug": "narcissus"
       }
     ]
   },

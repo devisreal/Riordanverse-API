@@ -3057,5 +3057,103 @@
     "to_type": "character",
     "to_slug": "hazel-levesque",
     "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "character",
+    "from_slug": "aphros",
+    "to_type": "character",
+    "to_slug": "bythos",
+    "relationship_type": "sibling_of"
+  },
+  {
+    "from_type": "titan",
+    "from_slug": "kronos",
+    "to_type": "character",
+    "to_slug": "aphros",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "titan",
+    "from_slug": "kronos",
+    "to_type": "character",
+    "to_slug": "bythos",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "character",
+    "from_slug": "philyra",
+    "to_type": "character",
+    "to_slug": "aphros",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "character",
+    "from_slug": "philyra",
+    "to_type": "character",
+    "to_slug": "bythos",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "character",
+    "from_slug": "chiron",
+    "to_type": "character",
+    "to_slug": "aphros",
+    "relationship_type": "sibling_of"
+  },
+  {
+    "from_type": "character",
+    "from_slug": "chiron",
+    "to_type": "character",
+    "to_slug": "bythos",
+    "relationship_type": "sibling_of"
+  },
+  {
+    "from_type": "titan",
+    "from_slug": "oceanus",
+    "to_type": "god",
+    "to_slug": "tiberinus",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "titan",
+    "from_slug": "tethys",
+    "to_type": "god",
+    "to_slug": "tiberinus",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "titan",
+    "from_slug": "oceanus",
+    "to_type": "god",
+    "to_slug": "achelous",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "titan",
+    "from_slug": "tethys",
+    "to_type": "god",
+    "to_slug": "achelous",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "tiberinus",
+    "to_type": "god",
+    "to_slug": "rhea-silvia",
+    "relationship_type": "consort_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "phorcys",
+    "to_type": "monster",
+    "to_slug": "skolopendra",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "ceto",
+    "to_type": "monster",
+    "to_slug": "skolopendra",
+    "relationship_type": "parent_of"
   }
 ]

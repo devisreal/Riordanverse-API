@@ -317,7 +317,8 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-mark-of-athena"
     ],
     "weapon_slugs": [
       "aegis"
@@ -2094,6 +2095,93 @@
     "first_appearance_book_slug": "the-house-of-hades",
     "books_appeared_in_slugs": [
       "the-house-of-hades"
+    ],
+    "weapon_slugs": []
+  },
+  {
+    "name": "Tiberinus",
+    "expected_slug": "tiberinus",
+    "wiki_url": "https://riordan.fandom.com/wiki/Tiberinus",
+    "roman_name": "Tiberinus",
+    "mythology": "roman",
+    "tier": "river_god",
+    "affiliation": "neutral",
+    "status": "immortal",
+    "domains": [],
+    "symbols": [],
+    "sacred_animals": [],
+    "sacred_plants": [],
+    "sacred_items": [],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "exempt",
+    "greek_aspect_personality": null,
+    "roman_aspect_personality": null,
+    "roman_only": true,
+    "home": null,
+    "description": "The Roman god of the Tiber River, husband of Rhea Silvia, who drives Annabeth through Rome.",
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena"
+    ],
+    "weapon_slugs": []
+  },
+  {
+    "name": "Achelous",
+    "expected_slug": "achelous",
+    "wiki_url": "https://riordan.fandom.com/wiki/Achelous",
+    "roman_name": "Achelous",
+    "mythology": "greek",
+    "tier": "river_god",
+    "affiliation": "neutral",
+    "status": "immortal",
+    "domains": [],
+    "symbols": [],
+    "sacred_animals": [],
+    "sacred_plants": [],
+    "sacred_items": [],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "exempt",
+    "greek_aspect_personality": null,
+    "roman_aspect_personality": null,
+    "roman_only": false,
+    "home": null,
+    "description": "The Greek river god, son of Oceanus and Tethys, whose second horn Piper takes at Heracles’s request.",
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena"
+    ],
+    "weapon_slugs": []
+  },
+  {
+    "name": "Rhea Silvia",
+    "expected_slug": "rhea-silvia",
+    "wiki_url": "https://riordan.fandom.com/wiki/Rhea_Silvia",
+    "roman_name": "Rhea Silvia",
+    "mythology": "roman",
+    "tier": "river_god",
+    "affiliation": "neutral",
+    "status": "immortal",
+    "domains": [],
+    "symbols": [],
+    "sacred_animals": [],
+    "sacred_plants": [],
+    "sacred_items": [],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "oath_status": "not_applicable",
+    "greek_aspect_personality": null,
+    "roman_aspect_personality": null,
+    "roman_only": true,
+    "home": null,
+    "description": "A mortal legacy who became a goddess, wife of Tiberinus and mother of Romulus and Remus.",
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena"
     ],
     "weapon_slugs": []
   }

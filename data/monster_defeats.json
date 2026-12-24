@@ -263,5 +263,41 @@
     "book_slug": "the-son-of-neptune",
     "method": "Killed by Tyson during the Battle of New Rome.",
     "is_myth": false
+  },
+  {
+    "monster_slug": "skolopendra",
+    "defeated_by_slug": "leo-valdez",
+    "god_slugs": [],
+    "book_slug": "the-mark-of-athena",
+    "method": "Leo and Hazel destroy it with Greek fire.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "otis",
+    "defeated_by_slug": "jason-grace",
+    "god_slugs": [
+      "dionysus"
+    ],
+    "book_slug": "the-mark-of-athena",
+    "method": "Percy and Jason fight the twins in the Colosseum; after the Argo II fires on Ephialtes, Bacchus strikes the giants down.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "ephialtes",
+    "defeated_by_slug": "percy-jackson",
+    "god_slugs": [
+      "dionysus"
+    ],
+    "book_slug": "the-mark-of-athena",
+    "method": "Percy and Jason fight the twins in the Colosseum; after the Argo II fires on Ephialtes, Bacchus strikes the giants down.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "arachne",
+    "defeated_by_slug": "annabeth-chase",
+    "god_slugs": [],
+    "book_slug": "the-mark-of-athena",
+    "method": "Annabeth tricks her into weaving a trap for herself, and she falls into Tartarus.",
+    "is_myth": false
   }
 ]

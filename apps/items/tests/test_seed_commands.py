@@ -25,8 +25,8 @@ class WeaponSeedCommandTests(TestCase):
             call_command(command, stdout=output)
             outputs.append(output.getvalue())
 
-        self.assertEqual(Weapon.objects.count(), 67)
-        self.assertEqual(Weapon.objects.filter(wiki_url__isnull=False).count(), 50)
+        self.assertEqual(Weapon.objects.count(), 69)
+        self.assertEqual(Weapon.objects.filter(wiki_url__isnull=False).count(), 52)
         heras_cage = Weapon.objects.get(slug='heras-cage')
         self.assertIsNone(heras_cage.forged_by)
         self.assertIsNone(heras_cage.forged_by_notes)
@@ -83,5 +83,5 @@ class WeaponSeedCommandTests(TestCase):
 
         rerun = StringIO()
         call_command('seed_items', stdout=rerun)
-        self.assertEqual(Weapon.objects.count(), 67)
-        self.assertIn('67 updated', rerun.getvalue())
+        self.assertEqual(Weapon.objects.count(), 69)
+        self.assertIn('69 updated', rerun.getvalue())

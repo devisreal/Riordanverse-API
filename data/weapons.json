@@ -2310,5 +2310,69 @@
     "books_appeared_in_slugs": [
       "the-son-of-neptune"
     ]
+  },
+  {
+    "name": "Mark of Athena",
+    "expected_slug": "mark-of-athena",
+    "wiki_url": "https://riordan.fandom.com/wiki/Mark_of_Athena",
+    "weapon_type": "artifact",
+    "material": "silver",
+    "form": [
+      "coin"
+    ],
+    "abilities": [
+      "Guides Annabeth through subterranean Rome"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": false,
+    "owner_history": [
+      "annabeth-chase"
+    ],
+    "forged_by_notes": null,
+    "origin_story": null,
+    "description": "A silver drachma from Athena that guides Annabeth through Rome.",
+    "owner_primary_character_slug": "annabeth-chase",
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": "athena",
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena"
+    ]
+  },
+  {
+    "name": "Cornucopia",
+    "expected_slug": "cornucopia",
+    "wiki_url": "https://riordan.fandom.com/wiki/Cornucopia",
+    "weapon_type": "magical_item",
+    "material": "other",
+    "form": [
+      "horn",
+      "artifact"
+    ],
+    "abilities": [
+      "Produces food and water"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": false,
+    "owner_history": [
+      "achelous",
+      "piper-mclean"
+    ],
+    "forged_by_notes": null,
+    "origin_story": null,
+    "description": "The horn of Achelous, which Piper carries after taking it at the Pillars of Hercules.",
+    "owner_primary_character_slug": "piper-mclean",
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena"
+    ]
   }
 ]

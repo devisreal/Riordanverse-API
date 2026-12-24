@@ -24,8 +24,13 @@ class SeedLocationsCommandTests(TestCase):
         output = StringIO()
         call_command('seed_locations', stdout=output)
 
-        self.assertEqual(Location.objects.count(), 49, output.getvalue())
-        self.assertEqual(Location.objects.filter(wiki_url__isnull=False).count(), 38)
+        self.assertEqual(Location.objects.count(), 58, output.getvalue())
+        self.assertEqual(Location.objects.filter(wiki_url__isnull=False).count(), 47)
+        self.assertEqual(Location.objects.get(slug='argo-ii').location_type, 'ship')
+        self.assertEqual(
+            Location.objects.get(slug='princess-andromeda').location_type,
+            'ship',
+        )
         manhattan = Location.objects.get(slug='manhattan')
         self.assertEqual(manhattan.location_order, 10)
         self.assertEqual(manhattan.first_appearance_book.slug, 'the-lightning-thief')
@@ -76,8 +81,8 @@ class SeedLocationsCommandTests(TestCase):
 
         rerun = StringIO()
         call_command('seed_locations', stdout=rerun)
-        self.assertEqual(Location.objects.count(), 49)
-        self.assertIn('49 updated', rerun.getvalue())
+        self.assertEqual(Location.objects.count(), 58)
+        self.assertIn('58 updated', rerun.getvalue())
 
     def test_seed_uses_explicit_expected_slug(self):
         entry = {

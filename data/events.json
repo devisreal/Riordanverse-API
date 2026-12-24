@@ -1561,5 +1561,273 @@
       }
     ],
     "casualties": []
+  },
+  {
+    "name": "Bombardment of Camp Jupiter",
+    "expected_slug": "bombardment-of-camp-jupiter",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "Late June to early July",
+    "date_precision": "approximate",
+    "chronology_order": 390,
+    "book_slug": "the-mark-of-athena",
+    "location_slug": "camp-jupiter",
+    "significance": "Forces the Seven to flee aboard the Argo II and breaks the peace treaty.",
+    "description": "Leo is possessed by an eidolon and fires the Argo II’s ballistae at Camp Jupiter.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano"
+      },
+      {
+        "type": "character",
+        "slug": "octavian"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Skirmish at Kansas Sunflower Farm",
+    "expected_slug": "skirmish-at-kansas-sunflower-farm",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "Late June to early July",
+    "date_precision": "approximate",
+    "chronology_order": 400,
+    "book_slug": "the-mark-of-athena",
+    "location_slug": "kansas",
+    "significance": "Exposes the eidolon infestation among the demigods.",
+    "description": "Percy and Jason fight under eidolon control until Piper uses charmspeak to expel the spirits.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "god",
+        "slug": "dionysus"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Ambush by Chrysaor",
+    "expected_slug": "ambush-by-chrysaor",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "Late June to early July",
+    "date_precision": "approximate",
+    "chronology_order": 410,
+    "book_slug": "the-mark-of-athena",
+    "location_slug": "argo-ii",
+    "significance": "Saves the Seven from capture by Chrysaor’s pirate fleet.",
+    "description": "Piper tricks Chrysaor and his pirate crew, driving them off the Argo II.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "chrysaor"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Skirmish at the Georgia Aquarium",
+    "expected_slug": "skirmish-at-the-georgia-aquarium",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "Late June to early July",
+    "date_precision": "approximate",
+    "chronology_order": 420,
+    "book_slug": "the-mark-of-athena",
+    "location_slug": "georgia-aquarium",
+    "significance": "Reveals Nico’s captivity and Gaea’s plan for sacrifices in Rome.",
+    "description": "The demigods escape Phorcys and Ceto’s subterranean sea display and learn Nico is held in Rome.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "god",
+        "slug": "phorcys"
+      },
+      {
+        "type": "god",
+        "slug": "ceto"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Battle of Fort Sumter",
+    "expected_slug": "battle-of-fort-sumter",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "Late June to early July",
+    "date_precision": "approximate",
+    "chronology_order": 430,
+    "book_slug": "the-mark-of-athena",
+    "location_slug": "charleston",
+    "significance": "Provides the map directing Annabeth to the Athena Parthenos.",
+    "description": "Annabeth retrieves the Mark of Athena coin and map while fleeing monsters and Roman forces.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "octavian"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Trial at the Pillars of Hercules",
+    "expected_slug": "trial-at-the-pillars-of-hercules",
+    "wiki_url": null,
+    "event_type": "quest_event",
+    "in_universe_timeframe": "Late June to early July",
+    "date_precision": "approximate",
+    "chronology_order": 440,
+    "book_slug": "the-mark-of-athena",
+    "location_slug": "pillars-of-hercules",
+    "significance": "Grants safe passage through the Straits of Gibraltar.",
+    "description": "Piper takes Achelous’s second horn to satisfy Heracles and creates the Cornucopia.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "heracles"
+      },
+      {
+        "type": "god",
+        "slug": "achelous"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Fight in the Colosseum",
+    "expected_slug": "fight-in-the-colosseum",
+    "wiki_url": "https://riordan.fandom.com/wiki/Fight_in_the_Colosseum",
+    "event_type": "battle",
+    "in_universe_timeframe": "Late June to early July",
+    "date_precision": "approximate",
+    "chronology_order": 450,
+    "book_slug": "the-mark-of-athena",
+    "location_slug": "colosseum",
+    "significance": "Rescues Nico and fulfills part of the Mark of Athena prophecy.",
+    "description": "Jason, Percy, and Bacchus defeat Otis and Ephialtes, free Nico from the bronze jar, and escape.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "god",
+        "slug": "dionysus"
+      },
+      {
+        "type": "monster",
+        "slug": "ephialtes"
+      },
+      {
+        "type": "monster",
+        "slug": "otis"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "name": "Confrontation with Arachne",
+    "expected_slug": "confrontation-with-arachne",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "Late June to early July",
+    "date_precision": "approximate",
+    "chronology_order": 460,
+    "book_slug": "the-mark-of-athena",
+    "location_slug": "athena-parthenos-shrine",
+    "significance": "Recovers the Athena Parthenos and sends Percy and Annabeth into Tartarus.",
+    "description": "Annabeth tricks Arachne into weaving a trap; the Athena Parthenos is recovered as Arachne’s silk pulls Percy and Annabeth into Tartarus.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "monster",
+        "slug": "arachne"
+      }
+    ],
+    "casualties": []
   }
 ]
