@@ -67,6 +67,9 @@ class MonsterSeedCommandTests(TestCase):
 
         self.assertEqual(Monster.objects.count(), 48)
         self.assertEqual(Monster.objects.filter(wiki_url__isnull=False).count(), 47)
+        self.assertIsNone(Monster.objects.get(slug='ma-gasket').parent_entity)
+        self.assertEqual(Monster.objects.get(slug='sump').parent_entity, 'Ma Gasket')
+        self.assertEqual(Monster.objects.get(slug='torque').parent_entity, 'Ma Gasket')
         self.assertEqual(Monster.objects.get(slug='minotaur').name, 'The Minotaur')
         self.assertEqual(
             Monster.objects.get(slug='alecto').wiki_url,

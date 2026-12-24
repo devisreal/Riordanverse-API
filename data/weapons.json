@@ -2198,17 +2198,14 @@
     "transforms": false,
     "transform_trigger": null,
     "passes_through_mortals": false,
-    "owner_history": [
-      "gaea",
-      "porphyrion"
-    ],
-    "forged_by_notes": "Created by Gaea from thick earth roots and soil at the Wolf House.",
-    "origin_story": "Grown by Gaea to entrap Hera and siphon her immortal energy into Porphyrion.",
+    "owner_history": [],
+    "forged_by_notes": null,
+    "origin_story": "Khione lured Hera to the Wolf House, where she was imprisoned in the cage that drains her power to raise Porphyrion.",
     "description": "A massive earthen cage made of dense roots that slowly drains Hera’s divine power at the Wolf House.",
     "owner_primary_character_slug": null,
     "owner_primary_god_slug": null,
     "owner_primary_titan_slug": null,
-    "forged_by_god_slug": "gaea",
+    "forged_by_god_slug": null,
     "forged_by_character_slug": null,
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
@@ -2235,7 +2232,7 @@
     "owner_history": [
       "gleeson-hedge"
     ],
-    "forged_by_notes": "Carved wooden baseball bat / cudgel carried by Coach Hedge.",
+    "forged_by_notes": null,
     "origin_story": "Standard martial weapon carried by satyr protector Gleeson Hedge.",
     "description": "The heavy wooden club carried by Coach Hedge and used to bludgeon monsters during combat.",
     "owner_primary_character_slug": "gleeson-hedge",

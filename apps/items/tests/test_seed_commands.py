@@ -27,6 +27,12 @@ class WeaponSeedCommandTests(TestCase):
 
         self.assertEqual(Weapon.objects.count(), 65)
         self.assertEqual(Weapon.objects.filter(wiki_url__isnull=False).count(), 48)
+        heras_cage = Weapon.objects.get(slug='heras-cage')
+        self.assertIsNone(heras_cage.forged_by)
+        self.assertIsNone(heras_cage.forged_by_notes)
+        self.assertEqual(heras_cage.owner_history, [])
+        hedges_club = Weapon.objects.get(slug='hedges-club')
+        self.assertIsNone(hedges_club.forged_by_notes)
         self.assertEqual(
             Weapon.objects.get(slug='riptide').wiki_url,
             'https://riordan.fandom.com/wiki/Riptide',

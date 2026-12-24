@@ -39,6 +39,10 @@ class SeedCharactersCommandTests(TestCase):
         )
         self.assertEqual(Character.objects.count(), 125)
         self.assertEqual(Character.objects.filter(wiki_url__isnull=False).count(), 106)
+        midas = Character.objects.get(slug='midas')
+        self.assertEqual(midas.character_type, 'demigod')
+        self.assertEqual(midas.species, 'demigod')
+        self.assertTrue(midas.is_demigod)
         self.assertEqual(Character.objects.get(slug='phoebe-hunter').name, 'Phoebe')
         self.assertEqual(
             Character.objects.get(slug='mrs-oleary').wiki_url,

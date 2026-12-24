@@ -5248,8 +5248,8 @@
     "aliases": [
       "Midas"
     ],
-    "character_type": "mortal",
-    "species": "human",
+    "character_type": "demigod",
+    "species": "demigod",
     "gender": "male",
     "status": "deceased",
     "greek_or_roman": "greek",
@@ -5261,7 +5261,7 @@
     "can_see_through_mist": true,
     "has_adhd": false,
     "has_dyslexia": false,
-    "is_demigod": false,
+    "is_demigod": true,
     "is_big_three_child": false,
     "is_hunter_of_artemis": false,
     "is_oracle": false,

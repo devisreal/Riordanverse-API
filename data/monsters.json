@@ -1403,7 +1403,7 @@
     "reform_time": null,
     "reform_location": "Tartarus",
     "spoils_of_war": null,
-    "parent_entity": "Poseidon",
+    "parent_entity": null,
     "disguise_form": null,
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
@@ -1437,7 +1437,7 @@
     "reform_time": null,
     "reform_location": "Tartarus",
     "spoils_of_war": null,
-    "parent_entity": "Poseidon",
+    "parent_entity": "Ma Gasket",
     "disguise_form": null,
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
@@ -1468,7 +1468,7 @@
     "reform_time": null,
     "reform_location": "Tartarus",
     "spoils_of_war": null,
-    "parent_entity": "Poseidon",
+    "parent_entity": "Ma Gasket",
     "disguise_form": null,
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
