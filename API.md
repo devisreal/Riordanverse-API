@@ -986,7 +986,7 @@ Image ──────── typed image join ──────────�
 
 ### Location Type
 
-`camp`, `olympus`, `underworld`, `mortal_city`, `mythical_island`, `labyrinth`, `sea`, `mountain`, `forest`, `hotel_or_building`, `divine_realm`, `crossroads`
+`camp`, `olympus`, `underworld`, `mortal_city`, `mythical_island`, `labyrinth`, `sea`, `mountain`, `forest`, `hotel_or_building`, `divine_realm`, `crossroads`, `ship`
 
 ### Titan Alignment
 
@@ -1648,21 +1648,21 @@ Counts below are record counts in the current root-level `data/*.json` files, no
 | Seed file / model | Current records |
 | --- | ---: |
 | `books.json` / Books | 22 |
-| `characters.json` / Characters | 132 |
-| `gods.json` / Gods | 49 |
+| `characters.json` / Characters | 136 |
+| `gods.json` / Gods | 52 |
 | `titans.json` / Titans | 23 |
-| `monsters.json` / Monsters | 48 |
+| `monsters.json` / Monsters | 49 |
 | `creatures.json` / Creatures | 28 |
-| `weapons.json` / Weapons | 67 |
-| `locations.json` / Locations | 49 |
-| `quests.json` / Quests | 14 |
-| `prophecies.json` / Prophecies | 13 |
-| `events.json` / Events | 38 |
+| `weapons.json` / Weapons | 69 |
+| `locations.json` / Locations | 58 |
+| `quests.json` / Quests | 15 |
+| `prophecies.json` / Prophecies | 14 |
+| `events.json` / Events | 46 |
 | `cabins.json` / Cabins | 20 |
 | `factions.json` / Factions | 11 |
-| `family_relationships.json` / typed family edges | 437 |
+| `family_relationships.json` / typed family edges | 451 |
 | `book_character_relationships.json` / Book relationship records | 22 |
-| `monster_defeats.json` / defeat events | 36 |
+| `monster_defeats.json` / defeat events | 40 |
 | `powers.json` / Powers | 24 |
 | `images.json` / wiki Image references | 2,787 refs from 330 pages; 2,651 unique Image rows |
 
@@ -2995,7 +2995,7 @@ God, Titan, Character, Monster, and Creature detail responses each contain the r
 
 Each shallow entity reference is `{ "name", "type", "slug" }`; the four arrays are always present and empty groups are `[]`. The graph is stored in `DivineRelationship`, with explicit typed FKs for exactly one God, Titan, Character, Monster, or Creature on each side. The relationship kinds are `parent_of`, `sibling_of`, and `consort_of`; parent edges are directional, while sibling and consort edges are stored once and queried symmetrically. There is no raw relationship-row endpoint.
 
-The idempotent `seed_divine_relationships` command reads `data/family_relationships.json` after the entity seeds. Missing entity references warn and skip the affected relationship. The current file contains 437 rows.
+The idempotent `seed_divine_relationships` command reads `data/family_relationships.json` after the entity seeds. Missing entity references warn and skip the affected relationship. The current file contains 451 rows.
 
 #### Book-character and typed Book roles
 

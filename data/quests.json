@@ -611,5 +611,46 @@
       }
     ],
     "casualties": []
+  },
+  {
+    "title": "Quest for the Athena Parthenos",
+    "expected_slug": "quest-for-the-athena-parthenos",
+    "wiki_url": "https://riordan.fandom.com/wiki/Quest_for_the_Athena_Parthenos",
+    "book_slug": "the-mark-of-athena",
+    "prophecy_slug": "the-mark-of-athena-prophecy",
+    "led_by_slug": "annabeth-chase",
+    "objective": "Annabeth follows the Mark of Athena through Rome to recover the Athena Parthenos.",
+    "initiated_by": "athena",
+    "location_slugs": [
+      "camp-jupiter",
+      "argo-ii",
+      "great-salt-lake",
+      "kansas",
+      "georgia-aquarium",
+      "charleston",
+      "pillars-of-hercules",
+      "camp-fish-blood",
+      "colosseum",
+      "athena-parthenos-shrine"
+    ],
+    "monster_slugs": [
+      "ephialtes",
+      "otis",
+      "arachne"
+    ],
+    "item_slugs": [
+      "athena-parthenos",
+      "mark-of-athena",
+      "katoptris",
+      "riptide"
+    ],
+    "description": "Annabeth’s solo quest through Rome to recover the Athena Parthenos.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      }
+    ],
+    "casualties": []
   }
 ]

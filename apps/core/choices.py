@@ -263,6 +263,7 @@ LOCATION_TYPE_CHOICES = (
     ('hotel_or_building', 'Hotel or Building'),
     ('divine_realm', 'Divine Realm'),
     ('crossroads', 'Crossroads'),
+    ('ship', 'Ship'),
 )
 
 # ---------------------------------------------------------------------------

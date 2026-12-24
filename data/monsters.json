@@ -1511,5 +1511,21 @@
       "the-lost-hero"
     ],
     "description": "A rogue storm spirit (ventus) disguised as a Wilderness School student who ambushes Jason, Piper, and Leo on the Grand Canyon Skywalk."
+  },
+  {
+    "name": "Skolopendra",
+    "expected_slug": "skolopendra",
+    "wiki_url": "https://riordan.fandom.com/wiki/Skolopendra",
+    "aliases": [
+      "Shrimpzilla"
+    ],
+    "monster_type": "sea_monster",
+    "allegiance": "independent",
+    "parent_entity": "Phorcys and Keto",
+    "description": "A named child of Phorcys and Keto, part shrimp and part crayfish, as long as the Argo II.",
+    "first_appearance_book_slug": "the-mark-of-athena",
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena"
+    ]
   }
 ]
