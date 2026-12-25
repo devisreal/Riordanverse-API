@@ -91,7 +91,7 @@ class MonsterSeedCommandTests(TestCase):
 
         defeat_output = StringIO()
         call_command('seed_monster_defeats', stdout=defeat_output)
-        self.assertEqual(MonsterDefeat.objects.count(), 51)
+        self.assertEqual(MonsterDefeat.objects.count(), 49)
         self.assertNotIn("Unresolved Character 'odysseus'", defeat_output.getvalue())
         self.assertTrue(
             MonsterDefeat.objects.filter(
@@ -129,6 +129,10 @@ class MonsterSeedCommandTests(TestCase):
                 defeated_by__slug='hazel-levesque',
                 book__slug='the-son-of-neptune',
             ).exists()
+        )
+        self.assertNotIn(
+            'the-blood-of-olympus',
+            Monster.objects.get(slug='alcyoneus').books_appeared_in.values_list('slug', flat=True),
         )
         self.assertTrue(
             MonsterDefeat.objects.filter(
@@ -201,18 +205,25 @@ class MonsterSeedCommandTests(TestCase):
         )
         self.assertEqual(list(clytius_defeat.gods.values_list('slug', flat=True)), ['hecate'])
         self.assertIn(God.objects.get(slug='hecate'), clytius_defeat.monster.defeated_by_gods.all())
-        self.assertTrue(
+        self.assertFalse(
             MonsterDefeat.objects.filter(
                 monster__slug='kelli',
                 defeated_by__slug='percy-jackson',
                 book__slug='the-house-of-hades',
             ).exists()
         )
+        self.assertFalse(
+            MonsterDefeat.objects.filter(
+                monster__slug='skolopendra',
+                defeated_by__slug='leo-valdez',
+                book__slug='the-mark-of-athena',
+            ).exists()
+        )
 
         defeat_rerun = StringIO()
         call_command('seed_monster_defeats', stdout=defeat_rerun)
-        self.assertEqual(MonsterDefeat.objects.count(), 51)
-        self.assertIn('51 existing', defeat_rerun.getvalue())
+        self.assertEqual(MonsterDefeat.objects.count(), 49)
+        self.assertIn('49 existing', defeat_rerun.getvalue())
 
         rerun = StringIO()
         call_command('seed_monsters', stdout=rerun)

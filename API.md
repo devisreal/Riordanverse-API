@@ -1662,7 +1662,7 @@ Counts below are record counts in the current root-level `data/*.json` files, no
 | `factions.json` / Factions | 11 |
 | `family_relationships.json` / typed family edges | 468 |
 | `book_character_relationships.json` / Book relationship records | 22 |
-| `monster_defeats.json` / defeat events | 51 |
+| `monster_defeats.json` / defeat events | 49 |
 | `powers.json` / Powers | 24 |
 | `images.json` / wiki Image references | 2,787 refs from 330 pages; 2,651 unique Image rows |
 

@@ -1654,6 +1654,10 @@
       {
         "type": "character",
         "slug": "chrysaor"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
       }
     ],
     "casualties": []
@@ -1680,16 +1684,16 @@
         "slug": "frank-zhang"
       },
       {
-        "type": "character",
-        "slug": "annabeth-chase"
-      },
-      {
         "type": "god",
         "slug": "phorcys"
       },
       {
         "type": "god",
         "slug": "ceto"
+      },
+      {
+        "type": "character",
+        "slug": "gleeson-hedge"
       }
     ],
     "casualties": []
@@ -1722,6 +1726,10 @@
       {
         "type": "character",
         "slug": "octavian"
+      },
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano"
       }
     ],
     "casualties": []
@@ -2049,15 +2057,19 @@
       },
       {
         "type": "character",
-        "slug": "reyna-avila-ramirez-arellano"
-      },
-      {
-        "type": "character",
         "slug": "pasiphae"
       },
       {
         "type": "monster",
         "slug": "clytius"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
       }
     ],
     "casualties": []
