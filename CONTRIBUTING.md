@@ -264,7 +264,8 @@ uv run python manage.py seed_images
 ```
 
 `data/monster_defeats.json` entries may include optional `god_slugs`, a list of God
-slugs who take part in the defeat.
+slugs who take part in the defeat. Defeats absent from this file are deleted on
+seed, including defeats added only in Django Admin.
 
 Curated primary images are recorded per entity in
 `data/image_gallery_overrides.json` using `primary_file_title`. Running
