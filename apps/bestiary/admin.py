@@ -40,9 +40,9 @@ class MonsterAdmin(SoftDeleteAdminMixin, admin.ModelAdmin):
     )
     list_filter = ('monster_type', 'allegiance', 'can_reform')
     search_fields = ('name', 'description', 'physical_description', 'disguise_form')
-    filter_horizontal = ('defeated_by_gods', 'books_appeared_in')
+    filter_horizontal = ('books_appeared_in',)
     raw_id_fields = ('first_appearance_book',)
-    readonly_fields = ('created_at', 'updated_at')
+    readonly_fields = ('created_at', 'updated_at', 'defeated_by_gods')
     inlines = [MonsterDefeatInline, MonsterImageInline]
 
 

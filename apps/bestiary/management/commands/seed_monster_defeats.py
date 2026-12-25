@@ -1,8 +1,9 @@
-"""Seed MonsterDefeat events from ``data/monster_defeats.json``.
+"""Seed canonical MonsterDefeat events from ``data/monster_defeats.json``.
 
-Monsters, Characters, and Books should be seeded first. Missing required
-Monster or Character references warn and skip that event. Missing optional
-Book references warn and are stored as null.
+Defeats not present in the JSON are removed, including defeats added only
+through Django Admin. Monsters, Characters, and Books should be seeded first.
+Missing required Monster or Character references warn and skip that event.
+Missing optional Book references warn and are stored as null.
 """
 
 import json
@@ -51,6 +52,7 @@ class Command(BaseCommand):
         existing_count = 0
         skipped_count = 0
         error_count = 0
+        seeded_defeat_ids = set()
 
         for entry in entries:
             monster_slug = entry.get('monster_slug')
@@ -110,8 +112,7 @@ class Command(BaseCommand):
                     if god is not None:
                         gods.append(god)
                 defeat.gods.set(gods)
-                if gods:
-                    monster.defeated_by_gods.add(*gods)
+                seeded_defeat_ids.add(defeat.pk)
                 if created:
                     created_count += 1
                     self.stdout.write(self.style.SUCCESS(f'  Created: {event_label}'))
@@ -121,6 +122,22 @@ class Command(BaseCommand):
             except (DatabaseError, KeyError, TypeError, ValueError) as exc:
                 error_count += 1
                 self.stdout.write(self.style.ERROR(f'  Failed: {event_label} — {exc}'))
+
+        if skipped_count or error_count:
+            self.stdout.write(
+                self.style.WARNING(
+                    '[WARN] Stale monster defeats were not removed because entries were skipped or failed.'
+                )
+            )
+        else:
+            stale_defeats = MonsterDefeat.objects.exclude(pk__in=seeded_defeat_ids)
+            removed_count = stale_defeats.count()
+            stale_defeats.delete()
+            self.stdout.write(f'Removed {removed_count} stale monster defeats.')
+
+        for monster in Monster.objects.prefetch_related('defeats__gods'):
+            gods = {god for defeat in monster.defeats.all() for god in defeat.gods.all()}
+            monster.defeated_by_gods.set(gods)
 
         self.stdout.write('')
         self.stdout.write(

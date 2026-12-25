@@ -359,8 +359,9 @@ Create an optional admin account:
 uv run python manage.py createsuperuser --settings=config.settings.development
 ```
 
-Seed commands are idempotent but can update existing records. Confirm the target
-database before running them. Unlike a database backup, seeds do not restore
+Seed commands are idempotent but can update existing records. `seed_monster_defeats`
+deletes defeats absent from `data/monster_defeats.json`, so a defeat added only in
+Django Admin is lost on the next seed. Confirm the target database before running them. Unlike a database backup, seeds do not restore
 consumers or API keys. Curated image choices in `data/image_gallery_overrides.json`
 are restored by `seed_images`, which runs as part of `seed_all`.
 See [seed maintenance](CONTRIBUTING.md#seed-canonical-data) for individual commands.

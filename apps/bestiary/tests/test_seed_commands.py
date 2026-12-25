@@ -7,6 +7,7 @@ from unittest.mock import patch
 from django.core.management import call_command
 from django.test import TestCase
 
+from apps.bestiary.admin import MonsterAdmin
 from apps.bestiary.models import Monster, MonsterDefeat
 from apps.divinities.models import God
 
@@ -52,6 +53,111 @@ class MonsterSeedCommandTests(TestCase):
                 call_command('seed_monster_defeats', stdout=rerun)
                 self.assertEqual(MonsterDefeat.objects.count(), 2)
                 self.assertIn('2 existing', rerun.getvalue())
+
+    def _seed_defeat_dependencies(self):
+        for command in ('seed_books', 'seed_gods', 'seed_characters'):
+            call_command(command, stdout=StringIO())
+        call_command('seed_monsters', stdout=StringIO())
+
+    def _run_defeat_seed(self, directory, entries):
+        data_file = Path(directory) / 'monster_defeats.json'
+        data_file.write_text(json.dumps(entries), encoding='utf-8')
+        output = StringIO()
+        with patch('apps.bestiary.management.commands.seed_monster_defeats.DATA_FILE', data_file):
+            call_command('seed_monster_defeats', stdout=output)
+        return output.getvalue()
+
+    def test_seed_removes_stale_defeats_and_rebuilds_monster_gods(self):
+        self._seed_defeat_dependencies()
+        first_run = [
+            {
+                'monster_slug': 'medusa',
+                'defeated_by_slug': 'percy-jackson',
+                'method': 'Percy defeat',
+                'god_slugs': ['zeus'],
+            },
+            {
+                'monster_slug': 'medusa',
+                'defeated_by_slug': 'annabeth-chase',
+                'method': 'Annabeth defeat',
+                'god_slugs': ['hera'],
+            },
+        ]
+        with tempfile.TemporaryDirectory() as directory:
+            self._run_defeat_seed(directory, first_run)
+            self.assertEqual(MonsterDefeat.objects.count(), 2)
+
+            output = self._run_defeat_seed(directory, [first_run[1]])
+
+        self.assertEqual(MonsterDefeat.objects.count(), 1)
+        self.assertEqual(MonsterDefeat.objects.get().method, 'Annabeth defeat')
+        self.assertIn('Removed 1 stale monster defeats.', output)
+        medusa = Monster.objects.get(slug='medusa')
+        self.assertEqual(set(medusa.defeated_by_gods.values_list('slug', flat=True)), {'hera'})
+
+    def test_seed_method_change_updates_defeat_without_duplicate(self):
+        self._seed_defeat_dependencies()
+        entry = {
+            'monster_slug': 'medusa',
+            'defeated_by_slug': 'percy-jackson',
+            'method': 'Original method',
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            self._run_defeat_seed(directory, [entry])
+            entry['method'] = 'Updated method'
+            output = self._run_defeat_seed(directory, [entry])
+
+        self.assertEqual(MonsterDefeat.objects.count(), 1)
+        self.assertEqual(MonsterDefeat.objects.get().method, 'Updated method')
+        self.assertIn('Removed 1 stale monster defeats.', output)
+
+    def test_seed_keeps_existing_defeats_when_an_entry_is_skipped(self):
+        self._seed_defeat_dependencies()
+        good_entry = {
+            'monster_slug': 'medusa',
+            'defeated_by_slug': 'percy-jackson',
+            'method': 'Existing method',
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            self._run_defeat_seed(directory, [good_entry])
+            output = self._run_defeat_seed(
+                directory,
+                [
+                    {
+                        'monster_slug': 'medusa',
+                        'defeated_by_slug': 'percy-jackson',
+                        'method': 'Replacement method',
+                    },
+                    {
+                        'monster_slug': 'missing-monster',
+                        'defeated_by_slug': 'percy-jackson',
+                        'method': 'Skipped monster method',
+                    },
+                ],
+            )
+            character_output = self._run_defeat_seed(
+                directory,
+                [
+                    {
+                        'monster_slug': 'medusa',
+                        'defeated_by_slug': 'percy-jackson',
+                        'method': 'Replacement method',
+                    },
+                    {
+                        'monster_slug': 'medusa',
+                        'defeated_by_slug': 'missing-character',
+                        'method': 'Skipped character method',
+                    },
+                ],
+            )
+
+        self.assertEqual(MonsterDefeat.objects.count(), 2)
+        self.assertIn('were not removed because entries were skipped or failed', output)
+        self.assertIn('were not removed because entries were skipped or failed', character_output)
+
+    def test_monster_admin_shows_defeated_by_gods_as_read_only(self):
+        self.assertIn('defeated_by_gods', MonsterAdmin.readonly_fields)
+        self.assertNotIn('defeated_by_gods', MonsterAdmin.filter_horizontal)
 
     def test_seed_resolves_relations_and_is_idempotent(self):
         for command in (
