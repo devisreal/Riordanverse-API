@@ -42,7 +42,7 @@ class SeedEventsCommandTests(TestCase):
         self.assertEqual(EventCasualty.objects.count(), 24)
         self.assertEqual(
             sum(event.participant_characters.count() for event in Event.objects.all()),
-            251,
+            254,
         )
         self.assertFalse(any('*' in (event.description or '') for event in Event.objects.all()))
         output = outputs[-1]
@@ -64,6 +64,26 @@ class SeedEventsCommandTests(TestCase):
         self.assertEqual(times_square.book.slug, 'percy-jackson-and-the-singer-of-apollo')
         self.assertIn('celedon', times_square.participant_characters.values_list('slug', flat=True))
         self.assertFalse(times_square.participant_monsters.filter(slug='celedon').exists())
+
+        aquarium = Event.objects.get(slug='skirmish-at-the-georgia-aquarium')
+        aquarium_participants = set(aquarium.participant_characters.values_list('slug', flat=True))
+        self.assertNotIn('annabeth-chase', aquarium_participants)
+        self.assertIn('gleeson-hedge', aquarium_participants)
+        chrysaor = Event.objects.get(slug='ambush-by-chrysaor')
+        self.assertIn(
+            'annabeth-chase', chrysaor.participant_characters.values_list('slug', flat=True)
+        )
+        fort_sumter = Event.objects.get(slug='battle-of-fort-sumter')
+        self.assertIn(
+            'reyna-avila-ramirez-arellano',
+            fort_sumter.participant_characters.values_list('slug', flat=True),
+        )
+        house_of_hades = Event.objects.get(slug='battle-of-the-house-of-hades')
+        house_participants = set(
+            house_of_hades.participant_characters.values_list('slug', flat=True)
+        )
+        self.assertNotIn('reyna-avila-ramirez-arellano', house_participants)
+        self.assertTrue({'percy-jackson', 'annabeth-chase'} <= house_participants)
 
         ithaca_skirmish = Event.objects.get(slug='skirmish-at-ithaca')
         self.assertEqual(ithaca_skirmish.location.slug, 'odysseus-palace')

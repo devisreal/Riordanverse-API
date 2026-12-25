@@ -1617,7 +1617,6 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-lost-hero",
       "the-blood-of-olympus"
     ],
     "mortal_parent_name": "Mrs. Stoll"
@@ -2113,8 +2112,7 @@
     "books_appeared_in_slugs": [
       "the-lightning-thief",
       "the-battle-of-the-labyrinth",
-      "the-last-olympian",
-      "the-blood-of-olympus"
+      "the-last-olympian"
     ],
     "mortal_parent_name": "Mrs. Pollux"
   },
@@ -3646,8 +3644,7 @@
     "is_demigod": false,
     "description": "A friendly hellhound who becomes a companion of Percy Jackson and Camp Half-Blood.",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune",
-      "the-blood-of-olympus"
+      "the-son-of-neptune"
     ]
   },
   {

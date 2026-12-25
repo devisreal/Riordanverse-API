@@ -193,7 +193,7 @@
     "defeated_by_slug": "leo-valdez",
     "god_slugs": [],
     "book_slug": "the-lost-hero",
-    "method": "Leo Valdez operates automated monorail machinery and heavy crane equipment to drop engine blocks on Ma Gasket.",
+    "method": "Leo's fire heats a weak link in the chain holding an engine block above her; the chain snaps and the block crushes her.",
     "is_myth": false
   },
   {
@@ -201,7 +201,7 @@
     "defeated_by_slug": "leo-valdez",
     "god_slugs": [],
     "book_slug": "the-lost-hero",
-    "method": "Leo tricks Sump into a mechanical trap and crushes him with heavy assembly line machinery.",
+    "method": "Leo's remote-controlled robotic arms smash him into the factory floor.",
     "is_myth": false
   },
   {
@@ -209,7 +209,7 @@
     "defeated_by_slug": "leo-valdez",
     "god_slugs": [],
     "book_slug": "the-lost-hero",
-    "method": "Leo manipulates autoplant equipment to smash Torque with industrial machinery.",
+    "method": "A robotic arm that Leo rigged to a remote hurls him into a ceiling girder.",
     "is_myth": false
   },
   {
@@ -219,7 +219,7 @@
       "zeus"
     ],
     "book_slug": "the-lost-hero",
-    "method": "Jason Grace prays to Jupiter, driving his weapon into Enceladus while a massive lightning bolt splits the earth and drops the giant into Tartarus.",
+    "method": "Jason prays to his father; Zeus's lightning strikes through Jason into Enceladus and splits Mount Diablo, and the giant falls into the chasm.",
     "is_myth": false
   },
   {
@@ -265,14 +265,6 @@
     "is_myth": false
   },
   {
-    "monster_slug": "skolopendra",
-    "defeated_by_slug": "leo-valdez",
-    "god_slugs": [],
-    "book_slug": "the-mark-of-athena",
-    "method": "Leo and Hazel destroy it with Greek fire.",
-    "is_myth": false
-  },
-  {
     "monster_slug": "otis",
     "defeated_by_slug": "jason-grace",
     "god_slugs": [
@@ -298,14 +290,6 @@
     "god_slugs": [],
     "book_slug": "the-mark-of-athena",
     "method": "Annabeth tricks her into weaving a trap for herself, and she falls into Tartarus.",
-    "is_myth": false
-  },
-  {
-    "monster_slug": "kelli",
-    "defeated_by_slug": "percy-jackson",
-    "god_slugs": [],
-    "book_slug": "the-house-of-hades",
-    "method": "Percy and Annabeth, with Bob's help, defeat her and the other empousai in Tartarus.",
     "is_myth": false
   },
   {

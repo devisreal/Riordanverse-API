@@ -204,6 +204,7 @@ class DivinitySeedCommandTests(TestCase):
             Weapon.objects.get(slug='katoptris').owner_primary_character.slug, 'piper-mclean'
         )
         blood = Book.objects.get(slug='the-blood-of-olympus')
+        self.assertFalse(blood.antagonist_records.filter(monster__slug='alcyoneus').exists())
         self.assertTrue(blood.antagonist_records.filter(monster__slug='orion').exists())
         self.assertTrue(blood.antagonist_records.filter(character__slug='bryce-lawrence').exists())
         alabaster = Character.objects.get(slug='alabaster-torrington')

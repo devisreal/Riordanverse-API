@@ -255,6 +255,7 @@ class SeedBookRelationshipsCommandTests(TestCase):
             bronze_dragon['antagonists'],
         )
         blood_of_olympus = by_book['the-blood-of-olympus']
+        self.assertNotIn({'type': 'monster', 'slug': 'alcyoneus'}, blood_of_olympus['antagonists'])
         self.assertIn(
             {'type': 'character', 'slug': 'gleeson-hedge'},
             blood_of_olympus['main_characters'],
