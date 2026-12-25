@@ -1643,7 +1643,7 @@
       "the-house-of-hades"
     ],
     "earlier_mention_book_slug": null,
-    "description": "The Italian city where the Kerkopes rob the *Argo II*, taking Archimedes' sphere and Piper's dagger Katoptris, until Leo defeats them and sends them to New York to slow the Romans.",
+    "description": "The Italian city where the Kerkopes rob the Argo II, taking Archimedes’ sphere and Piper’s dagger Katoptris, until Leo defeats them and sends them to New York to slow the Romans.",
     "location_order": 379
   },
   {
@@ -1695,5 +1695,320 @@
     "earlier_mention_book_slug": null,
     "description": "The coastal Croatian city containing the ancient ruins of Diocletian's Palace where Jason and Nico confront Cupid to retrieve Diocletian's Scepter.",
     "location_order": 381
+  },
+  {
+    "name": "Ithaca",
+    "expected_slug": "ithaca",
+    "wiki_url": "https://riordan.fandom.com/wiki/Ithaca",
+    "location_type": "mortal_city",
+    "real_world_location": "Ithaca, Greece",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Skirmish at Ithaca"
+    ],
+    "description": "Odysseus' Palace, where Penelope's suitors gather.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "location_order": 382,
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_locator": null,
+    "earlier_mention_book_slug": null
+  },
+  {
+    "name": "Pompeii",
+    "expected_slug": "pompeii",
+    "wiki_url": "https://riordan.fandom.com/wiki/Pompeii",
+    "location_type": "mortal_city",
+    "real_world_location": "Italy",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [],
+    "description": "Reyna, Nico, and Hedge land in Pompeii, where Gaea possesses Hedge and Nico uses Diocletian’s Scepter against the ghosts.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "location_order": 383,
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_locator": null,
+    "earlier_mention_book_slug": null
+  },
+  {
+    "name": "Olympia",
+    "expected_slug": "olympia",
+    "wiki_url": "https://riordan.fandom.com/wiki/Olympia",
+    "location_type": "mortal_city",
+    "real_world_location": "Elis, Peloponnese, Greece",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Capture of Nike at Olympia"
+    ],
+    "description": "Percy, Leo, Hazel, and Frank capture Nike at Olympia.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "location_order": 384,
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_locator": null,
+    "earlier_mention_book_slug": null
+  },
+  {
+    "name": "Sparta",
+    "expected_slug": "sparta",
+    "wiki_url": "https://riordan.fandom.com/wiki/Sparta",
+    "location_type": "mortal_city",
+    "real_world_location": "Laconia, Greece",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Battle of Sparta"
+    ],
+    "description": "Piper and Annabeth fight Mimas in the Temple of Fear and free the makhai.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "location_order": 385,
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_locator": null,
+    "earlier_mention_book_slug": null
+  },
+  {
+    "name": "Évora",
+    "expected_slug": "evora",
+    "wiki_url": "https://riordan.fandom.com/wiki/%C3%89vora",
+    "location_type": "mortal_city",
+    "real_world_location": "Alentejo, Portugal",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [],
+    "description": "Nico, Reyna and Hedge camp in a public square in Évora. Nico dreams of meeting Hades in the city's Chapel of Bones, and Lycaon's wolves attack their camp.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "location_order": 386,
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_locator": null,
+    "earlier_mention_book_slug": null
+  },
+  {
+    "name": "San Juan",
+    "expected_slug": "san-juan",
+    "wiki_url": "https://riordan.fandom.com/wiki/San_Juan",
+    "location_type": "mortal_city",
+    "real_world_location": "San Juan, Puerto Rico",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Battle of Old San Juan"
+    ],
+    "description": "The Amazons' base where the Hunters use Reyna as bait for Orion.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "location_order": 387,
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_locator": null,
+    "earlier_mention_book_slug": null
+  },
+  {
+    "name": "Buford",
+    "expected_slug": "buford-south-carolina",
+    "wiki_url": "https://riordan.fandom.com/wiki/Buford_(town)",
+    "location_type": "mortal_city",
+    "real_world_location": "Lancaster County, South Carolina",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [],
+    "description": "Bryce Lawrence attacks in Buford, where Nico turns him into a ghost.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "location_order": 388,
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_locator": null,
+    "earlier_mention_book_slug": null
+  },
+  {
+    "name": "Delos",
+    "expected_slug": "delos",
+    "wiki_url": "https://riordan.fandom.com/wiki/Delos",
+    "location_type": "mythical_island",
+    "real_world_location": "Cyclades, Greece",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": true,
+    "coordinates_approx": null,
+    "notable_events": [],
+    "description": "Home of Apollo and Artemis, where Leo, Frank, and Hazel get the last ingredient.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "location_order": 389,
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_locator": null,
+    "earlier_mention_book_slug": null
+  },
+  {
+    "name": "Epidaurus",
+    "expected_slug": "epidaurus",
+    "wiki_url": null,
+    "location_type": "mortal_city",
+    "real_world_location": "Epidaurus, Greece",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Acquisition of the Physician's Cure"
+    ],
+    "controlled_by_god_slug": "asclepius",
+    "description": "Asclepius makes the Physician’s Cure for Leo, Piper, and Jason.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "location_order": 390,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_locator": null,
+    "earlier_mention_book_slug": null
+  },
+  {
+    "name": "Acropolis of Athens",
+    "expected_slug": "acropolis-of-athens",
+    "wiki_url": "https://riordan.fandom.com/wiki/Acropolis_of_Athens",
+    "location_type": "mountain",
+    "real_world_location": "Athens, Greece",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Battle of the Acropolis"
+    ],
+    "description": "Site of the Battle of the Acropolis.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "location_order": 391,
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_locator": null,
+    "earlier_mention_book_slug": null
+  },
+  {
+    "name": "Odysseus' Palace",
+    "expected_slug": "odysseus-palace",
+    "wiki_url": "https://riordan.fandom.com/wiki/Odysseus%27_Palace",
+    "location_type": "hotel_or_building",
+    "real_world_location": "Ithaca, Greece",
+    "mythological_significance": "Odysseus' home when he ruled Ithaca.",
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Skirmish at Ithaca"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "first_appearance_locator": null,
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "Where Gaea gathers Penelope's dead suitors. Jason, Piper and Annabeth sneak in disguised, and a fight breaks out in which Jason is wounded.",
+    "location_order": 392
+  },
+  {
+    "name": "Temple of Fear",
+    "expected_slug": "temple-of-fear",
+    "wiki_url": "https://riordan.fandom.com/wiki/Temple_of_Fear",
+    "location_type": "hotel_or_building",
+    "real_world_location": "Sparta, Greece",
+    "mythological_significance": "An ancient Spartan temple to Ares, Phobos and Deimos, where Spartans faced their fears before battle.",
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Battle of Sparta"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "first_appearance_locator": null,
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "Where Piper and Annabeth fight Mimas. Piper frees the makhai from a statue of Ares, and the stone face of Phobos falls on Mimas.",
+    "location_order": 393
+  },
+  {
+    "name": "Chapel of Bones",
+    "expected_slug": "chapel-of-bones",
+    "wiki_url": null,
+    "location_type": "hotel_or_building",
+    "real_world_location": "Évora, Portugal",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "first_appearance_locator": null,
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "A chapel built from the remains of five thousand monks, where Nico meets Hades in a dream.",
+    "location_order": 394
   }
 ]

@@ -254,6 +254,19 @@ class SeedBookRelationshipsCommandTests(TestCase):
             {'type': 'creature', 'slug': 'myrmekes'},
             bronze_dragon['antagonists'],
         )
+        blood_of_olympus = by_book['the-blood-of-olympus']
+        self.assertIn(
+            {'type': 'character', 'slug': 'gleeson-hedge'},
+            blood_of_olympus['main_characters'],
+        )
+        self.assertTrue(
+            {
+                ('monster', 'kekrops'),
+                ('monster', 'hippolytos'),
+            }.issubset(
+                {(entry['type'], entry['slug']) for entry in blood_of_olympus['antagonists']}
+            )
+        )
         stolen_chariot = by_book['percy-jackson-and-the-stolen-chariot']
         self.assertEqual(
             stolen_chariot['main_characters'],

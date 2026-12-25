@@ -1648,21 +1648,21 @@ Counts below are record counts in the current root-level `data/*.json` files, no
 | Seed file / model | Current records |
 | --- | ---: |
 | `books.json` / Books | 22 |
-| `characters.json` / Characters | 139 |
-| `gods.json` / Gods | 57 |
+| `characters.json` / Characters | 146 |
+| `gods.json` / Gods | 59 |
 | `titans.json` / Titans | 23 |
-| `monsters.json` / Monsters | 50 |
-| `creatures.json` / Creatures | 30 |
-| `weapons.json` / Weapons | 71 |
-| `locations.json` / Locations | 66 |
-| `quests.json` / Quests | 16 |
+| `monsters.json` / Monsters | 52 |
+| `creatures.json` / Creatures | 35 |
+| `weapons.json` / Weapons | 72 |
+| `locations.json` / Locations | 79 |
+| `quests.json` / Quests | 18 |
 | `prophecies.json` / Prophecies | 14 |
-| `events.json` / Events | 54 |
+| `events.json` / Events | 63 |
 | `cabins.json` / Cabins | 20 |
 | `factions.json` / Factions | 11 |
-| `family_relationships.json` / typed family edges | 458 |
+| `family_relationships.json` / typed family edges | 468 |
 | `book_character_relationships.json` / Book relationship records | 22 |
-| `monster_defeats.json` / defeat events | 42 |
+| `monster_defeats.json` / defeat events | 51 |
 | `powers.json` / Powers | 24 |
 | `images.json` / wiki Image references | 2,787 refs from 330 pages; 2,651 unique Image rows |
 
@@ -2995,7 +2995,7 @@ God, Titan, Character, Monster, and Creature detail responses each contain the r
 
 Each shallow entity reference is `{ "name", "type", "slug" }`; the four arrays are always present and empty groups are `[]`. The graph is stored in `DivineRelationship`, with explicit typed FKs for exactly one God, Titan, Character, Monster, or Creature on each side. The relationship kinds are `parent_of`, `sibling_of`, and `consort_of`; parent edges are directional, while sibling and consort edges are stored once and queried symmetrically. There is no raw relationship-row endpoint.
 
-The idempotent `seed_divine_relationships` command reads `data/family_relationships.json` after the entity seeds. Missing entity references warn and skip the affected relationship. The current file contains 458 rows.
+The idempotent `seed_divine_relationships` command reads `data/family_relationships.json` after the entity seeds. Missing entity references warn and skip the affected relationship. The current file contains 468 rows.
 
 #### Book-character and typed Book roles
 

@@ -550,5 +550,75 @@
     "books_appeared_in_slugs": [
       "the-house-of-hades"
     ]
+  },
+  {
+    "name": "Maniae",
+    "expected_slug": "maniae",
+    "wiki_url": "https://riordan.fandom.com/wiki/Mania",
+    "description": "Spirits of madness; some are souls of the dead driven mad, and Beryl Grace is one.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "origin": null,
+    "habitat": null,
+    "abilities": [],
+    "weaknesses": []
+  },
+  {
+    "name": "Penelope's Suitors",
+    "expected_slug": "penelopes-suitors",
+    "wiki_url": "https://riordan.fandom.com/wiki/Penelope%27s_Suitors",
+    "description": "The dead suitors of Penelope, gathered by Gaea at Odysseus' Palace.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "origin": null,
+    "habitat": null,
+    "abilities": [],
+    "weaknesses": []
+  },
+  {
+    "name": "Gemini",
+    "expected_slug": "gemini",
+    "wiki_url": "https://riordan.fandom.com/wiki/Geminus",
+    "description": "The snake-tailed first Athenians under Kekrops, who fight for Gaea at the Acropolis and are destroyed by Hazel and Frank.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "origin": null,
+    "habitat": null,
+    "abilities": [],
+    "weaknesses": []
+  },
+  {
+    "name": "Nikai",
+    "expected_slug": "nikai",
+    "wiki_url": "https://riordan.fandom.com/wiki/Nikai",
+    "description": "Nike's minions, whom Percy, Frank, Hazel, and Leo fight in her arena at Olympia.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "origin": null,
+    "habitat": null,
+    "abilities": [],
+    "weaknesses": []
+  },
+  {
+    "name": "Makhai",
+    "expected_slug": "makhai",
+    "wiki_url": "https://riordan.fandom.com/wiki/Makhai",
+    "description": "Battle spirits chained in a statue of Ares in Sparta; Piper frees them, and they become an ingredient of the Physician’s Cure.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "origin": null,
+    "habitat": null,
+    "abilities": [],
+    "weaknesses": []
   }
 ]

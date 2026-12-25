@@ -33,17 +33,18 @@ class SeedEventsCommandTests(TestCase):
     def test_seed_events_resolves_references_and_is_idempotent(self):
         outputs = self.seed_all()
 
-        self.assertEqual(Event.objects.count(), 54)
-        self.assertEqual(Event.objects.filter(wiki_url__isnull=False).count(), 25)
+        self.assertEqual(Event.objects.count(), 63)
+        self.assertEqual(Event.objects.filter(wiki_url__isnull=False).count(), 29)
         self.assertEqual(
             Event.objects.get(slug='battle-of-the-st-louis-arch').wiki_url,
             'https://riordan.fandom.com/wiki/The_Last_Olympian#The_River_Styx',
         )
-        self.assertEqual(EventCasualty.objects.count(), 15)
+        self.assertEqual(EventCasualty.objects.count(), 24)
         self.assertEqual(
             sum(event.participant_characters.count() for event in Event.objects.all()),
-            198,
+            251,
         )
+        self.assertFalse(any('*' in (event.description or '') for event in Event.objects.all()))
         output = outputs[-1]
         self.assertNotIn('[WARN]', output)
         self.assertNotIn("Unresolved location 'land-without-rain'", output)
@@ -64,6 +65,32 @@ class SeedEventsCommandTests(TestCase):
         self.assertIn('celedon', times_square.participant_characters.values_list('slug', flat=True))
         self.assertFalse(times_square.participant_monsters.filter(slug='celedon').exists())
 
+        ithaca_skirmish = Event.objects.get(slug='skirmish-at-ithaca')
+        self.assertEqual(ithaca_skirmish.location.slug, 'odysseus-palace')
+        sparta = Event.objects.get(slug='battle-of-sparta')
+        self.assertEqual(sparta.location.slug, 'temple-of-fear')
+        sparta_participants = set(sparta.participant_characters.values_list('slug', flat=True))
+        self.assertIn('annabeth-chase', sparta_participants)
+        self.assertNotIn('leo-valdez', sparta_participants)
+        cure = Event.objects.get(slug='acquisition-of-the-physicians-cure')
+        cure_participants = set(cure.participant_characters.values_list('slug', flat=True))
+        self.assertIn('jason-grace', cure_participants)
+        self.assertNotIn('frank-zhang', cure_participants)
+        buford = Event.objects.get(slug='confrontation-at-buford')
+        self.assertEqual(buford.location.slug, 'buford-south-carolina')
+        self.assertTrue(
+            buford.casualty_records.filter(casualty_character__slug='bryce-lawrence').exists()
+        )
+        acropolis = Event.objects.get(slug='battle-of-the-acropolis')
+        self.assertFalse(
+            acropolis.participant_monsters.filter(slug__in=('alcyoneus', 'hippolytos')).exists()
+        )
+        self.assertFalse(
+            acropolis.casualty_records.filter(
+                casualty_monster__slug__in=('alcyoneus', 'hippolytos')
+            ).exists()
+        )
+
         sacrifice_event = Event.objects.get(slug='destruction-of-the-talos-automaton')
         self.assertEqual(sacrifice_event.location.slug, 'land-without-rain')
         beckendorfs_sacrifice = Event.objects.get(slug='beckendorfs-sacrifice')
@@ -73,9 +100,9 @@ class SeedEventsCommandTests(TestCase):
 
         rerun = StringIO()
         call_command('seed_events', stdout=rerun)
-        self.assertEqual(Event.objects.count(), 54)
-        self.assertEqual(EventCasualty.objects.count(), 15)
-        self.assertIn('54 updated', rerun.getvalue())
+        self.assertEqual(Event.objects.count(), 63)
+        self.assertEqual(EventCasualty.objects.count(), 24)
+        self.assertIn('63 updated', rerun.getvalue())
 
     def test_null_wiki_url_does_not_clear_existing_event_url(self):
         event = make_event(

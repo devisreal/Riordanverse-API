@@ -737,5 +737,110 @@
         "slug": "damasen"
       }
     ]
+  },
+  {
+    "title": "Quest to Return the Athena Parthenos",
+    "expected_slug": "quest-to-return-the-athena-parthenos",
+    "wiki_url": "https://riordan.fandom.com/wiki/Quest_to_Return_the_Athena_Parthenos",
+    "book_slug": "the-blood-of-olympus",
+    "prophecy_slug": null,
+    "led_by_slug": null,
+    "objective": "Return the Athena Parthenos to Camp Half-Blood and stop a civil war.",
+    "initiated_by": null,
+    "location_slugs": [
+      "pompeii",
+      "evora",
+      "san-juan",
+      "buford-south-carolina",
+      "camp-half-blood"
+    ],
+    "monster_slugs": [
+      "orion",
+      "lycaon"
+    ],
+    "item_slugs": [
+      "athena-parthenos",
+      "diocletians-scepter"
+    ],
+    "description": "Nico, Reyna, and Gleeson Hedge return the Athena Parthenos to Camp Half-Blood to prevent a civil war.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano"
+      },
+      {
+        "type": "character",
+        "slug": "gleeson-hedge"
+      },
+      {
+        "type": "character",
+        "slug": "blackjack"
+      },
+      {
+        "type": "character",
+        "slug": "guido"
+      }
+    ],
+    "casualties": []
+  },
+  {
+    "title": "Quest for the Physician's Cure",
+    "expected_slug": "quest-for-the-physicians-cure",
+    "wiki_url": "https://riordan.fandom.com/wiki/Quest_for_the_Physician%27s_Cure",
+    "book_slug": "the-blood-of-olympus",
+    "prophecy_slug": null,
+    "led_by_slug": null,
+    "objective": "Make the Physician’s Cure, to bring back whichever of the Seven dies stopping Gaea.",
+    "initiated_by": "nike",
+    "location_slugs": [
+      "argo-ii",
+      "olympia",
+      "sparta",
+      "delos",
+      "epidaurus"
+    ],
+    "monster_slugs": [
+      "mimas"
+    ],
+    "item_slugs": [
+      "physicians-cure",
+      "cornucopia"
+    ],
+    "description": "The Seven seek the ingredients and make the Physician’s Cure so a fallen member can be brought back after stopping Gaea.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      }
+    ],
+    "casualties": []
   }
 ]

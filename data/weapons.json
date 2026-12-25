@@ -2372,7 +2372,8 @@
     "forged_by_character_slug": null,
     "first_appearance_book_slug": "the-mark-of-athena",
     "books_appeared_in_slugs": [
-      "the-mark-of-athena"
+      "the-mark-of-athena",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -2437,6 +2438,39 @@
     "books_appeared_in_slugs": [
       "the-demigod-files",
       "the-house-of-hades"
+    ]
+  },
+  {
+    "name": "Reyna's Cloak",
+    "expected_slug": "reynas-cloak",
+    "wiki_url": null,
+    "true_name": null,
+    "weapon_type": "magical_item",
+    "material": "enchanted",
+    "form": [
+      "cloak"
+    ],
+    "abilities": [
+      "shields its wearer from an explosion",
+      "burns Orion as she strangles him"
+    ],
+    "transforms": false,
+    "transform_trigger": null,
+    "passes_through_mortals": false,
+    "owner_history": [
+      "reyna-avila-ramirez-arellano"
+    ],
+    "forged_by_notes": null,
+    "origin_story": "The purple cloak Reyna had worn for years, which the Athena Parthenos makes her aegis, a piece of Athena's own mantle, when Orion's arrow explodes beside her.",
+    "description": "Reyna's purple cloak, made an aegis by the Athena Parthenos. It saves her from Orion's explosive arrow, and she strangles him with it.",
+    "owner_primary_character_slug": "reyna-avila-ramirez-arellano",
+    "owner_primary_god_slug": null,
+    "owner_primary_titan_slug": null,
+    "forged_by_god_slug": null,
+    "forged_by_character_slug": null,
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
     ]
   }
 ]

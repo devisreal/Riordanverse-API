@@ -37,8 +37,8 @@ class SeedCharactersCommandTests(TestCase):
             phaethon.special_states,
             ["Struck down by Zeus's lightning bolt to stop the sun chariot from burning the Earth"],
         )
-        self.assertEqual(Character.objects.count(), 139)
-        self.assertEqual(Character.objects.filter(wiki_url__isnull=False).count(), 120)
+        self.assertEqual(Character.objects.count(), 146)
+        self.assertEqual(Character.objects.filter(wiki_url__isnull=False).count(), 127)
         leila = Character.objects.get(slug='leila')
         self.assertEqual(leila.first_appearance_book.slug, 'the-house-of-hades')
         midas = Character.objects.get(slug='midas')
@@ -46,6 +46,21 @@ class SeedCharactersCommandTests(TestCase):
         self.assertEqual(midas.species, 'demigod')
         self.assertTrue(midas.is_demigod)
         self.assertEqual(Character.objects.get(slug='phoebe-hunter').name, 'Phoebe')
+        self.assertEqual(Character.objects.get(slug='phoebe-hunter').status, 'deceased')
+        jacob = Character.objects.get(slug='jacob')
+        self.assertEqual(jacob.first_appearance_book.slug, 'the-son-of-neptune')
+        self.assertEqual(jacob.books_appeared_in.count(), 2)
+        michael_varus = Character.objects.get(slug='michael-varus')
+        self.assertEqual(
+            michael_varus.description,
+            "A former Camp Jupiter praetor from the Fifth Cohort and son of Janus, who died in the 1980s after losing the legion's eagle in Alaska. Gaea brings his ghost to Odysseus' Palace, where he stabs Jason with an Imperial Gold gladius before Piper cuts him down.",
+        )
+        seymour = Character.objects.get(slug='seymour')
+        self.assertEqual(seymour.character_type, 'creature')
+        self.assertFalse(seymour.is_demigod)
+        self.assertIn(
+            'the-mark-of-athena', seymour.books_appeared_in.values_list('slug', flat=True)
+        )
         self.assertEqual(
             Character.objects.get(slug='mrs-oleary').wiki_url,
             "https://riordan.fandom.com/wiki/Mrs._O'Leary",
@@ -68,9 +83,9 @@ class SeedCharactersCommandTests(TestCase):
 
         rerun_output = StringIO()
         call_command('seed_characters', stdout=rerun_output)
-        self.assertEqual(Character.objects.count(), 139)
+        self.assertEqual(Character.objects.count(), 146)
         self.assertIn(
-            'Characters seeded: 0 created, 139 updated, 0 errors.', rerun_output.getvalue()
+            'Characters seeded: 0 created, 146 updated, 0 errors.', rerun_output.getvalue()
         )
 
     def test_missing_wiki_url_does_not_clear_existing_value(self):

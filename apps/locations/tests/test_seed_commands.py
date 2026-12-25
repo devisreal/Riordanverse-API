@@ -24,8 +24,8 @@ class SeedLocationsCommandTests(TestCase):
         output = StringIO()
         call_command('seed_locations', stdout=output)
 
-        self.assertEqual(Location.objects.count(), 66, output.getvalue())
-        self.assertEqual(Location.objects.filter(wiki_url__isnull=False).count(), 53)
+        self.assertEqual(Location.objects.count(), 79, output.getvalue())
+        self.assertEqual(Location.objects.filter(wiki_url__isnull=False).count(), 64)
         self.assertEqual(Location.objects.get(slug='argo-ii').location_type, 'ship')
         self.assertEqual(
             Location.objects.get(slug='princess-andromeda').location_type,
@@ -84,10 +84,37 @@ class SeedLocationsCommandTests(TestCase):
         self.assertEqual(camp.earlier_mention_book.slug, 'the-lightning-thief')
         self.assertEqual(camp.location_order, 20)
 
+        palace = Location.objects.get(slug='odysseus-palace')
+        self.assertEqual(palace.location_type, 'hotel_or_building')
+        self.assertEqual(palace.location_order, 392)
+        temple = Location.objects.get(slug='temple-of-fear')
+        self.assertEqual(temple.location_order, 393)
+        chapel = Location.objects.get(slug='chapel-of-bones')
+        self.assertEqual(chapel.location_order, 394)
+        self.assertIsNone(chapel.wiki_url)
+        self.assertEqual(
+            chapel.description,
+            'A chapel built from the remains of five thousand monks, where Nico meets Hades in a dream.',
+        )
+        evora = Location.objects.get(slug='evora')
+        self.assertEqual(
+            evora.description,
+            "Nico, Reyna and Hedge camp in a public square in Évora. Nico dreams of meeting Hades in the city's Chapel of Bones, and Lycaon's wolves attack their camp.",
+        )
+
+        epidaurus = Location.objects.get(slug='epidaurus')
+        self.assertEqual(epidaurus.controlled_by_god.slug, 'asclepius')
+        self.assertIsNone(epidaurus.controlled_by_titan)
+        self.assertIsNone(epidaurus.controlled_by_character)
+        self.assertIsNone(epidaurus.controlled_by_monster)
+        self.assertFalse(
+            any('*' in (location.description or '') for location in Location.objects.all())
+        )
+
         rerun = StringIO()
         call_command('seed_locations', stdout=rerun)
-        self.assertEqual(Location.objects.count(), 66)
-        self.assertIn('66 updated', rerun.getvalue())
+        self.assertEqual(Location.objects.count(), 79)
+        self.assertIn('79 updated', rerun.getvalue())
 
     def test_seed_uses_explicit_expected_slug(self):
         entry = {
