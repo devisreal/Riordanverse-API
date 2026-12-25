@@ -342,10 +342,11 @@
     "monster_slug": "orion",
     "defeated_by_slug": "reyna-avila-ramirez-arellano",
     "god_slugs": [
+      "athena",
       "bellona"
     ],
     "book_slug": "the-blood-of-olympus",
-    "method": "Reyna strangles him with her cloak, Bellona giving her strength.",
+    "method": "Reyna strangles him with her cloak, which carries Athena's power, while Bellona gives her strength.",
     "is_myth": false
   },
   {
@@ -396,16 +397,6 @@
     ],
     "book_slug": "the-blood-of-olympus",
     "method": "Percy and Poseidon kill the twins in the Parthenon.",
-    "is_myth": false
-  },
-  {
-    "monster_slug": "alcyoneus",
-    "defeated_by_slug": "hazel-levesque",
-    "god_slugs": [
-      "hades"
-    ],
-    "book_slug": "the-blood-of-olympus",
-    "method": "Hazel, on Arion, and Hades kill him.",
     "is_myth": false
   },
   {

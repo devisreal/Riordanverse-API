@@ -49,7 +49,7 @@ class DivinitySeedCommandTests(TestCase):
         self.assertEqual(Titan.objects.get(slug='atlas').display_order, 130)
         self.assertEqual(Titan.objects.get(slug='helios').display_order, 140)
         self.assertEqual(Titan.objects.get(slug='atlas').generation, 'elder_titan')
-        self.assertEqual(Weapon.objects.count(), 71)
+        self.assertEqual(Weapon.objects.count(), 72)
         spear = Weapon.objects.get(slug='iapetus-spear')
         self.assertEqual(spear.first_appearance_book.slug, 'the-demigod-files')
         self.assertEqual(spear.owner_primary_titan.slug, 'iapetus')
@@ -58,7 +58,7 @@ class DivinitySeedCommandTests(TestCase):
             'https://riordan.fandom.com/wiki/Kronos',
         )
         self.assertEqual(DivineRelationship.objects.count(), 468)
-        self.assertEqual(Character.objects.count(), 144)
+        self.assertEqual(Character.objects.count(), 146)
         for relationship in (
             {'from_god__slug': 'nyx', 'to_god__slug': 'geras'},
             {'from_god__slug': 'nyx', 'to_god__slug': 'eris'},

@@ -2120,7 +2120,7 @@
     "date_precision": "approximate",
     "chronology_order": 550,
     "book_slug": "the-blood-of-olympus",
-    "location_slug": "ithaca",
+    "location_slug": "odysseus-palace",
     "description": "Jason, Piper, and Annabeth infiltrate Odysseus' Palace in disguise; a fight breaks out and Jason is wounded.",
     "participants": [
       {
@@ -2192,7 +2192,7 @@
     "date_precision": "approximate",
     "chronology_order": 570,
     "book_slug": "the-blood-of-olympus",
-    "location_slug": "sparta",
+    "location_slug": "temple-of-fear",
     "description": "Piper and Annabeth fight Mimas in the Temple of Fear; Piper frees the makhai and kills him.",
     "participants": [
       {
@@ -2415,19 +2415,11 @@
       },
       {
         "type": "monster",
-        "slug": "hippolytos"
-      },
-      {
-        "type": "monster",
         "slug": "otis"
       },
       {
         "type": "monster",
         "slug": "ephialtes"
-      },
-      {
-        "type": "monster",
-        "slug": "alcyoneus"
       },
       {
         "type": "monster",
@@ -2453,19 +2445,11 @@
       },
       {
         "type": "monster",
-        "slug": "hippolytos"
-      },
-      {
-        "type": "monster",
         "slug": "otis"
       },
       {
         "type": "monster",
         "slug": "ephialtes"
-      },
-      {
-        "type": "monster",
-        "slug": "alcyoneus"
       }
     ],
     "significance": null

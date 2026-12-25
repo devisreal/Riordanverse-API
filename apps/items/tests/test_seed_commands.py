@@ -25,7 +25,7 @@ class WeaponSeedCommandTests(TestCase):
             call_command(command, stdout=output)
             outputs.append(output.getvalue())
 
-        self.assertEqual(Weapon.objects.count(), 71)
+        self.assertEqual(Weapon.objects.count(), 72)
         self.assertEqual(Weapon.objects.filter(wiki_url__isnull=False).count(), 54)
         heras_cage = Weapon.objects.get(slug='heras-cage')
         self.assertIsNone(heras_cage.forged_by)
@@ -80,8 +80,17 @@ class WeaponSeedCommandTests(TestCase):
         shield = Weapon.objects.get(slug='bronze-shield')
         self.assertEqual(shield.owner_primary_character.slug, 'perseus')
         self.assertEqual(shield.forged_by.slug, 'athena')
+        reyna_cloak = Weapon.objects.get(slug='reynas-cloak')
+        self.assertEqual(reyna_cloak.weapon_type, 'magical_item')
+        self.assertEqual(reyna_cloak.owner_primary_character.slug, 'reyna-avila-ramirez-arellano')
+        self.assertIsNone(reyna_cloak.forged_by)
+        self.assertFalse(reyna_cloak.passes_through_mortals)
+        self.assertEqual(
+            reyna_cloak.abilities,
+            ['shields its wearer from an explosion', 'burns Orion as she strangles him'],
+        )
 
         rerun = StringIO()
         call_command('seed_items', stdout=rerun)
-        self.assertEqual(Weapon.objects.count(), 71)
-        self.assertIn('71 updated', rerun.getvalue())
+        self.assertEqual(Weapon.objects.count(), 72)
+        self.assertIn('72 updated', rerun.getvalue())

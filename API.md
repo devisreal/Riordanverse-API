@@ -1648,13 +1648,13 @@ Counts below are record counts in the current root-level `data/*.json` files, no
 | Seed file / model | Current records |
 | --- | ---: |
 | `books.json` / Books | 22 |
-| `characters.json` / Characters | 144 |
+| `characters.json` / Characters | 146 |
 | `gods.json` / Gods | 59 |
 | `titans.json` / Titans | 23 |
 | `monsters.json` / Monsters | 52 |
 | `creatures.json` / Creatures | 35 |
-| `weapons.json` / Weapons | 71 |
-| `locations.json` / Locations | 76 |
+| `weapons.json` / Weapons | 72 |
+| `locations.json` / Locations | 79 |
 | `quests.json` / Quests | 18 |
 | `prophecies.json` / Prophecies | 14 |
 | `events.json` / Events | 63 |
@@ -1662,7 +1662,7 @@ Counts below are record counts in the current root-level `data/*.json` files, no
 | `factions.json` / Factions | 11 |
 | `family_relationships.json` / typed family edges | 468 |
 | `book_character_relationships.json` / Book relationship records | 22 |
-| `monster_defeats.json` / defeat events | 52 |
+| `monster_defeats.json` / defeat events | 51 |
 | `powers.json` / Powers | 24 |
 | `images.json` / wiki Image references | 2,787 refs from 330 pages; 2,651 unique Image rows |
 

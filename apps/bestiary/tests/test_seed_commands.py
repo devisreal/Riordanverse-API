@@ -91,7 +91,7 @@ class MonsterSeedCommandTests(TestCase):
 
         defeat_output = StringIO()
         call_command('seed_monster_defeats', stdout=defeat_output)
-        self.assertEqual(MonsterDefeat.objects.count(), 52)
+        self.assertEqual(MonsterDefeat.objects.count(), 51)
         self.assertNotIn("Unresolved Character 'odysseus'", defeat_output.getvalue())
         self.assertTrue(
             MonsterDefeat.objects.filter(
@@ -172,6 +172,27 @@ class MonsterSeedCommandTests(TestCase):
         self.assertEqual(
             list(polybotes_bo_defeat.gods.values_list('slug', flat=True)), ['kymopoleia']
         )
+        orion_defeat = MonsterDefeat.objects.get(
+            monster__slug='orion',
+            defeated_by__slug='reyna-avila-ramirez-arellano',
+            book__slug='the-blood-of-olympus',
+        )
+        self.assertEqual(
+            set(orion_defeat.gods.values_list('slug', flat=True)), {'athena', 'bellona'}
+        )
+        self.assertEqual(
+            orion_defeat.method,
+            "Reyna strangles him with her cloak, which carries Athena's power, while Bellona gives her strength.",
+        )
+        self.assertEqual(
+            Monster.objects.get(slug='hippolytos').description,
+            "The Giant born to oppose Hermes; in Piper's vision of the Giants gathered at the Parthenon, he brings Porphyrion news of the demigods' voyage.",
+        )
+        self.assertFalse(
+            MonsterDefeat.objects.filter(
+                monster__slug='alcyoneus', book__slug='the-blood-of-olympus'
+            ).exists()
+        )
 
         clytius_defeat = MonsterDefeat.objects.get(
             monster__slug='clytius',
@@ -190,8 +211,8 @@ class MonsterSeedCommandTests(TestCase):
 
         defeat_rerun = StringIO()
         call_command('seed_monster_defeats', stdout=defeat_rerun)
-        self.assertEqual(MonsterDefeat.objects.count(), 52)
-        self.assertIn('52 existing', defeat_rerun.getvalue())
+        self.assertEqual(MonsterDefeat.objects.count(), 51)
+        self.assertIn('51 existing', defeat_rerun.getvalue())
 
         rerun = StringIO()
         call_command('seed_monsters', stdout=rerun)

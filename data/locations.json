@@ -1804,7 +1804,7 @@
     "is_hidden_from_mortals": false,
     "coordinates_approx": null,
     "notable_events": [],
-    "description": "Nico speaks with Hades in the Chapel of Bones, where Lycaon attacks.",
+    "description": "Nico, Reyna and Hedge camp in a public square in Évora. Nico dreams of meeting Hades in the city's Chapel of Bones, and Lycaon's wolves attack their camp.",
     "first_appearance_book_slug": "the-blood-of-olympus",
     "books_appeared_in_slugs": [
       "the-blood-of-olympus"
@@ -1937,5 +1937,78 @@
     "controlled_by_monster_slug": null,
     "first_appearance_locator": null,
     "earlier_mention_book_slug": null
+  },
+  {
+    "name": "Odysseus' Palace",
+    "expected_slug": "odysseus-palace",
+    "wiki_url": "https://riordan.fandom.com/wiki/Odysseus%27_Palace",
+    "location_type": "hotel_or_building",
+    "real_world_location": "Ithaca, Greece",
+    "mythological_significance": "Odysseus' home when he ruled Ithaca.",
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Skirmish at Ithaca"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "first_appearance_locator": null,
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "Where Gaea gathers Penelope's dead suitors. Jason, Piper and Annabeth sneak in disguised, and a fight breaks out in which Jason is wounded.",
+    "location_order": 392
+  },
+  {
+    "name": "Temple of Fear",
+    "expected_slug": "temple-of-fear",
+    "wiki_url": "https://riordan.fandom.com/wiki/Temple_of_Fear",
+    "location_type": "hotel_or_building",
+    "real_world_location": "Sparta, Greece",
+    "mythological_significance": "An ancient Spartan temple to Ares, Phobos and Deimos, where Spartans faced their fears before battle.",
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [
+      "Battle of Sparta"
+    ],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "first_appearance_locator": null,
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "Where Piper and Annabeth fight Mimas. Piper frees the makhai from a statue of Ares, and the stone face of Phobos falls on Mimas.",
+    "location_order": 393
+  },
+  {
+    "name": "Chapel of Bones",
+    "expected_slug": "chapel-of-bones",
+    "wiki_url": null,
+    "location_type": "hotel_or_building",
+    "real_world_location": "Évora, Portugal",
+    "mythological_significance": null,
+    "is_hidden_from_mortals": false,
+    "coordinates_approx": null,
+    "notable_events": [],
+    "controlled_by_god_slug": null,
+    "controlled_by_titan_slug": null,
+    "controlled_by_character_slug": null,
+    "controlled_by_monster_slug": null,
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "first_appearance_locator": null,
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "earlier_mention_book_slug": null,
+    "description": "A chapel built from the remains of five thousand monks, where Nico meets Hades in a dream.",
+    "location_order": 394
   }
 ]
