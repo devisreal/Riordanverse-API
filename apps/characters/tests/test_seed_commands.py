@@ -38,7 +38,7 @@ class SeedCharactersCommandTests(TestCase):
             ["Struck down by Zeus's lightning bolt to stop the sun chariot from burning the Earth"],
         )
         self.assertEqual(Character.objects.count(), 146)
-        self.assertEqual(Character.objects.filter(wiki_url__isnull=False).count(), 127)
+        self.assertEqual(Character.objects.filter(wiki_url__isnull=False).count(), 132)
         leila = Character.objects.get(slug='leila')
         self.assertEqual(leila.first_appearance_book.slug, 'the-house-of-hades')
         midas = Character.objects.get(slug='midas')

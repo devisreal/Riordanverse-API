@@ -38,6 +38,13 @@
         "type": "character",
         "slug": "gleeson-hedge"
       }
+    ],
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -62,6 +69,14 @@
         "type": "character",
         "slug": "chiron"
       }
+    ],
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-son-of-neptune",
+      "leo-valdez-and-the-quest-for-buford",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -85,6 +100,12 @@
         "type": "character",
         "slug": "juniper"
       }
+    ],
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -116,6 +137,13 @@
         "type": "character",
         "slug": "porkpie"
       }
+    ],
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -165,6 +193,11 @@
         "type": "character",
         "slug": "mrs-oleary"
       }
+    ],
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades"
     ]
   },
   {
@@ -184,7 +217,12 @@
       "susceptible to Stygian Iron",
       "destroyed completely by consecrated sacred fire"
     ],
-    "notable_members": []
+    "notable_members": [],
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
   },
   {
     "name": "Cyclops",
@@ -213,6 +251,13 @@
         "type": "monster",
         "slug": "polyphemus"
       }
+    ],
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -232,7 +277,10 @@
       "sluggish on cold surfaces",
       "vulnerable to Celestial Bronze and Imperial Gold"
     ],
-    "notable_members": []
+    "notable_members": [],
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ]
   },
   {
     "name": "Laistrygonian Giant",
@@ -251,7 +299,12 @@
       "low tactical intellect",
       "vulnerable to Celestial Bronze"
     ],
-    "notable_members": []
+    "notable_members": [],
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
   },
   {
     "name": "Empousa",
@@ -279,6 +332,10 @@
         "type": "monster",
         "slug": "tammi"
       }
+    ],
+    "books_appeared_in_slugs": [
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -297,7 +354,11 @@
     "weaknesses": [
       "vulnerable to burst water surges and Celestial Bronze"
     ],
-    "notable_members": []
+    "notable_members": [],
+    "books_appeared_in_slugs": [
+      "the-mark-of-athena",
+      "the-house-of-hades"
+    ]
   },
   {
     "name": "Gorgon",
@@ -321,6 +382,9 @@
         "type": "monster",
         "slug": "medusa"
       }
+    ],
+    "books_appeared_in_slugs": [
+      "the-son-of-neptune"
     ]
   },
   {
@@ -340,7 +404,14 @@
       "easily distracted by cooked meats",
       "vulnerable to archery"
     ],
-    "notable_members": []
+    "notable_members": [],
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
+    ]
   },
   {
     "name": "Siren",
@@ -390,6 +461,15 @@
         "type": "character",
         "slug": "celedon"
       }
+    ],
+    "books_appeared_in_slugs": [
+      "the-lost-hero",
+      "the-son-of-neptune",
+      "the-diary-of-luke-castellan",
+      "leo-valdez-and-the-quest-for-buford",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -428,7 +508,7 @@
   {
     "name": "Leucrotae",
     "expected_slug": "leucrotae",
-    "wiki_url": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Leucrotae",
     "description": "A pack of ravenous badger-wolf hybrids with bone-plated jaws that mimic human speech to lure demigods into traps.",
     "first_appearance_book_slug": "the-diary-of-luke-castellan",
     "books_appeared_in_slugs": [
@@ -440,7 +520,7 @@
   {
     "name": "Maenads",
     "expected_slug": "maenads",
-    "wiki_url": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Maenad",
     "description": "Wild, frenzied female followers of Dionysus who roam in packs and attack anyone insulting or resisting their god.",
     "first_appearance_book_slug": "leo-valdez-and-the-quest-for-buford",
     "books_appeared_in_slugs": [
@@ -467,7 +547,10 @@
     "description": "Chaotic storm spirits (anemoi thuellai) taking the shape of dark wind vortexes or smoky humanoids, serving Aeolus, Medea, or Gaea.",
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
-      "the-lost-hero"
+      "the-lost-hero",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -477,7 +560,10 @@
     "description": "Six-armed earthborn giants who wear loincloths and hurl heavy boulders, created by Gaea to serve the Gigantes.",
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
-      "the-lost-hero"
+      "the-lost-hero",
+      "the-son-of-neptune",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -487,17 +573,19 @@
     "description": "Savage lupine shapeshifters led by King Lycaon who serve Gaea as hunting packs across North America.",
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
-      "the-lost-hero"
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ]
   },
   {
     "name": "Basilisks",
     "expected_slug": "basilisks",
     "wiki_url": "https://riordan.fandom.com/wiki/Basilisk",
-    "description": "Basilisks hatch from Polybotes’s hair.",
+    "description": "Basilisks hatch from Polybotes's hair.",
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune"
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -507,7 +595,9 @@
     "description": "Gryphons inhabit the northern mountains and guard their nests.",
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune"
+      "the-son-of-neptune",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -528,7 +618,8 @@
     "description": "Grain spirits, children of Gaea and Tartarus, who capture Hazel and later join the attack on Camp Jupiter.",
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune"
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -611,7 +702,7 @@
     "name": "Makhai",
     "expected_slug": "makhai",
     "wiki_url": "https://riordan.fandom.com/wiki/Makhai",
-    "description": "Battle spirits chained in a statue of Ares in Sparta; Piper frees them, and they become an ingredient of the Physician’s Cure.",
+    "description": "Battle spirits chained in a statue of Ares in Sparta; Piper frees them, and they become an ingredient of the Physician's Cure.",
     "first_appearance_book_slug": "the-blood-of-olympus",
     "books_appeared_in_slugs": [
       "the-blood-of-olympus"

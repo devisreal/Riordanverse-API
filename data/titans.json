@@ -106,7 +106,7 @@
     "wiki_url": "https://riordan.fandom.com/wiki/Iapetus",
     "mythology": "greek",
     "generation": "elder_titan",
-    "status": "alive",
+    "status": "deceased",
     "alignment": "neutral",
     "domains": [
       "mortality",
@@ -455,7 +455,7 @@
     "name": "Phoebe",
     "expected_slug": "phoebe",
     "display_order": 100,
-    "wiki_url": "https://riordan.fandom.com/wiki/Phoebe",
+    "wiki_url": "https://riordan.fandom.com/wiki/Phoebe_(Titaness)",
     "roman_name": "Phoebe",
     "mythology": "greek",
     "generation": "elder_titan",
@@ -628,7 +628,7 @@
     "generation": "younger_titan",
     "alignment": "neutral",
     "status": "immortal",
-    "wiki_url": "https://riordan.fandom.com/wiki/Metis"
+    "wiki_url": "https://riordan.fandom.com/wiki/List_of_Mentioned_Characters#Metis"
   },
   {
     "name": "Clymene",
@@ -654,7 +654,8 @@
     ],
     "generation": "younger_titan",
     "alignment": "neutral",
-    "status": "immortal"
+    "status": "immortal",
+    "wiki_url": "https://riordan.fandom.com/wiki/List_of_Mentioned_Characters#Pleione"
   },
   {
     "name": "Eurynome",

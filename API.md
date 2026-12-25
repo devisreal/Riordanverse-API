@@ -1660,7 +1660,7 @@ Counts below are record counts in the current root-level `data/*.json` files, no
 | `events.json` / Events | 63 |
 | `cabins.json` / Cabins | 20 |
 | `factions.json` / Factions | 11 |
-| `family_relationships.json` / typed family edges | 468 |
+| `family_relationships.json` / typed family edges | 469 |
 | `book_character_relationships.json` / Book relationship records | 22 |
 | `monster_defeats.json` / defeat events | 49 |
 | `powers.json` / Powers | 24 |

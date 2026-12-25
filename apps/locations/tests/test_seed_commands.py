@@ -94,7 +94,7 @@ class SeedLocationsCommandTests(TestCase):
         self.assertIsNone(chapel.wiki_url)
         self.assertEqual(
             chapel.description,
-            'A chapel built from the remains of five thousand monks, where Nico meets Hades in a dream.',
+            'A chapel built from the remains of five thousand monks, where Nico meets Hades.',
         )
         evora = Location.objects.get(slug='evora')
         self.assertEqual(

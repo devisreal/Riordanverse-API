@@ -42,7 +42,12 @@
       "the-demigod-files",
       "percy-jackson-and-the-singer-of-apollo",
       "percy-jacksons-greek-gods",
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "the-son-of-neptune",
+      "percy-jackson-and-the-staff-of-hermes",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -81,7 +86,11 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files"
+      "the-demigod-files",
+      "the-lost-hero",
+      "the-diary-of-luke-castellan",
+      "percy-jackson-and-the-staff-of-hermes",
+      "the-mark-of-athena"
     ]
   },
   {
@@ -119,7 +128,9 @@
     "first_appearance_book_slug": "the-titans-curse",
     "books_appeared_in_slugs": [
       "the-titans-curse",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-diary-of-luke-castellan",
+      "the-house-of-hades"
     ]
   },
   {
@@ -155,7 +166,11 @@
     "books_appeared_in_slugs": [
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files"
+      "the-demigod-files",
+      "the-son-of-neptune",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -194,7 +209,8 @@
     "first_appearance_book_slug": "the-lightning-thief",
     "books_appeared_in_slugs": [
       "the-lightning-thief",
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -268,7 +284,8 @@
     "books_appeared_in_slugs": [
       "the-lightning-thief",
       "the-last-olympian",
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -306,7 +323,8 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files"
+      "the-demigod-files",
+      "the-mark-of-athena"
     ]
   },
   {
@@ -487,7 +505,7 @@
   {
     "name": "Harpe",
     "expected_slug": "harpe",
-    "wiki_url": "https://riordan.fandom.com/wiki/Harpe",
+    "wiki_url": null,
     "true_name": null,
     "weapon_type": "sword",
     "material": "other",
@@ -521,7 +539,7 @@
   {
     "name": "Kibisis",
     "expected_slug": "kibisis",
-    "wiki_url": "https://riordan.fandom.com/wiki/Kibisis",
+    "wiki_url": null,
     "true_name": null,
     "weapon_type": "artifact",
     "material": "other",
@@ -622,7 +640,8 @@
       "the-sea-of-monsters",
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-lost-hero"
     ]
   },
   {
@@ -692,7 +711,8 @@
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-mark-of-athena"
     ]
   },
   {
@@ -730,7 +750,9 @@
       "the-sea-of-monsters",
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -844,7 +866,7 @@
   {
     "name": "Golden Bridle",
     "expected_slug": "golden-bridle",
-    "wiki_url": "https://riordan.fandom.com/wiki/Golden_Bridle",
+    "wiki_url": null,
     "true_name": null,
     "weapon_type": "artifact",
     "material": "gold",
@@ -968,9 +990,10 @@
     "owner_primary_titan_slug": null,
     "forged_by_god_slug": null,
     "forged_by_character_slug": null,
-    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
+    "first_appearance_book_slug": "the-mark-of-athena",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "the-mark-of-athena"
     ]
   },
   {
@@ -1172,7 +1195,12 @@
     "origin_story": "The core control head of Camp Half-Blood's lost Bronze Dragon automaton, reassembled by Charles Beckendorf.",
     "first_appearance_book_slug": "percy-jackson-and-the-bronze-dragon",
     "books_appeared_in_slugs": [
-      "percy-jackson-and-the-bronze-dragon"
+      "percy-jackson-and-the-bronze-dragon",
+      "the-lost-hero",
+      "leo-valdez-and-the-quest-for-buford",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ],
     "description": "The golden-bronze head of the Camp Half-Blood dragon automaton, containing its elemental fiery heart."
   },
@@ -1210,7 +1238,7 @@
   {
     "name": "Cap of Invisibility",
     "expected_slug": "cap-of-invisibility",
-    "wiki_url": "https://riordan.fandom.com/wiki/Annabeth%27s_Yankees_Cap",
+    "wiki_url": "https://riordan.fandom.com/wiki/Helm_of_Darkness",
     "true_name": "Helm of Darkness Prototype",
     "weapon_type": "helm",
     "material": "divine_material",
@@ -1580,7 +1608,9 @@
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
       "the-battle-of-the-labyrinth",
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
     ],
     "description": "Hera's golden royal scepter topped with a carved lotus flower, symbolizing her position as Queen of Olympus."
   },
@@ -1706,9 +1736,11 @@
     "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-gods",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-mark-of-athena"
     ],
-    "description": "The staff of Dionysus, wrapped in ivy vines and topped with a giant pinecone, used to induce madness and sprout vines."
+    "description": "The staff of Dionysus, wrapped in ivy vines and topped with a giant pinecone, used to induce madness and sprout vines.",
+    "wiki_url": "https://riordan.fandom.com/wiki/Thyrsus"
   },
   {
     "name": "Ivlivs",
@@ -1775,11 +1807,13 @@
     "owner_primary_titan_slug": null,
     "forged_by_god_slug": null,
     "forged_by_character_slug": null,
-    "first_appearance_book_slug": "the-mark-of-athena",
+    "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-lost-hero",
+      "leo-valdez-and-the-quest-for-buford"
     ]
   },
   {
@@ -1812,7 +1846,6 @@
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
       "the-son-of-neptune",
-      "the-mark-of-athena",
       "the-house-of-hades",
       "the-blood-of-olympus"
     ]
@@ -1887,8 +1920,7 @@
     "forged_by_character_slug": null,
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune",
-      "the-house-of-hades"
+      "the-son-of-neptune"
     ]
   },
   {
@@ -2033,7 +2065,8 @@
       "the-lost-hero",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "leo-valdez-and-the-quest-for-buford"
     ]
   },
   {
@@ -2105,7 +2138,8 @@
       "the-lost-hero",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "leo-valdez-and-the-quest-for-buford"
     ]
   },
   {
@@ -2177,11 +2211,12 @@
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
       "the-son-of-neptune",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-house-of-hades"
     ]
   },
   {
-    "name": "Hera’s Cage",
+    "name": "Hera's Cage",
     "expected_slug": "heras-cage",
     "wiki_url": null,
     "weapon_type": "artifact",
@@ -2201,7 +2236,7 @@
     "owner_history": [],
     "forged_by_notes": null,
     "origin_story": "Khione lured Hera to the Wolf House, where she was imprisoned in the cage that drains her power to raise Porphyrion.",
-    "description": "A massive earthen cage made of dense roots that slowly drains Hera’s divine power at the Wolf House.",
+    "description": "A massive earthen cage made of dense roots that slowly drains Hera's divine power at the Wolf House.",
     "owner_primary_character_slug": null,
     "owner_primary_god_slug": null,
     "owner_primary_titan_slug": null,
@@ -2213,7 +2248,7 @@
     ]
   },
   {
-    "name": "Coach Hedge’s Club",
+    "name": "Coach Hedge's Club",
     "expected_slug": "hedges-club",
     "wiki_url": null,
     "true_name": null,
@@ -2242,7 +2277,10 @@
     "forged_by_character_slug": null,
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
-      "the-lost-hero"
+      "the-lost-hero",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -2256,8 +2294,8 @@
       "stick"
     ],
     "abilities": [
-      "Burns with intense heat to melt Thanatos’s chains",
-      "Bound to Frank Zhang’s life force"
+      "Burns with intense heat to melt Thanatos's chains",
+      "Bound to Frank Zhang's life force"
     ],
     "transforms": false,
     "transform_trigger": null,
@@ -2267,7 +2305,7 @@
     ],
     "forged_by_notes": null,
     "origin_story": null,
-    "description": "A piece of wood bound to Frank’s life and used to free Thanatos.",
+    "description": "A piece of wood bound to Frank's life and used to free Thanatos.",
     "owner_primary_character_slug": null,
     "owner_primary_god_slug": null,
     "owner_primary_titan_slug": null,
@@ -2275,7 +2313,8 @@
     "forged_by_character_slug": null,
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune"
+      "the-son-of-neptune",
+      "the-house-of-hades"
     ]
   },
   {
@@ -2373,7 +2412,8 @@
     "first_appearance_book_slug": "the-mark-of-athena",
     "books_appeared_in_slugs": [
       "the-mark-of-athena",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-house-of-hades"
     ]
   },
   {
@@ -2400,7 +2440,7 @@
     ],
     "forged_by_notes": "Granted by Akhlys on her desolate crag in Tartarus.",
     "origin_story": "A primordial veil of death granted by Akhlys that wraps demigods in an ethereal shroud of mortality.",
-    "description": "Akhlys’s Death Mist, which she grants to Percy and Annabeth in Tartarus.",
+    "description": "Akhlys's Death Mist, which she grants to Percy and Annabeth in Tartarus.",
     "owner_primary_character_slug": null,
     "owner_primary_god_slug": "akhlys",
     "owner_primary_titan_slug": null,
@@ -2468,9 +2508,11 @@
     "owner_primary_titan_slug": null,
     "forged_by_god_slug": null,
     "forged_by_character_slug": null,
-    "first_appearance_book_slug": "the-blood-of-olympus",
+    "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-son-of-neptune",
+      "the-mark-of-athena"
     ]
   }
 ]

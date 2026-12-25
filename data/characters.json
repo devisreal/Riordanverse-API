@@ -213,7 +213,8 @@
       "the-demigod-files",
       "percy-jackson-and-the-singer-of-apollo",
       "the-blood-of-olympus",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "the-son-of-neptune"
     ],
     "mortal_parent_name": null
   },
@@ -279,7 +280,8 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-diary-of-luke-castellan"
+      "the-diary-of-luke-castellan",
+      "the-house-of-hades"
     ],
     "mortal_parent_name": "May Castellan"
   },
@@ -346,7 +348,8 @@
       "the-demigod-files",
       "the-lost-hero",
       "the-blood-of-olympus",
-      "the-diary-of-luke-castellan"
+      "the-diary-of-luke-castellan",
+      "the-house-of-hades"
     ],
     "mortal_parent_name": "Ms. Grace"
   },
@@ -607,7 +610,8 @@
       "the-lost-hero",
       "the-blood-of-olympus",
       "the-mark-of-athena",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "leo-valdez-and-the-quest-for-buford"
     ],
     "mortal_parent_name": null
   },
@@ -671,7 +675,9 @@
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
       "the-demigod-files",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-lost-hero",
+      "the-house-of-hades"
     ],
     "mortal_parent_name": "Ms. La Rue"
   },
@@ -2934,7 +2940,7 @@
   {
     "name": "Danaë",
     "expected_slug": "danae",
-    "wiki_url": "https://riordan.fandom.com/wiki/Danae",
+    "wiki_url": "https://riordan.fandom.com/wiki/Dana%C3%AB",
     "aliases": [
       "Mother of Perseus"
     ],
@@ -3098,7 +3104,7 @@
   {
     "name": "Odysseus",
     "expected_slug": "odysseus",
-    "wiki_url": "https://riordan.fandom.com/wiki/Odysseus",
+    "wiki_url": "https://riordan.fandom.com/wiki/List_of_Mentioned_Characters#Odysseus",
     "aliases": [
       "Nobody",
       "King of Ithaca",
@@ -3324,7 +3330,8 @@
       "the-mark-of-athena",
       "the-house-of-hades",
       "the-blood-of-olympus",
-      "leo-valdez-and-the-quest-for-buford"
+      "leo-valdez-and-the-quest-for-buford",
+      "the-son-of-neptune"
     ]
   },
   {
@@ -3584,7 +3591,8 @@
     "is_demigod": false,
     "description": "Percy's loyal black Pegasus, able to communicate telepathically with Poseidon's children.",
     "books_appeared_in_slugs": [
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-mark-of-athena"
     ]
   },
   {
@@ -3630,7 +3638,8 @@
       "the-mark-of-athena",
       "the-house-of-hades",
       "the-blood-of-olympus"
-    ]
+    ],
+    "first_appearance_book_slug": "the-lost-hero"
   },
   {
     "name": "Mrs. O'Leary",
@@ -3644,7 +3653,8 @@
     "is_demigod": false,
     "description": "A friendly hellhound who becomes a companion of Percy Jackson and Camp Half-Blood.",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune"
+      "the-son-of-neptune",
+      "the-mark-of-athena"
     ]
   },
   {
@@ -3807,7 +3817,7 @@
     "character_type": "monster",
     "species": "other",
     "description": "Golden warrior giant born from Medusa's neck when decapitated by Perseus. Father of Geryon.",
-    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
+    "first_appearance_book_slug": "the-mark-of-athena",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-heroes",
       "the-mark-of-athena"
@@ -3945,7 +3955,7 @@
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-heroes"
     ],
-    "wiki_url": "https://riordan.fandom.com/wiki/Aeneas"
+    "wiki_url": "https://riordan.fandom.com/wiki/List_of_Mentioned_Characters#Aeneas"
   },
   {
     "name": "Anchises",
@@ -3960,7 +3970,7 @@
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-heroes"
     ],
-    "wiki_url": "https://riordan.fandom.com/wiki/Anchises"
+    "wiki_url": null
   },
   {
     "name": "Callirhoe",
@@ -4064,7 +4074,7 @@
   {
     "name": "Reyna Avila Ramírez-Arellano",
     "expected_slug": "reyna-avila-ramirez-arellano",
-    "wiki_url": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Reyna_Ram%C3%ADrez-Arellano",
     "aliases": [
       "Praetor of the Twelfth Legion",
       "Daughter of Bellona"
@@ -4123,7 +4133,7 @@
   {
     "name": "Hylla Ramírez-Arellano",
     "expected_slug": "hylla-ramirez-arellano",
-    "wiki_url": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Hylla_Ram%C3%ADrez-Arellano",
     "character_type": "demigod",
     "species": "demigod",
     "gender": "female",
@@ -4153,7 +4163,8 @@
     "books_appeared_in_slugs": [
       "the-diary-of-luke-castellan"
     ],
-    "mortal_parent_name": null
+    "mortal_parent_name": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Halcyon_Green"
   },
   {
     "name": "Alabaster Torrington",
@@ -4171,7 +4182,8 @@
     "books_appeared_in_slugs": [
       "son-of-magic"
     ],
-    "mortal_parent_name": null
+    "mortal_parent_name": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Alabaster_C._Torrington"
   },
   {
     "name": "Dr. Howard Claymore",
@@ -4189,7 +4201,8 @@
     "books_appeared_in_slugs": [
       "son-of-magic"
     ],
-    "mortal_parent_name": null
+    "mortal_parent_name": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Dr._Howard_Claymore"
   },
   {
     "name": "Buford",
@@ -4210,7 +4223,8 @@
       "the-house-of-hades",
       "the-blood-of-olympus"
     ],
-    "mortal_parent_name": null
+    "mortal_parent_name": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Buford"
   },
   {
     "name": "Octavian",
@@ -5412,7 +5426,8 @@
     "lore_notes": "Aura breeze nymph.",
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
-      "the-lost-hero"
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": null
   },
@@ -5591,11 +5606,12 @@
     "personality_traits": [],
     "special_states": [],
     "quote": null,
-    "description": "Hazel Levesque’s mortal boyfriend from New Orleans, later revealed as Leo Valdez’s great-grandfather.",
+    "description": "Hazel Levesque's mortal boyfriend from New Orleans, later revealed as Leo Valdez's great-grandfather.",
     "lore_notes": null,
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune"
+      "the-son-of-neptune",
+      "the-mark-of-athena"
     ],
     "mortal_parent_name": null
   },
@@ -5633,7 +5649,7 @@
     "personality_traits": [],
     "special_states": [],
     "quote": null,
-    "description": "Hazel Levesque’s mother, who was corrupted by Gaea and sacrificed herself to save Hazel.",
+    "description": "Hazel Levesque's mother, who was corrupted by Gaea and sacrificed herself to save Hazel.",
     "lore_notes": null,
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
@@ -5677,7 +5693,7 @@
     "personality_traits": [],
     "special_states": [],
     "quote": null,
-    "description": "Frank Zhang’s grandmother and a Roman legacy who rules the Zhang family home.",
+    "description": "Frank Zhang's grandmother and a Roman legacy who rules the Zhang family home.",
     "lore_notes": null,
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
@@ -5721,11 +5737,12 @@
     "personality_traits": [],
     "special_states": [],
     "quote": null,
-    "description": "Camp Jupiter’s armored war elephant.",
+    "description": "Camp Jupiter's armored war elephant.",
     "lore_notes": null,
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune"
+      "the-son-of-neptune",
+      "the-mark-of-athena"
     ],
     "mortal_parent_name": null
   },
@@ -5872,7 +5889,7 @@
     "greek_or_roman": "greek",
     "age_first_appearance": null,
     "is_big_three_child": false,
-    "description": "A resurrected demigod who uses the crew’s Celestial Bronze shield as a mirror; Leo, Echo, and Hazel take it from him.",
+    "description": "A resurrected demigod who uses the crew's Celestial Bronze shield as a mirror; Leo, Echo, and Hazel take it from him.",
     "lore_notes": null,
     "mortal_parent_name": null,
     "empathy_link_slug": null,
@@ -5914,7 +5931,7 @@
     "greek_or_roman": "greek",
     "age_first_appearance": null,
     "is_big_three_child": false,
-    "description": "An oread who can only repeat others’ words; she still loves Narcissus and helps Leo and Hazel take the shield.",
+    "description": "An oread who can only repeat others' words; she still loves Narcissus and helps Leo and Hazel take the shield.",
     "lore_notes": null,
     "mortal_parent_name": null,
     "empathy_link_slug": null,
@@ -6191,9 +6208,10 @@
     ],
     "is_demigod": true,
     "description": "Daughter of Hecate who spies on the Romans with Will and Cecil, using the Mist to turn guards into piglets.",
-    "first_appearance_book_slug": "the-blood-of-olympus",
+    "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-lost-hero"
     ],
     "gender": "unknown",
     "age_first_appearance": null,

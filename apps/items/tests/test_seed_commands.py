@@ -26,7 +26,7 @@ class WeaponSeedCommandTests(TestCase):
             outputs.append(output.getvalue())
 
         self.assertEqual(Weapon.objects.count(), 72)
-        self.assertEqual(Weapon.objects.filter(wiki_url__isnull=False).count(), 54)
+        self.assertEqual(Weapon.objects.filter(wiki_url__isnull=False).count(), 52)
         heras_cage = Weapon.objects.get(slug='heras-cage')
         self.assertIsNone(heras_cage.forged_by)
         self.assertIsNone(heras_cage.forged_by_notes)

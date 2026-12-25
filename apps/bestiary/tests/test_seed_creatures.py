@@ -23,7 +23,7 @@ class SeedCreaturesCommandTests(TestCase):
         call_command('seed_creatures', stdout=output)
 
         self.assertEqual(Creature.objects.count(), 35)
-        self.assertEqual(Creature.objects.filter(wiki_url__isnull=False).count(), 33)
+        self.assertEqual(Creature.objects.filter(wiki_url__isnull=False).count(), 35)
         hyperboreans = Creature.objects.get(slug='hyperborean-giants')
         self.assertEqual(hyperboreans.first_appearance_book.slug, 'the-last-olympian')
         self.assertEqual(
@@ -67,13 +67,28 @@ class SeedCreaturesCommandTests(TestCase):
         pegasus = Creature.objects.get(slug='pegasus')
         self.assertEqual(pegasus.notable_members.count(), 3)
 
-        for slug in ('storm-spirits', 'earthborn', 'lycanthropes'):
+        expected_books = {
+            'storm-spirits': [
+                'the-lost-hero',
+                'the-mark-of-athena',
+                'the-house-of-hades',
+                'the-blood-of-olympus',
+            ],
+            'earthborn': [
+                'the-lost-hero',
+                'the-son-of-neptune',
+                'the-house-of-hades',
+                'the-blood-of-olympus',
+            ],
+            'lycanthropes': ['the-lost-hero', 'the-blood-of-olympus'],
+        }
+        for slug, book_slugs in expected_books.items():
             with self.subTest(creature=slug):
                 creature = Creature.objects.get(slug=slug)
                 self.assertEqual(creature.first_appearance_book.slug, 'the-lost-hero')
                 self.assertEqual(
                     list(creature.books_appeared_in.values_list('slug', flat=True)),
-                    ['the-lost-hero'],
+                    book_slugs,
                 )
                 self.assertEqual(creature.alignment, 'neutral')
 

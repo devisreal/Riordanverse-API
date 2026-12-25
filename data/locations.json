@@ -22,7 +22,12 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files"
+      "the-demigod-files",
+      "the-lost-hero",
+      "leo-valdez-and-the-quest-for-buford",
+      "the-mark-of-athena",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ],
     "first_appearance_book_slug": "the-lightning-thief",
     "first_appearance_locator": "Chapter 5",
@@ -82,7 +87,8 @@
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
       "the-demigod-files",
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "the-son-of-neptune"
     ],
     "first_appearance_book_slug": "the-lightning-thief",
     "first_appearance_locator": "Chapter 18",
@@ -108,7 +114,9 @@
     "controlled_by_titan_slug": null,
     "controlled_by_character_slug": "daedalus",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth"
+      "the-battle-of-the-labyrinth",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ],
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "first_appearance_locator": "Chapter 4",
@@ -299,7 +307,7 @@
   {
     "name": "C.C.'s Spa and Resort",
     "expected_slug": "ccs-spa-and-resort",
-    "wiki_url": "https://riordan.fandom.com/wiki/C.C.%27s_Spa_%26_Resort",
+    "wiki_url": "https://riordan.fandom.com/wiki/C.C.%27s_Spa_and_Resort",
     "location_type": "mythical_island",
     "real_world_location": "Island of Aiaia, Sea of Monsters",
     "mythological_significance": "Island resort run by the sorceress Circe.",
@@ -473,7 +481,9 @@
     "controlled_by_titan_slug": null,
     "controlled_by_character_slug": "calypso",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth"
+      "the-battle-of-the-labyrinth",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ],
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "first_appearance_locator": "Chapter 13",
@@ -578,7 +588,10 @@
     "books_appeared_in_slugs": [
       "the-lightning-thief",
       "the-last-olympian",
-      "percy-jackson-and-the-singer-of-apollo"
+      "percy-jackson-and-the-singer-of-apollo",
+      "percy-jackson-and-the-staff-of-hermes",
+      "the-mark-of-athena",
+      "the-house-of-hades"
     ],
     "first_appearance_book_slug": "the-lightning-thief",
     "first_appearance_locator": "Chapter 1",
@@ -606,7 +619,8 @@
     "books_appeared_in_slugs": [
       "the-lightning-thief",
       "the-last-olympian",
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "the-house-of-hades"
     ],
     "first_appearance_book_slug": "the-lightning-thief",
     "first_appearance_locator": "Chapter 19",
@@ -830,7 +844,6 @@
     "first_appearance_locator": "Chapter 2, Percy POV",
     "books_appeared_in_slugs": [
       "the-son-of-neptune",
-      "the-mark-of-athena",
       "the-blood-of-olympus"
     ],
     "earlier_mention_book_slug": null,
@@ -857,8 +870,7 @@
     "first_appearance_book_slug": "the-son-of-neptune",
     "first_appearance_locator": "Chapter 1, Percy POV",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune",
-      "the-blood-of-olympus"
+      "the-son-of-neptune"
     ],
     "earlier_mention_book_slug": null,
     "description": "A heavily trafficked highway tunnel containing concealed maintenance doors leading into the defensive perimeter of Camp Jupiter.",
@@ -992,7 +1004,8 @@
     "first_appearance_book_slug": "the-lost-hero",
     "first_appearance_locator": "Chapter 15, Leo POV",
     "books_appeared_in_slugs": [
-      "the-lost-hero"
+      "the-lost-hero",
+      "leo-valdez-and-the-quest-for-buford"
     ],
     "earlier_mention_book_slug": null,
     "description": "The Hephaestus cabin's hidden workshop in the Camp Half-Blood woods, a sprawling forge cavern filled with ancient blueprints, weapons, and the construction site of the Argo II.",
@@ -1237,7 +1250,7 @@
       "the-son-of-neptune"
     ],
     "earlier_mention_book_slug": null,
-    "description": "Iris’s organic grocery store in Mendocino.",
+    "description": "Iris's organic grocery store in Mendocino.",
     "location_order": 362
   },
   {
@@ -1300,10 +1313,14 @@
     "controlled_by_titan_slug": null,
     "controlled_by_character_slug": "leo-valdez",
     "controlled_by_monster_slug": null,
-    "first_appearance_book_slug": "the-mark-of-athena",
+    "first_appearance_book_slug": "the-son-of-neptune",
     "first_appearance_locator": null,
     "books_appeared_in_slugs": [
-      "the-mark-of-athena"
+      "the-mark-of-athena",
+      "the-son-of-neptune",
+      "leo-valdez-and-the-quest-for-buford",
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ],
     "earlier_mention_book_slug": "the-lost-hero",
     "description": "A flying trireme built by the Hephaestus cabin in Bunker 9 and crewed by the Seven.",
@@ -1490,7 +1507,7 @@
       "the-mark-of-athena"
     ],
     "earlier_mention_book_slug": null,
-    "description": "Arachne’s shrine guarding the Athena Parthenos.",
+    "description": "Arachne's shrine guarding the Athena Parthenos.",
     "location_order": 373
   },
   {
@@ -1642,7 +1659,7 @@
       "the-house-of-hades"
     ],
     "earlier_mention_book_slug": null,
-    "description": "The Italian city where the Kerkopes rob the Argo II, taking Archimedes’ sphere and Piper’s dagger Katoptris, until Leo defeats them and sends them to New York to slow the Romans.",
+    "description": "The Italian city where the Kerkopes rob the Argo II, taking Archimedes' sphere and Piper's dagger Katoptris, until Leo defeats them and sends them to New York to slow the Romans.",
     "location_order": 379
   },
   {
@@ -1730,7 +1747,7 @@
     "is_hidden_from_mortals": false,
     "coordinates_approx": null,
     "notable_events": [],
-    "description": "Reyna, Nico, and Hedge land in Pompeii, where Gaea possesses Hedge and Nico uses Diocletian’s Scepter against the ghosts.",
+    "description": "Reyna, Nico, and Hedge land in Pompeii, where Gaea possesses Hedge and Nico uses Diocletian's Scepter against the ghosts.",
     "first_appearance_book_slug": "the-blood-of-olympus",
     "books_appeared_in_slugs": [
       "the-blood-of-olympus"
@@ -1900,7 +1917,7 @@
       "Acquisition of the Physician's Cure"
     ],
     "controlled_by_god_slug": "asclepius",
-    "description": "Asclepius makes the Physician’s Cure for Leo, Piper, and Jason.",
+    "description": "Asclepius makes the Physician's Cure for Leo, Piper, and Jason.",
     "first_appearance_book_slug": "the-blood-of-olympus",
     "books_appeared_in_slugs": [
       "the-blood-of-olympus"
@@ -2007,7 +2024,7 @@
       "the-blood-of-olympus"
     ],
     "earlier_mention_book_slug": null,
-    "description": "A chapel built from the remains of five thousand monks, where Nico meets Hades in a dream.",
+    "description": "A chapel built from the remains of five thousand monks, where Nico meets Hades.",
     "location_order": 394
   }
 ]

@@ -3274,5 +3274,12 @@
     "to_type": "monster",
     "to_slug": "hippolytos",
     "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "character",
+    "from_slug": "briares",
+    "to_type": "god",
+    "to_slug": "kymopoleia",
+    "relationship_type": "consort_of"
   }
 ]
