@@ -317,5 +317,103 @@
     "book_slug": "the-house-of-hades",
     "method": "Hecate kills him in the House of Hades with Hazel’s help.",
     "is_myth": false
+  },
+  {
+    "monster_slug": "mimas",
+    "defeated_by_slug": "piper-mclean",
+    "god_slugs": [
+      "phobos"
+    ],
+    "book_slug": "the-blood-of-olympus",
+    "method": "In the Temple of Fear, Annabeth wounds him, Piper stabs him, and the stone face of Phobos falls on him.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "polybotes",
+    "defeated_by_slug": "jason-grace",
+    "god_slugs": [
+      "kymopoleia"
+    ],
+    "book_slug": "the-blood-of-olympus",
+    "method": "Jason spears him and Kymopoleia cuts off his head.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "orion",
+    "defeated_by_slug": "reyna-avila-ramirez-arellano",
+    "god_slugs": [
+      "bellona"
+    ],
+    "book_slug": "the-blood-of-olympus",
+    "method": "Reyna strangles him with her cloak, Bellona giving her strength.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "porphyrion",
+    "defeated_by_slug": "jason-grace",
+    "god_slugs": [
+      "zeus"
+    ],
+    "book_slug": "the-blood-of-olympus",
+    "method": "Jason's wind throws him off the Acropolis and Zeus's master bolt destroys him.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "enceladus",
+    "defeated_by_slug": "annabeth-chase",
+    "god_slugs": [
+      "athena"
+    ],
+    "book_slug": "the-blood-of-olympus",
+    "method": "Annabeth and Athena kill him.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "periboia",
+    "defeated_by_slug": "piper-mclean",
+    "god_slugs": [
+      "aphrodite"
+    ],
+    "book_slug": "the-blood-of-olympus",
+    "method": "Piper and Aphrodite kill her.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "otis",
+    "defeated_by_slug": "percy-jackson",
+    "god_slugs": [
+      "poseidon"
+    ],
+    "book_slug": "the-blood-of-olympus",
+    "method": "Percy and Poseidon kill the twins in the Parthenon.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "ephialtes",
+    "defeated_by_slug": "percy-jackson",
+    "god_slugs": [
+      "poseidon"
+    ],
+    "book_slug": "the-blood-of-olympus",
+    "method": "Percy and Poseidon kill the twins in the Parthenon.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "alcyoneus",
+    "defeated_by_slug": "hazel-levesque",
+    "god_slugs": [
+      "hades"
+    ],
+    "book_slug": "the-blood-of-olympus",
+    "method": "Hazel, on Arion, and Hades kill him.",
+    "is_myth": false
+  },
+  {
+    "monster_slug": "lycaon",
+    "defeated_by_slug": "nico-di-angelo",
+    "god_slugs": [],
+    "book_slug": "the-blood-of-olympus",
+    "method": "In Évora, Nico stabs him in the heart with Reyna’s silver knife.",
+    "is_myth": false
   }
 ]

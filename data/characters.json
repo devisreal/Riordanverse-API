@@ -1780,7 +1780,8 @@
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": "Mr. Pace"
   },
@@ -1835,7 +1836,8 @@
     "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
       "the-last-olympian",
-      "the-lost-hero"
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": "Mrs. Mason"
   },
@@ -3163,7 +3165,7 @@
     "character_type": "demigod",
     "species": "human",
     "gender": "female",
-    "status": "alive",
+    "status": "deceased",
     "greek_or_roman": "greek",
     "age_first_appearance": 14,
     "empathy_link_slug": null,
@@ -3207,7 +3209,8 @@
     "books_appeared_in_slugs": [
       "the-titans-curse",
       "the-demigod-files",
-      "the-lost-hero"
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": null
   },
@@ -3596,7 +3599,10 @@
     "status": "alive",
     "greek_or_roman": "greek",
     "is_demigod": false,
-    "description": "A named Pegasus and member of the Camp Half-Blood Pegasus herd."
+    "description": "A named Pegasus and member of the Camp Half-Blood Pegasus herd.",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ]
   },
   {
     "name": "Porkpie",
@@ -3762,7 +3768,8 @@
     "description": "Mortal television actress and mother of Thalia Grace (by Zeus) and Jason Grace (by Jupiter).",
     "first_appearance_book_slug": "the-titans-curse",
     "books_appeared_in_slugs": [
-      "the-titans-curse"
+      "the-titans-curse",
+      "the-blood-of-olympus"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/Beryl_Grace"
   },
@@ -5035,7 +5042,8 @@
     "lore_notes": "Son of Hypnos who sleeps constantly in Cabin 15.",
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
-      "the-lost-hero"
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": null
   },
@@ -5140,7 +5148,8 @@
     "lore_notes": "Son of Iris with a rainbow tattoo.",
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
-      "the-lost-hero"
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": null
   },
@@ -5546,7 +5555,8 @@
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
       "the-son-of-neptune",
-      "the-mark-of-athena"
+      "the-mark-of-athena",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": null
   },
@@ -5760,7 +5770,8 @@
     "lore_notes": null,
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune"
+      "the-son-of-neptune",
+      "the-blood-of-olympus"
     ],
     "mortal_parent_name": null
   },
@@ -6072,8 +6083,210 @@
     "lore_notes": null,
     "first_appearance_book_slug": "the-house-of-hades",
     "books_appeared_in_slugs": [
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Antinous",
+    "expected_slug": "antinous",
+    "wiki_url": "https://riordan.fandom.com/wiki/Antinous",
+    "aliases": [
+      "Leader of the Suitors"
+    ],
+    "character_type": "mortal",
+    "species": "human",
+    "gender": "male",
+    "status": "deceased",
+    "greek_or_roman": "greek",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "affiliation": [],
+    "fatal_flaw": null,
+    "can_see_through_mist": true,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_demigod": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {
+      "hair_color": "dark",
+      "hair_description": "decaying dark hair",
+      "eye_color": "glowing red",
+      "build": "tall and spectral",
+      "height": "tall",
+      "notable_features": [
+        "ghoul-like decayed flesh",
+        "glowing red eyes"
+      ]
+    },
+    "personality_traits": [
+      "arrogant",
+      "cruel",
+      "boastful"
+    ],
+    "special_states": [
+      "Resurrected by Gaea as an undead ghoul suitor in Ithaca."
+    ],
+    "quote": null,
+    "description": "The leader of Penelope's suitors at Odysseus' Palace, who meets Jason, Piper, and Annabeth.",
+    "lore_notes": "Chief suitor of Penelope in the Odyssey, brought back by Gaea.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Michael Kahale",
+    "expected_slug": "michael-kahale",
+    "wiki_url": "https://riordan.fandom.com/wiki/Michael_Kahale",
+    "aliases": [],
+    "character_type": "demigod",
+    "species": "demigod",
+    "status": "unknown",
+    "greek_or_roman": "roman",
+    "affiliation": [
+      "camp_jupiter"
+    ],
+    "is_demigod": true,
+    "mortal_parent_name": "Mr. Kahale",
+    "description": "First Cohort centurion from Hilo and Octavian's lieutenant, who tries to arrest Reyna and Nico before Tyson knocks him out; later he guards Octavian's onager.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "gender": "unknown",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "fatal_flaw": null,
+    "can_see_through_mist": false,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {},
+    "personality_traits": [],
+    "special_states": [],
+    "quote": null,
+    "lore_notes": null
+  },
+  {
+    "name": "Lou Ellen Blackstone",
+    "expected_slug": "lou-ellen-blackstone",
+    "wiki_url": "https://riordan.fandom.com/wiki/Lou_Ellen_Blackstone",
+    "aliases": [
+      "Lou Ellen"
+    ],
+    "character_type": "demigod",
+    "species": "demigod",
+    "status": "alive",
+    "greek_or_roman": "greek",
+    "affiliation": [
+      "camp_half_blood"
+    ],
+    "is_demigod": true,
+    "description": "Daughter of Hecate who spies on the Romans with Will and Cecil, using the Mist to turn guards into piglets.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "gender": "unknown",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "fatal_flaw": null,
+    "can_see_through_mist": false,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {},
+    "personality_traits": [],
+    "special_states": [],
+    "quote": null,
+    "lore_notes": null,
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Cecil Markowitz",
+    "expected_slug": "cecil-markowitz",
+    "wiki_url": "https://riordan.fandom.com/wiki/Cecil_Markowitz",
+    "aliases": [],
+    "character_type": "demigod",
+    "species": "demigod",
+    "status": "alive",
+    "greek_or_roman": "greek",
+    "affiliation": [
+      "camp_half_blood"
+    ],
+    "is_demigod": true,
+    "description": "Son of Hermes who sabotages one of Octavian's onagers with Nico, Will, and Lou Ellen.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "gender": "unknown",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "fatal_flaw": null,
+    "can_see_through_mist": false,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {},
+    "personality_traits": [],
+    "special_states": [],
+    "quote": null,
+    "lore_notes": null,
+    "mortal_parent_name": null
+  },
+  {
+    "name": "Michael Varus",
+    "expected_slug": "michael-varus",
+    "wiki_url": "https://riordan.fandom.com/wiki/Michael_Varus",
+    "aliases": [],
+    "character_type": "demigod",
+    "species": "demigod",
+    "status": "deceased",
+    "greek_or_roman": "roman",
+    "affiliation": [],
+    "is_demigod": true,
+    "description": "Former Camp Jupiter demigod and son of Janus, whose ghost Gaea brings to Odysseus' Palace; he wounds Jason with an Imperial Gold gladius before Piper defeats him.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ],
+    "gender": "unknown",
+    "age_first_appearance": null,
+    "empathy_link_slug": null,
+    "cabin_number": null,
+    "fatal_flaw": null,
+    "can_see_through_mist": false,
+    "has_adhd": false,
+    "has_dyslexia": false,
+    "is_big_three_child": false,
+    "is_hunter_of_artemis": false,
+    "is_oracle": false,
+    "is_possessed": false,
+    "appearance": {},
+    "personality_traits": [],
+    "special_states": [],
+    "quote": null,
+    "lore_notes": null,
     "mortal_parent_name": null
   }
 ]

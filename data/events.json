@@ -1841,7 +1841,7 @@
     "book_slug": "the-house-of-hades",
     "location_slug": "bologna",
     "significance": "Recovers Leo's magical toolbelt and provides an unexpected disturbance to Octavian's Roman army.",
-    "description": "Leo Valdez and Jason Grace chase the Kerkopes through Bologna to recover what they stole from the *Argo II*.",
+    "description": "Leo Valdez and Jason Grace chase the Kerkopes through Bologna to recover what they stole from the Argo II.",
     "participants": [
       {
         "type": "character",
@@ -2110,5 +2110,493 @@
         "slug": "damasen"
       }
     ]
+  },
+  {
+    "name": "Skirmish at Ithaca",
+    "expected_slug": "skirmish-at-ithaca",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "July",
+    "date_precision": "approximate",
+    "chronology_order": 550,
+    "book_slug": "the-blood-of-olympus",
+    "location_slug": "ithaca",
+    "description": "Jason, Piper, and Annabeth infiltrate Odysseus' Palace in disguise; a fight breaks out and Jason is wounded.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "antinous"
+      },
+      {
+        "type": "character",
+        "slug": "michael-varus"
+      }
+    ],
+    "casualties": [],
+    "significance": null
+  },
+  {
+    "name": "Capture of Nike at Olympia",
+    "expected_slug": "capture-of-nike-at-olympia",
+    "wiki_url": null,
+    "event_type": "quest_event",
+    "in_universe_timeframe": "July",
+    "date_precision": "approximate",
+    "chronology_order": 560,
+    "book_slug": "the-blood-of-olympus",
+    "location_slug": "olympia",
+    "description": "Percy, Leo, Hazel, and Frank defeat the Nikai and subdue Nike at Olympia.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "god",
+        "slug": "nike"
+      }
+    ],
+    "casualties": [],
+    "significance": null
+  },
+  {
+    "name": "Battle of Sparta",
+    "expected_slug": "battle-of-sparta",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "July",
+    "date_precision": "approximate",
+    "chronology_order": 570,
+    "book_slug": "the-blood-of-olympus",
+    "location_slug": "sparta",
+    "description": "Piper and Annabeth fight Mimas in the Temple of Fear; Piper frees the makhai and kills him.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "monster",
+        "slug": "mimas"
+      }
+    ],
+    "casualties": [],
+    "significance": null
+  },
+  {
+    "name": "Battle of Old San Juan",
+    "expected_slug": "battle-of-old-san-juan",
+    "wiki_url": "https://riordan.fandom.com/wiki/Battle_of_Old_San_Juan",
+    "event_type": "battle",
+    "in_universe_timeframe": "July",
+    "date_precision": "approximate",
+    "chronology_order": 580,
+    "book_slug": "the-blood-of-olympus",
+    "location_slug": "san-juan",
+    "description": "Orion breaks into the Amazons' base in San Juan and kills Hunters and Amazons.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano"
+      },
+      {
+        "type": "character",
+        "slug": "thalia-grace"
+      },
+      {
+        "type": "character",
+        "slug": "hylla-ramirez-arellano"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "character",
+        "slug": "gleeson-hedge"
+      },
+      {
+        "type": "character",
+        "slug": "phoebe-hunter"
+      },
+      {
+        "type": "character",
+        "slug": "kinzie"
+      },
+      {
+        "type": "monster",
+        "slug": "orion"
+      }
+    ],
+    "casualties": [
+      {
+        "type": "character",
+        "slug": "phoebe-hunter"
+      }
+    ],
+    "significance": null
+  },
+  {
+    "name": "Confrontation at Buford",
+    "expected_slug": "confrontation-at-buford",
+    "wiki_url": null,
+    "event_type": "battle",
+    "in_universe_timeframe": "July",
+    "date_precision": "approximate",
+    "chronology_order": 590,
+    "book_slug": "the-blood-of-olympus",
+    "location_slug": "buford-south-carolina",
+    "description": "Bryce tries to take Reyna to Octavian; Nico turns Bryce into a ghost and sends him to the Underworld.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano"
+      },
+      {
+        "type": "character",
+        "slug": "gleeson-hedge"
+      },
+      {
+        "type": "character",
+        "slug": "bryce-lawrence"
+      }
+    ],
+    "casualties": [
+      {
+        "type": "character",
+        "slug": "bryce-lawrence"
+      }
+    ],
+    "significance": null
+  },
+  {
+    "name": "Acquisition of the Physician's Cure",
+    "expected_slug": "acquisition-of-the-physicians-cure",
+    "wiki_url": null,
+    "event_type": "quest_event",
+    "in_universe_timeframe": "July",
+    "date_precision": "approximate",
+    "chronology_order": 600,
+    "book_slug": "the-blood-of-olympus",
+    "location_slug": "epidaurus",
+    "description": "Leo, Piper, and Jason meet Asclepius at Epidaurus to make the Physician’s Cure.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "god",
+        "slug": "asclepius"
+      }
+    ],
+    "casualties": [],
+    "significance": null
+  },
+  {
+    "name": "Battle of the Acropolis",
+    "expected_slug": "battle-of-the-acropolis",
+    "wiki_url": "https://riordan.fandom.com/wiki/Battle_of_the_Acropolis",
+    "event_type": "battle",
+    "in_universe_timeframe": "August 1",
+    "date_precision": "exact",
+    "chronology_order": 610,
+    "book_slug": "the-blood-of-olympus",
+    "location_slug": "acropolis-of-athens",
+    "description": "The Seven and the Olympian gods fight the Giants at the Acropolis.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "percy-jackson"
+      },
+      {
+        "type": "character",
+        "slug": "annabeth-chase"
+      },
+      {
+        "type": "character",
+        "slug": "frank-zhang"
+      },
+      {
+        "type": "character",
+        "slug": "hazel-levesque"
+      },
+      {
+        "type": "god",
+        "slug": "zeus"
+      },
+      {
+        "type": "god",
+        "slug": "athena"
+      },
+      {
+        "type": "god",
+        "slug": "poseidon"
+      },
+      {
+        "type": "god",
+        "slug": "hermes"
+      },
+      {
+        "type": "god",
+        "slug": "aphrodite"
+      },
+      {
+        "type": "god",
+        "slug": "hades"
+      },
+      {
+        "type": "monster",
+        "slug": "porphyrion"
+      },
+      {
+        "type": "monster",
+        "slug": "enceladus"
+      },
+      {
+        "type": "monster",
+        "slug": "periboia"
+      },
+      {
+        "type": "monster",
+        "slug": "thoon"
+      },
+      {
+        "type": "monster",
+        "slug": "hippolytos"
+      },
+      {
+        "type": "monster",
+        "slug": "otis"
+      },
+      {
+        "type": "monster",
+        "slug": "ephialtes"
+      },
+      {
+        "type": "monster",
+        "slug": "alcyoneus"
+      },
+      {
+        "type": "monster",
+        "slug": "kekrops"
+      }
+    ],
+    "casualties": [
+      {
+        "type": "monster",
+        "slug": "porphyrion"
+      },
+      {
+        "type": "monster",
+        "slug": "enceladus"
+      },
+      {
+        "type": "monster",
+        "slug": "periboia"
+      },
+      {
+        "type": "monster",
+        "slug": "thoon"
+      },
+      {
+        "type": "monster",
+        "slug": "hippolytos"
+      },
+      {
+        "type": "monster",
+        "slug": "otis"
+      },
+      {
+        "type": "monster",
+        "slug": "ephialtes"
+      },
+      {
+        "type": "monster",
+        "slug": "alcyoneus"
+      }
+    ],
+    "significance": null
+  },
+  {
+    "name": "Siege of Camp Half-Blood",
+    "expected_slug": "siege-of-camp-half-blood",
+    "wiki_url": "https://riordan.fandom.com/wiki/Siege_of_Camp_Half-Blood",
+    "event_type": "battle",
+    "in_universe_timeframe": "August 1",
+    "date_precision": "exact",
+    "chronology_order": 620,
+    "book_slug": "the-blood-of-olympus",
+    "location_slug": "camp-half-blood",
+    "description": "The Romans besiege Camp Half-Blood with onagers until both sides unite against Gaea.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "octavian"
+      },
+      {
+        "type": "character",
+        "slug": "chiron"
+      },
+      {
+        "type": "character",
+        "slug": "tyson"
+      },
+      {
+        "type": "character",
+        "slug": "grover-underwood"
+      },
+      {
+        "type": "character",
+        "slug": "nico-di-angelo"
+      },
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano"
+      },
+      {
+        "type": "character",
+        "slug": "gleeson-hedge"
+      },
+      {
+        "type": "character",
+        "slug": "will-solace"
+      },
+      {
+        "type": "character",
+        "slug": "lou-ellen-blackstone"
+      },
+      {
+        "type": "character",
+        "slug": "cecil-markowitz"
+      },
+      {
+        "type": "character",
+        "slug": "dakota"
+      },
+      {
+        "type": "character",
+        "slug": "leila"
+      },
+      {
+        "type": "character",
+        "slug": "michael-kahale"
+      }
+    ],
+    "casualties": [],
+    "significance": null
+  },
+  {
+    "name": "Battle of Half-Blood Hill",
+    "expected_slug": "battle-of-half-blood-hill",
+    "wiki_url": "https://riordan.fandom.com/wiki/Battle_of_Half-Blood_Hill",
+    "event_type": "battle",
+    "in_universe_timeframe": "August 1",
+    "date_precision": "exact",
+    "chronology_order": 630,
+    "book_slug": "the-blood-of-olympus",
+    "location_slug": "camp-half-blood",
+    "description": "Leo and Festus scatter Gaea above Camp Half-Blood; Octavian dies and Leo is revived with the Physician's Cure.",
+    "participants": [
+      {
+        "type": "character",
+        "slug": "leo-valdez"
+      },
+      {
+        "type": "character",
+        "slug": "jason-grace"
+      },
+      {
+        "type": "character",
+        "slug": "piper-mclean"
+      },
+      {
+        "type": "character",
+        "slug": "reyna-avila-ramirez-arellano"
+      },
+      {
+        "type": "character",
+        "slug": "chiron"
+      },
+      {
+        "type": "character",
+        "slug": "tyson"
+      },
+      {
+        "type": "character",
+        "slug": "grover-underwood"
+      },
+      {
+        "type": "character",
+        "slug": "octavian"
+      },
+      {
+        "type": "monster",
+        "slug": "bronze-dragon"
+      },
+      {
+        "type": "god",
+        "slug": "gaea"
+      }
+    ],
+    "casualties": [
+      {
+        "type": "character",
+        "slug": "octavian"
+      }
+    ],
+    "significance": null
   }
 ]

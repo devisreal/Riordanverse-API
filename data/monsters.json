@@ -1508,7 +1508,8 @@
     "disguise_form": "Wilderness School student in a denim jacket",
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
-      "the-lost-hero"
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ],
     "description": "A rogue storm spirit (ventus) disguised as a Wilderness School student who ambushes Jason, Piper, and Leo on the Grand Canyon Skywalk."
   },
@@ -1556,5 +1557,53 @@
       "the-house-of-hades"
     ],
     "description": "The twin dwarf thieves Akmon and Passalos, who rob the Argo II in Bologna."
+  },
+  {
+    "name": "Kekrops",
+    "expected_slug": "kekrops",
+    "wiki_url": "https://riordan.fandom.com/wiki/Kekrops",
+    "aliases": [
+      "King Kekrops"
+    ],
+    "monster_type": "hybrid_monster",
+    "allegiance": "gaea_army",
+    "origin_myth": null,
+    "physical_description": null,
+    "abilities": [],
+    "weaknesses": [],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": null,
+    "parent_entity": "Gaea",
+    "description": "Half-man, half-snake first king of Athens and king of the gemini; he offers to guide the demigods to the Acropolis but serves Gaea, until Piper’s singing makes him lead them there.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ]
+  },
+  {
+    "name": "Hippolytos",
+    "expected_slug": "hippolytos",
+    "wiki_url": "https://riordan.fandom.com/wiki/Hippolytos_(Giant)",
+    "aliases": [
+      "Hermes's Bane"
+    ],
+    "monster_type": "giant",
+    "allegiance": "gaea_army",
+    "origin_myth": null,
+    "physical_description": null,
+    "abilities": [],
+    "weaknesses": [],
+    "notable_victims": [],
+    "can_reform": true,
+    "reform_time": null,
+    "reform_location": "Tartarus",
+    "parent_entity": "Gaea and Tartarus",
+    "description": "The Giant born to oppose Hermes, killed at the Acropolis by Hermes and some of the Seven, and sent back to Tartarus.",
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ]
   }
 ]

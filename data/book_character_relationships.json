@@ -1131,6 +1131,10 @@
       {
         "type": "character",
         "slug": "octavian"
+      },
+      {
+        "type": "character",
+        "slug": "gleeson-hedge"
       }
     ],
     "antagonists": [
@@ -1189,6 +1193,14 @@
       {
         "type": "character",
         "slug": "bryce-lawrence"
+      },
+      {
+        "type": "monster",
+        "slug": "kekrops"
+      },
+      {
+        "type": "monster",
+        "slug": "hippolytos"
       }
     ]
   },

@@ -716,7 +716,8 @@
       "the-demigod-files",
       "percy-jacksons-greek-gods",
       "the-son-of-neptune",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "helm-of-darkness",
@@ -1125,7 +1126,8 @@
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
       "the-house-of-hades",
-      "son-of-magic"
+      "son-of-magic",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "strophalos"
@@ -1647,7 +1649,8 @@
     "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-gods",
-      "the-lost-hero"
+      "the-lost-hero",
+      "the-blood-of-olympus"
     ],
     "weapon_slugs": [
       "ice-sword-of-boreas"
@@ -2300,7 +2303,8 @@
     "weapon_slugs": [],
     "first_appearance_book_slug": "the-house-of-hades",
     "books_appeared_in_slugs": [
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -2360,5 +2364,61 @@
       "the-house-of-hades"
     ],
     "weapon_slugs": []
+  },
+  {
+    "name": "Asclepius",
+    "expected_slug": "asclepius",
+    "wiki_url": "https://riordan.fandom.com/wiki/Asclepius",
+    "roman_name": null,
+    "mythology": "greek",
+    "tier": "minor",
+    "affiliation": "neutral",
+    "oath_status": "not_applicable",
+    "domains": [],
+    "symbols": [],
+    "sacred_animals": [],
+    "sacred_plants": [],
+    "sacred_items": [],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "greek_aspect_personality": null,
+    "roman_aspect_personality": null,
+    "roman_only": false,
+    "home": "The Asclepion, Epidaurus",
+    "description": "God of medicine and son of Apollo; he meets Leo, Piper, and Jason, cures Jason's shortsightedness, and makes the Physician's Cure.",
+    "weapon_slugs": [],
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ]
+  },
+  {
+    "name": "Kymopoleia",
+    "expected_slug": "kymopoleia",
+    "wiki_url": "https://riordan.fandom.com/wiki/Kymopoleia",
+    "roman_name": null,
+    "mythology": "greek",
+    "tier": "minor",
+    "affiliation": "neutral",
+    "oath_status": "not_applicable",
+    "domains": [],
+    "symbols": [],
+    "sacred_animals": [],
+    "sacred_plants": [],
+    "sacred_items": [],
+    "cabin_number": null,
+    "has_cabin": false,
+    "is_big_three": false,
+    "greek_aspect_personality": null,
+    "roman_aspect_personality": null,
+    "roman_only": false,
+    "home": "Ruins of Poseidon's former palaces",
+    "description": "Goddess of violent storms and daughter of Poseidon and Amphitrite; at Polybotes’ urging she attacks the Argo II with storm spirits, then turns on him after Jason promises recognition.",
+    "weapon_slugs": [],
+    "first_appearance_book_slug": "the-blood-of-olympus",
+    "books_appeared_in_slugs": [
+      "the-blood-of-olympus"
+    ]
   }
 ]

@@ -37,8 +37,8 @@ class SeedCharactersCommandTests(TestCase):
             phaethon.special_states,
             ["Struck down by Zeus's lightning bolt to stop the sun chariot from burning the Earth"],
         )
-        self.assertEqual(Character.objects.count(), 139)
-        self.assertEqual(Character.objects.filter(wiki_url__isnull=False).count(), 120)
+        self.assertEqual(Character.objects.count(), 144)
+        self.assertEqual(Character.objects.filter(wiki_url__isnull=False).count(), 125)
         leila = Character.objects.get(slug='leila')
         self.assertEqual(leila.first_appearance_book.slug, 'the-house-of-hades')
         midas = Character.objects.get(slug='midas')
@@ -46,6 +46,7 @@ class SeedCharactersCommandTests(TestCase):
         self.assertEqual(midas.species, 'demigod')
         self.assertTrue(midas.is_demigod)
         self.assertEqual(Character.objects.get(slug='phoebe-hunter').name, 'Phoebe')
+        self.assertEqual(Character.objects.get(slug='phoebe-hunter').status, 'deceased')
         self.assertEqual(
             Character.objects.get(slug='mrs-oleary').wiki_url,
             "https://riordan.fandom.com/wiki/Mrs._O'Leary",
@@ -68,9 +69,9 @@ class SeedCharactersCommandTests(TestCase):
 
         rerun_output = StringIO()
         call_command('seed_characters', stdout=rerun_output)
-        self.assertEqual(Character.objects.count(), 139)
+        self.assertEqual(Character.objects.count(), 144)
         self.assertIn(
-            'Characters seeded: 0 created, 139 updated, 0 errors.', rerun_output.getvalue()
+            'Characters seeded: 0 created, 144 updated, 0 errors.', rerun_output.getvalue()
         )
 
     def test_missing_wiki_url_does_not_clear_existing_value(self):

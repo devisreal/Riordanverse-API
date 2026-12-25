@@ -3204,5 +3204,75 @@
     "to_type": "god",
     "to_slug": "favonius",
     "relationship_type": "sibling_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "apollo",
+    "to_type": "god",
+    "to_slug": "asclepius",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "poseidon",
+    "to_type": "god",
+    "to_slug": "kymopoleia",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "amphitrite",
+    "to_type": "god",
+    "to_slug": "kymopoleia",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "aphrodite",
+    "to_type": "character",
+    "to_slug": "michael-kahale",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "hecate",
+    "to_type": "character",
+    "to_slug": "lou-ellen-blackstone",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "hermes",
+    "to_type": "character",
+    "to_slug": "cecil-markowitz",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "janus",
+    "to_type": "character",
+    "to_slug": "michael-varus",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "gaea",
+    "to_type": "monster",
+    "to_slug": "kekrops",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "gaea",
+    "to_type": "monster",
+    "to_slug": "hippolytos",
+    "relationship_type": "parent_of"
+  },
+  {
+    "from_type": "god",
+    "from_slug": "tartarus",
+    "to_type": "monster",
+    "to_slug": "hippolytos",
+    "relationship_type": "parent_of"
   }
 ]
