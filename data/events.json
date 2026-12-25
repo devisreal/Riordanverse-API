@@ -1316,7 +1316,7 @@
     "chronology_order": 320,
     "book_slug": "the-son-of-neptune",
     "location_slug": "the-caldecott-tunnel",
-    "significance": "Introduces Percy to the Roman demigods and establishes Juno’s presence at Camp Jupiter.",
+    "significance": "Introduces Percy to the Roman demigods and establishes Juno's presence at Camp Jupiter.",
     "description": "Percy arrives at the Caldecott Tunnel fleeing the Gorgons Stheno and Euryale while carrying Juno.",
     "participants": [
       {
@@ -1573,7 +1573,7 @@
     "book_slug": "the-mark-of-athena",
     "location_slug": "camp-jupiter",
     "significance": "Forces the Seven to flee aboard the Argo II and breaks the peace treaty.",
-    "description": "Leo is possessed by an eidolon and fires the Argo II’s ballistae at Camp Jupiter.",
+    "description": "Leo is possessed by an eidolon and fires the Argo II's ballistae at Camp Jupiter.",
     "participants": [
       {
         "type": "character",
@@ -1640,7 +1640,7 @@
     "chronology_order": 410,
     "book_slug": "the-mark-of-athena",
     "location_slug": "argo-ii",
-    "significance": "Saves the Seven from capture by Chrysaor’s pirate fleet.",
+    "significance": "Saves the Seven from capture by Chrysaor's pirate fleet.",
     "description": "Piper tricks Chrysaor and his pirate crew, driving them off the Argo II.",
     "participants": [
       {
@@ -1672,8 +1672,8 @@
     "chronology_order": 420,
     "book_slug": "the-mark-of-athena",
     "location_slug": "georgia-aquarium",
-    "significance": "Reveals Nico’s captivity and Gaea’s plan for sacrifices in Rome.",
-    "description": "The demigods escape Phorcys and Ceto’s subterranean sea display and learn Nico is held in Rome.",
+    "significance": "Reveals Nico's captivity and Gaea's plan for sacrifices in Rome.",
+    "description": "The demigods escape Phorcys and Ceto's subterranean sea display and learn Nico is held in Rome.",
     "participants": [
       {
         "type": "character",
@@ -1745,7 +1745,7 @@
     "book_slug": "the-mark-of-athena",
     "location_slug": "pillars-of-hercules",
     "significance": "Grants safe passage through the Straits of Gibraltar.",
-    "description": "Piper takes Achelous’s second horn to satisfy Heracles and creates the Cornucopia.",
+    "description": "Piper takes Achelous's second horn to satisfy Heracles and creates the Cornucopia.",
     "participants": [
       {
         "type": "character",
@@ -1821,7 +1821,7 @@
     "book_slug": "the-mark-of-athena",
     "location_slug": "athena-parthenos-shrine",
     "significance": "Recovers the Athena Parthenos and sends Percy and Annabeth into Tartarus.",
-    "description": "Annabeth tricks Arachne into weaving a trap; the Athena Parthenos is recovered as Arachne’s silk pulls Percy and Annabeth into Tartarus.",
+    "description": "Annabeth tricks Arachne into weaving a trap; the Athena Parthenos is recovered as Arachne's silk pulls Percy and Annabeth into Tartarus.",
     "participants": [
       {
         "type": "character",
@@ -2323,7 +2323,7 @@
     "chronology_order": 600,
     "book_slug": "the-blood-of-olympus",
     "location_slug": "epidaurus",
-    "description": "Leo, Piper, and Jason meet Asclepius at Epidaurus to make the Physician’s Cure.",
+    "description": "Leo, Piper, and Jason meet Asclepius at Epidaurus to make the Physician's Cure.",
     "participants": [
       {
         "type": "character",

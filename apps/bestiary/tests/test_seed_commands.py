@@ -172,7 +172,7 @@ class MonsterSeedCommandTests(TestCase):
         call_command('seed_monsters', stdout=output)
 
         self.assertEqual(Monster.objects.count(), 52)
-        self.assertEqual(Monster.objects.filter(wiki_url__isnull=False).count(), 51)
+        self.assertEqual(Monster.objects.filter(wiki_url__isnull=False).count(), 52)
         self.assertIsNone(Monster.objects.get(slug='ma-gasket').parent_entity)
         self.assertEqual(Monster.objects.get(slug='sump').parent_entity, 'Ma Gasket')
         self.assertEqual(Monster.objects.get(slug='torque').parent_entity, 'Ma Gasket')

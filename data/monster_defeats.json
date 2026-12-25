@@ -245,7 +245,7 @@
       "terminus"
     ],
     "book_slug": "the-son-of-neptune",
-    "method": "Percy drives Riptide into his chest and smashes him with the broken head of Terminus’s statue.",
+    "method": "Percy drives Riptide into his chest and smashes him with the broken head of Terminus's statue.",
     "is_myth": false
   },
   {
@@ -253,7 +253,7 @@
     "defeated_by_slug": "hazel-levesque",
     "god_slugs": [],
     "book_slug": "the-son-of-neptune",
-    "method": "Frank drags him across the border into Canada with Arion’s help, and Hazel decapitates him.",
+    "method": "Frank drags him across the border into Canada with Arion's help, and Hazel decapitates him.",
     "is_myth": false
   },
   {
@@ -299,7 +299,7 @@
       "hecate"
     ],
     "book_slug": "the-house-of-hades",
-    "method": "Hecate kills him in the House of Hades with Hazel’s help.",
+    "method": "Hecate kills him in the House of Hades with Hazel's help.",
     "is_myth": false
   },
   {
@@ -388,7 +388,7 @@
     "defeated_by_slug": "nico-di-angelo",
     "god_slugs": [],
     "book_slug": "the-blood-of-olympus",
-    "method": "In Évora, Nico stabs him in the heart with Reyna’s silver knife.",
+    "method": "In Évora, Nico stabs him in the heart with Reyna's silver knife.",
     "is_myth": false
   }
 ]

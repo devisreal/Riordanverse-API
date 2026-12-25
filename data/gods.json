@@ -657,8 +657,7 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-mark-of-athena",
-      "the-blood-of-olympus"
+      "the-mark-of-athena"
     ],
     "weapon_slugs": [
       "thyrsus"
@@ -900,8 +899,7 @@
     "description": "God of Sleep. Son of Nyx and twin brother of Thanatos. Divine parent of Clovis and Cabin 15 campers.",
     "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
-      "the-last-olympian",
-      "the-blood-of-olympus"
+      "the-last-olympian"
     ],
     "weapon_slugs": []
   },
@@ -1039,7 +1037,7 @@
   {
     "name": "Tyche",
     "expected_slug": "tyche",
-    "wiki_url": "https://riordan.fandom.com/wiki/Tyche",
+    "wiki_url": "https://riordan.fandom.com/wiki/List_of_Mentioned_Characters#Tyche",
     "roman_name": "Fortuna",
     "mythology": "greek",
     "tier": "minor",
@@ -1560,7 +1558,7 @@
     "roman_only": false,
     "home": "The Earth itself",
     "description": "Primordial goddess of the Earth, mother of Titans, Cyclopes, Giants, and Hekatonkheires.",
-    "first_appearance_book_slug": "percy-jacksons-greek-gods",
+    "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-gods",
       "percy-jacksons-greek-heroes",
@@ -1646,7 +1644,7 @@
     "roman_only": false,
     "home": "Thrace / Quebec Palace",
     "description": "Anemoi god of the North Wind and Winter. Father of Khione, Zethes, and Calais.",
-    "first_appearance_book_slug": "percy-jacksons-greek-gods",
+    "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-gods",
       "the-lost-hero",
@@ -1686,7 +1684,7 @@
     "roman_only": false,
     "home": "Boreas's Ice Palace",
     "description": "Goddess of Snow and Ice, daughter of Boreas. Viciously opposes the Olympians in favor of cold chaos.",
-    "first_appearance_book_slug": "percy-jacksons-greek-gods",
+    "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-gods",
       "the-lost-hero",
@@ -1739,12 +1737,13 @@
     "character_type": "god",
     "tier": "minor",
     "description": "Ancient sea god of the hidden dangers of the deep, husband of Ceto, and father of monsters.",
-    "first_appearance_book_slug": "percy-jacksons-greek-gods",
+    "first_appearance_book_slug": "the-mark-of-athena",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-gods",
       "the-mark-of-athena"
     ],
-    "wiki_url": "https://riordan.fandom.com/wiki/Phorcys"
+    "wiki_url": "https://riordan.fandom.com/wiki/Phorcys",
+    "oath_status": "not_applicable"
   },
   {
     "name": "Ceto",
@@ -1752,12 +1751,13 @@
     "character_type": "god",
     "tier": "minor",
     "description": "Ancient sea goddess of sea monsters, wife of Phorcys, and mother of Echidna, Medusa, and Ladon.",
-    "first_appearance_book_slug": "percy-jacksons-greek-gods",
+    "first_appearance_book_slug": "the-mark-of-athena",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-gods",
       "the-mark-of-athena"
     ],
-    "wiki_url": "https://riordan.fandom.com/wiki/Keto"
+    "wiki_url": "https://riordan.fandom.com/wiki/Keto",
+    "oath_status": "not_applicable"
   },
   {
     "name": "Maia",
@@ -1769,7 +1769,8 @@
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-gods"
     ],
-    "wiki_url": "https://riordan.fandom.com/wiki/Maia"
+    "wiki_url": "https://riordan.fandom.com/wiki/Maia",
+    "oath_status": "not_applicable"
   },
   {
     "name": "Calliope",
@@ -1780,12 +1781,13 @@
     "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-gods"
-    ]
+    ],
+    "oath_status": "not_applicable"
   },
   {
     "name": "Bellona",
     "expected_slug": "bellona",
-    "wiki_url": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Bellona",
     "roman_name": "Bellona",
     "mythology": "roman",
     "tier": "minor",
@@ -1853,8 +1855,7 @@
     "description": "The immortal Roman wolf goddess who trains young Roman demigods at the Wolf House before sending them to Camp Jupiter.",
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
-      "the-lost-hero",
-      "the-son-of-neptune"
+      "the-lost-hero"
     ],
     "weapon_slugs": []
   },
@@ -2120,7 +2121,7 @@
     "cabin_number": null,
     "has_cabin": false,
     "is_big_three": false,
-    "oath_status": "exempt",
+    "oath_status": "not_applicable",
     "greek_aspect_personality": null,
     "roman_aspect_personality": null,
     "roman_only": true,
@@ -2149,12 +2150,12 @@
     "cabin_number": null,
     "has_cabin": false,
     "is_big_three": false,
-    "oath_status": "exempt",
+    "oath_status": "not_applicable",
     "greek_aspect_personality": null,
     "roman_aspect_personality": null,
     "roman_only": false,
     "home": null,
-    "description": "The Greek river god, son of Oceanus and Tethys, whose second horn Piper takes at Heracles’s request.",
+    "description": "The Greek river god, son of Oceanus and Tethys, whose second horn Piper takes at Heracles's request.",
     "first_appearance_book_slug": "the-mark-of-athena",
     "books_appeared_in_slugs": [
       "the-mark-of-athena"
@@ -2267,7 +2268,8 @@
     "weapon_slugs": [],
     "first_appearance_book_slug": "the-house-of-hades",
     "books_appeared_in_slugs": [
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "the-blood-of-olympus"
     ]
   },
   {
@@ -2414,7 +2416,7 @@
     "roman_aspect_personality": null,
     "roman_only": false,
     "home": "Ruins of Poseidon's former palaces",
-    "description": "Goddess of violent storms and daughter of Poseidon and Amphitrite; at Polybotes’ urging she attacks the Argo II with storm spirits, then turns on him after Jason promises recognition.",
+    "description": "Goddess of violent storms and daughter of Poseidon and Amphitrite; at Polybotes' urging she attacks the Argo II with storm spirits, then turns on him after Jason promises recognition. Poseidon married her off to Briares, the Hundred-Handed One, against her will.",
     "weapon_slugs": [],
     "first_appearance_book_slug": "the-blood-of-olympus",
     "books_appeared_in_slugs": [

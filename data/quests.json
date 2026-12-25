@@ -572,7 +572,7 @@
     "book_slug": "the-son-of-neptune",
     "prophecy_slug": "the-son-of-neptune-prophecy",
     "led_by_slug": "frank-zhang",
-    "objective": "Travel to Alaska, free Thanatos, recover the Twelfth Legion’s eagle, and return to defend Camp Jupiter.",
+    "objective": "Travel to Alaska, free Thanatos, recover the Twelfth Legion's eagle, and return to defend Camp Jupiter.",
     "initiated_by": "ares",
     "location_slugs": [
       "camp-jupiter",
@@ -595,7 +595,7 @@
       "gorgon-blood",
       "twelfth-legions-eagle"
     ],
-    "description": "Frank, Percy, and Hazel travel to Alaska to free Thanatos and recover the legion’s eagle.",
+    "description": "Frank, Percy, and Hazel travel to Alaska to free Thanatos and recover the legion's eagle.",
     "participants": [
       {
         "type": "character",
@@ -644,7 +644,7 @@
       "katoptris",
       "riptide"
     ],
-    "description": "Annabeth’s solo quest through Rome to recover the Athena Parthenos.",
+    "description": "Annabeth's solo quest through Rome to recover the Athena Parthenos.",
     "participants": [
       {
         "type": "character",
@@ -794,7 +794,7 @@
     "book_slug": "the-blood-of-olympus",
     "prophecy_slug": null,
     "led_by_slug": null,
-    "objective": "Make the Physician’s Cure, to bring back whichever of the Seven dies stopping Gaea.",
+    "objective": "Make the Physician's Cure, to bring back whichever of the Seven dies stopping Gaea.",
     "initiated_by": "nike",
     "location_slugs": [
       "argo-ii",
@@ -810,7 +810,7 @@
       "physicians-cure",
       "cornucopia"
     ],
-    "description": "The Seven seek the ingredients and make the Physician’s Cure so a fallen member can be brought back after stopping Gaea.",
+    "description": "The Seven seek the ingredients and make the Physician's Cure so a fallen member can be brought back after stopping Gaea.",
     "participants": [
       {
         "type": "character",

@@ -258,7 +258,8 @@
     "first_appearance_book_slug": "the-lightning-thief",
     "books_appeared_in_slugs": [
       "the-lightning-thief",
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "the-son-of-neptune"
     ],
     "description": "Massive three-headed guard dog of the Underworld who guards the entrance to Erebos. Befriended by Annabeth Chase with a red rubber ball."
   },
@@ -401,7 +402,7 @@
   {
     "name": "Dr. Thorn",
     "expected_slug": "dr-thorn",
-    "wiki_url": "https://riordan.fandom.com/wiki/Dr._Thorn",
+    "wiki_url": "https://riordan.fandom.com/wiki/Manticore",
     "aliases": [
       "The Manticore"
     ],
@@ -668,7 +669,8 @@
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
       "the-battle-of-the-labyrinth",
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "the-house-of-hades"
     ],
     "description": "Three-bodied rancher giant who managed the Triple-G Ranch in Texas and sold flesh-eating cattle to Kronos's army before Percy shot him through all three hearts."
   },
@@ -768,13 +770,12 @@
     "spoils_of_war": "Hermes Caduceus (recovered)",
     "parent_entity": "Hephaestus",
     "disguise_form": null,
-    "first_appearance_book_slug": "the-demigod-files",
+    "first_appearance_book_slug": "percy-jackson-and-the-staff-of-hermes",
     "books_appeared_in_slugs": [
-      "the-demigod-files",
       "percy-jacksons-greek-heroes",
       "percy-jackson-and-the-staff-of-hermes"
     ],
-    "description": "Fire-breathing giant who steals Hermes's caduceus in 'The Staff of Serapis' / 'The Demigod Files'. Slain by Percy Jackson and Annabeth Chase."
+    "description": "Fire-breathing giant who steals Hermes's caduceus in 'The Staff of Hermes'. Slain by Percy Jackson and Annabeth Chase."
   },
   {
     "name": "Festus",
@@ -808,7 +809,7 @@
   {
     "name": "Talos",
     "expected_slug": "talos",
-    "wiki_url": "https://riordan.fandom.com/wiki/Talos",
+    "wiki_url": "https://riordan.fandom.com/wiki/Talos_(prototype)",
     "aliases": [
       "Talos Automaton"
     ],
@@ -872,7 +873,7 @@
     "expected_slug": "stheno",
     "monster_type": "gorgon",
     "description": "Immortal Gorgon, sister of Medusa and Euryale, with brass hands, sharp fangs, and living green snakes for hair.",
-    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
+    "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-heroes",
       "the-son-of-neptune"
@@ -884,7 +885,7 @@
     "expected_slug": "euryale",
     "monster_type": "gorgon",
     "description": "Immortal Gorgon, sister of Medusa and Stheno, known for her bellowing brass roar and venomous serpent hair.",
-    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
+    "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-heroes",
       "the-son-of-neptune"
@@ -894,7 +895,7 @@
   {
     "name": "Lamia",
     "expected_slug": "lamia",
-    "wiki_url": null,
+    "wiki_url": "https://riordan.fandom.com/wiki/Lamia",
     "monster_type": "hybrid_monster",
     "description": "An ancient queen of Libya and monstrous daughter of Hecate who relentlessly hunts demigods under Gaea's authority.",
     "first_appearance_book_slug": "son-of-magic",
@@ -1575,7 +1576,7 @@
     "reform_time": null,
     "reform_location": null,
     "parent_entity": "Gaea",
-    "description": "Half-man, half-snake first king of Athens and king of the gemini; he offers to guide the demigods to the Acropolis but serves Gaea, until Piper’s singing makes him lead them there.",
+    "description": "Half-man, half-snake first king of Athens and king of the gemini; he offers to guide the demigods to the Acropolis but serves Gaea, until Piper's singing makes him lead them there.",
     "first_appearance_book_slug": "the-blood-of-olympus",
     "books_appeared_in_slugs": [
       "the-blood-of-olympus"
