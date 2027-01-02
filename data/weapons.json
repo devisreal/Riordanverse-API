@@ -39,15 +39,15 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files",
       "percy-jackson-and-the-singer-of-apollo",
-      "percy-jacksons-greek-gods",
-      "percy-jacksons-greek-heroes",
       "the-son-of-neptune",
       "percy-jackson-and-the-staff-of-hermes",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "percy-jackson-and-the-stolen-chariot",
+      "percy-jackson-and-the-bronze-dragon",
+      "percy-jackson-and-the-sword-of-hades"
     ]
   },
   {
@@ -86,11 +86,11 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files",
       "the-lost-hero",
       "the-diary-of-luke-castellan",
       "percy-jackson-and-the-staff-of-hermes",
-      "the-mark-of-athena"
+      "the-mark-of-athena",
+      "percy-jackson-and-the-bronze-dragon"
     ]
   },
   {
@@ -125,12 +125,13 @@
     "owner_primary_titan_slug": null,
     "forged_by_god_slug": "hephaestus",
     "forged_by_character_slug": null,
-    "first_appearance_book_slug": "the-titans-curse",
+    "first_appearance_book_slug": "the-sea-of-monsters",
     "books_appeared_in_slugs": [
       "the-titans-curse",
       "the-last-olympian",
       "the-diary-of-luke-castellan",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "the-sea-of-monsters"
     ]
   },
   {
@@ -166,11 +167,11 @@
     "books_appeared_in_slugs": [
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files",
       "the-son-of-neptune",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "percy-jackson-and-the-sword-of-hades"
     ]
   },
   {
@@ -210,7 +211,9 @@
     "books_appeared_in_slugs": [
       "the-lightning-thief",
       "percy-jacksons-greek-gods",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-titans-curse",
+      "the-last-olympian"
     ]
   },
   {
@@ -248,7 +251,8 @@
     "first_appearance_book_slug": "the-lightning-thief",
     "books_appeared_in_slugs": [
       "the-lightning-thief",
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "the-last-olympian"
     ]
   },
   {
@@ -285,7 +289,8 @@
       "the-lightning-thief",
       "the-last-olympian",
       "percy-jacksons-greek-gods",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-titans-curse"
     ]
   },
   {
@@ -323,8 +328,8 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files",
-      "the-mark-of-athena"
+      "the-mark-of-athena",
+      "percy-jackson-and-the-bronze-dragon"
     ]
   },
   {
@@ -360,7 +365,8 @@
       "the-lightning-thief",
       "the-sea-of-monsters",
       "the-titans-curse",
-      "the-battle-of-the-labyrinth"
+      "the-battle-of-the-labyrinth",
+      "the-last-olympian"
     ]
   },
   {
@@ -431,8 +437,7 @@
     "first_appearance_book_slug": "the-lightning-thief",
     "books_appeared_in_slugs": [
       "the-lightning-thief",
-      "the-sea-of-monsters",
-      "the-demigod-files"
+      "the-last-olympian"
     ]
   },
   {
@@ -531,9 +536,10 @@
     "owner_primary_titan_slug": null,
     "forged_by_god_slug": "hephaestus",
     "forged_by_character_slug": null,
-    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
+    "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "percy-jacksons-greek-gods"
     ]
   },
   {
@@ -641,7 +647,8 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-lost-hero"
+      "the-lost-hero",
+      "percy-jacksons-greek-heroes"
     ]
   },
   {
@@ -858,9 +865,10 @@
     "owner_primary_titan_slug": null,
     "forged_by_god_slug": null,
     "forged_by_character_slug": null,
-    "first_appearance_book_slug": "the-demigod-files",
+    "first_appearance_book_slug": "percy-jackson-and-the-sword-of-hades",
     "books_appeared_in_slugs": [
-      "the-demigod-files"
+      "percy-jackson-and-the-sword-of-hades",
+      "the-last-olympian"
     ]
   },
   {
@@ -1416,7 +1424,8 @@
     "origin_story": "Ares's divine war chariot, stolen by Phobos and Deimos and recovered by Clarisse La Rue and Percy Jackson.",
     "first_appearance_book_slug": "percy-jackson-and-the-stolen-chariot",
     "books_appeared_in_slugs": [
-      "percy-jackson-and-the-stolen-chariot"
+      "percy-jackson-and-the-stolen-chariot",
+      "percy-jacksons-greek-gods"
     ],
     "description": "A dark red war chariot belonging to Ares, capable of generating waves of divine fear.",
     "forged_by_god_slug": "hephaestus"
@@ -1446,11 +1455,8 @@
     "forged_by_god_slug": null,
     "forged_by_notes": "Crafted by Circe on Aeaea",
     "origin_story": "Wielded by the sorceress Circe to transform visiting sailors and demigods into animals on her resort island of Aeaea.",
-    "first_appearance_book_slug": "the-sea-of-monsters",
-    "books_appeared_in_slugs": [
-      "the-sea-of-monsters",
-      "percy-jacksons-greek-gods"
-    ],
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": [],
     "description": "The magical wand wielded by Circe to transform men into guinea pigs and cast sorcery spells."
   },
   {
@@ -1480,8 +1486,7 @@
     "origin_story": "Wielded by Poseidon's son Triton to signal the sea armies and control wave currents.",
     "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
-      "the-last-olympian",
-      "percy-jacksons-greek-gods"
+      "the-last-olympian"
     ],
     "description": "The enchanted conch shell trumpet carried by Triton to command the sea forces and direct ocean current sound waves."
   },
@@ -1513,7 +1518,7 @@
     "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-gods",
-      "the-last-olympian"
+      "percy-jacksons-greek-heroes"
     ],
     "description": "Demeter's golden sickle, symbolizing the harvest and used as her primary divine tool and weapon."
   },
@@ -1574,10 +1579,8 @@
     "forged_by_god_slug": null,
     "forged_by_notes": "Condensed from the North Wind in Quebec",
     "origin_story": "Wielded by Boreas, God of the North Wind, to freeze opponents and unleash arctic blizzards.",
-    "first_appearance_book_slug": "percy-jacksons-greek-gods",
-    "books_appeared_in_slugs": [
-      "percy-jacksons-greek-gods"
-    ],
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": [],
     "description": "A razor-sharp sword made of magical, unmelting glacier ice carried by Boreas, the North Wind."
   },
   {
@@ -1605,12 +1608,11 @@
     "forged_by_god_slug": "hephaestus",
     "forged_by_notes": "Forged by Hephaestus for the Queen of Olympus",
     "origin_story": "The ceremonial golden staff and scepter carried by Queen Hera as a sign of her sovereignty on Mount Olympus.",
-    "first_appearance_book_slug": "the-battle-of-the-labyrinth",
+    "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth",
-      "percy-jacksons-greek-gods",
       "the-son-of-neptune",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "percy-jacksons-greek-heroes"
     ],
     "description": "Hera's golden royal scepter topped with a carved lotus flower, symbolizing her position as Queen of Olympus."
   },
@@ -1639,9 +1641,9 @@
     "forged_by_god_slug": "hephaestus",
     "forged_by_notes": "Forged by Hephaestus as a gift for Aphrodite",
     "origin_story": "Aphrodite's handheld mirror, used to alter appearances, scry on mortals, and reflect divine light.",
-    "first_appearance_book_slug": "percy-jacksons-greek-gods",
+    "first_appearance_book_slug": "the-titans-curse",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-gods"
+      "the-titans-curse"
     ],
     "description": "A magical bronze mirror used by Aphrodite to control her charm glamour and scry across the world."
   },
@@ -1670,10 +1672,8 @@
     "forged_by_god_slug": null,
     "forged_by_notes": "Crafted in the Underworld by Hecate",
     "origin_story": "Hecate's ancient spinning wheel artifact used to manipulate the Mist and invoke crossroad magic.",
-    "first_appearance_book_slug": "percy-jacksons-greek-gods",
-    "books_appeared_in_slugs": [
-      "percy-jacksons-greek-gods"
-    ],
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": [],
     "description": "The sacred spinning wheel of Hecate, used to weave the Mist and command magic at the crossroads."
   },
   {
@@ -1701,11 +1701,8 @@
     "forged_by_god_slug": null,
     "forged_by_notes": "Forged in the Underworld from Stygian Bronze",
     "origin_story": "The blade carried by Nemesis, Goddess of Revenge, to punish mortals and gods who exhibit excessive pride.",
-    "first_appearance_book_slug": "the-demigod-files",
-    "books_appeared_in_slugs": [
-      "the-demigod-files",
-      "percy-jacksons-greek-gods"
-    ],
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": [],
     "description": "The dark Stygian Bronze sword wielded by Nemesis to punish hubris and deliver exact retribution."
   },
   {
@@ -1733,10 +1730,9 @@
     "forged_by_god_slug": null,
     "forged_by_notes": "Nurtured by Nymphs of Nysa",
     "origin_story": "The wand and staff carried by Dionysus and his maenads, dripping with honey and ivy, capable of inducing madness.",
-    "first_appearance_book_slug": "percy-jacksons-greek-gods",
+    "first_appearance_book_slug": "the-mark-of-athena",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-gods",
-      "the-last-olympian",
       "the-mark-of-athena"
     ],
     "description": "The staff of Dionysus, wrapped in ivy vines and topped with a giant pinecone, used to induce madness and sprout vines.",
@@ -2474,10 +2470,10 @@
     "owner_primary_titan_slug": "iapetus",
     "forged_by_god_slug": null,
     "forged_by_character_slug": null,
-    "first_appearance_book_slug": "the-demigod-files",
+    "first_appearance_book_slug": "percy-jackson-and-the-sword-of-hades",
     "books_appeared_in_slugs": [
-      "the-demigod-files",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "percy-jackson-and-the-sword-of-hades"
     ]
   },
   {

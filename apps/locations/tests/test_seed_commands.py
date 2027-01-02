@@ -54,6 +54,7 @@ class SeedLocationsCommandTests(TestCase):
         self.assertIsNone(doors.controlled_by_character)
         self.assertIsNone(doors.controlled_by_monster)
         brooklyn_zoo = Location.objects.get(slug='brooklyn-zoo')
+        self.assertEqual(brooklyn_zoo.name, 'Staten Island Zoo')
         self.assertIsNone(brooklyn_zoo.wiki_url)
         self.assertEqual(
             brooklyn_zoo.first_appearance_book.slug,

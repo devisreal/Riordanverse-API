@@ -75,6 +75,7 @@ class SeedCreaturesCommandTests(TestCase):
                 'the-blood-of-olympus',
             ],
             'earthborn': [
+                'percy-jacksons-greek-heroes',
                 'the-lost-hero',
                 'the-son-of-neptune',
                 'the-house-of-hades',
@@ -99,16 +100,23 @@ class SeedCreaturesCommandTests(TestCase):
             {'the-mark-of-athena', 'the-house-of-hades'},
         )
         expected_appearances = {
-            'cretan-bull': 'percy-jacksons-greek-heroes',
-            'leucrotae': 'the-diary-of-luke-castellan',
-            'maenads': 'leo-valdez-and-the-quest-for-buford',
+            'cretan-bull': ('percy-jacksons-greek-heroes', ['percy-jacksons-greek-heroes']),
+            'leucrotae': ('the-diary-of-luke-castellan', ['the-diary-of-luke-castellan']),
+            'maenads': (
+                'leo-valdez-and-the-quest-for-buford',
+                [
+                    'percy-jacksons-greek-gods',
+                    'percy-jacksons-greek-heroes',
+                    'leo-valdez-and-the-quest-for-buford',
+                ],
+            ),
         }
-        for slug, book_slug in expected_appearances.items():
+        for slug, (first_appearance, book_slugs) in expected_appearances.items():
             with self.subTest(creature=slug):
                 creature = Creature.objects.get(slug=slug)
-                self.assertEqual(creature.first_appearance_book.slug, book_slug)
+                self.assertEqual(creature.first_appearance_book.slug, first_appearance)
                 self.assertEqual(
-                    list(creature.books_appeared_in.values_list('slug', flat=True)), [book_slug]
+                    list(creature.books_appeared_in.values_list('slug', flat=True)), book_slugs
                 )
 
         rerun = StringIO()

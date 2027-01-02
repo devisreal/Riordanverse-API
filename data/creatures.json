@@ -44,8 +44,18 @@
       "the-son-of-neptune",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
-    ]
+      "the-blood-of-olympus",
+      "the-lightning-thief",
+      "the-sea-of-monsters",
+      "the-titans-curse",
+      "the-battle-of-the-labyrinth",
+      "the-demigod-files",
+      "the-last-olympian",
+      "percy-jackson-and-the-singer-of-apollo",
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes"
+    ],
+    "first_appearance_book_slug": "the-lightning-thief"
   },
   {
     "name": "Centaur",
@@ -76,8 +86,16 @@
       "leo-valdez-and-the-quest-for-buford",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
-    ]
+      "the-blood-of-olympus",
+      "the-lightning-thief",
+      "the-sea-of-monsters",
+      "the-titans-curse",
+      "the-battle-of-the-labyrinth",
+      "the-last-olympian",
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes"
+    ],
+    "first_appearance_book_slug": "the-lightning-thief"
   },
   {
     "name": "Nymph",
@@ -105,8 +123,18 @@
       "the-lost-hero",
       "the-son-of-neptune",
       "the-mark-of-athena",
-      "the-blood-of-olympus"
-    ]
+      "the-blood-of-olympus",
+      "the-lightning-thief",
+      "the-sea-of-monsters",
+      "the-titans-curse",
+      "the-battle-of-the-labyrinth",
+      "percy-jackson-and-the-bronze-dragon",
+      "the-last-olympian",
+      "percy-jackson-and-the-singer-of-apollo",
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes"
+    ],
+    "first_appearance_book_slug": "the-lightning-thief"
   },
   {
     "name": "Pegasus",
@@ -143,8 +171,15 @@
       "the-son-of-neptune",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
-    ]
+      "the-blood-of-olympus",
+      "the-lightning-thief",
+      "the-sea-of-monsters",
+      "the-titans-curse",
+      "the-battle-of-the-labyrinth",
+      "the-last-olympian",
+      "percy-jacksons-greek-heroes"
+    ],
+    "first_appearance_book_slug": "the-lightning-thief"
   },
   {
     "name": "Fury",
@@ -169,7 +204,15 @@
         "type": "monster",
         "slug": "alecto"
       }
-    ]
+    ],
+    "books_appeared_in_slugs": [
+      "the-lightning-thief",
+      "percy-jackson-and-the-sword-of-hades",
+      "the-last-olympian",
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes"
+    ],
+    "first_appearance_book_slug": "the-lightning-thief"
   },
   {
     "name": "Hellhound",
@@ -197,8 +240,15 @@
     "books_appeared_in_slugs": [
       "the-son-of-neptune",
       "the-mark-of-athena",
-      "the-house-of-hades"
-    ]
+      "the-house-of-hades",
+      "the-lightning-thief",
+      "the-sea-of-monsters",
+      "the-battle-of-the-labyrinth",
+      "percy-jackson-and-the-sword-of-hades",
+      "the-last-olympian",
+      "the-titans-curse"
+    ],
+    "first_appearance_book_slug": "the-lightning-thief"
   },
   {
     "name": "Skeleton Warrior",
@@ -221,8 +271,17 @@
     "books_appeared_in_slugs": [
       "the-son-of-neptune",
       "the-house-of-hades",
-      "the-blood-of-olympus"
-    ]
+      "the-blood-of-olympus",
+      "the-lightning-thief",
+      "the-titans-curse",
+      "the-battle-of-the-labyrinth",
+      "percy-jackson-and-the-sword-of-hades",
+      "the-last-olympian",
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes",
+      "the-sea-of-monsters"
+    ],
+    "first_appearance_book_slug": "the-lightning-thief"
   },
   {
     "name": "Cyclops",
@@ -257,8 +316,14 @@
       "the-son-of-neptune",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
-    ]
+      "the-blood-of-olympus",
+      "the-sea-of-monsters",
+      "the-titans-curse",
+      "the-battle-of-the-labyrinth",
+      "the-last-olympian",
+      "percy-jacksons-greek-gods"
+    ],
+    "first_appearance_book_slug": "the-sea-of-monsters"
   },
   {
     "name": "Dracaena",
@@ -279,8 +344,13 @@
     ],
     "notable_members": [],
     "books_appeared_in_slugs": [
-      "the-blood-of-olympus"
-    ]
+      "the-blood-of-olympus",
+      "the-sea-of-monsters",
+      "the-titans-curse",
+      "the-battle-of-the-labyrinth",
+      "the-last-olympian"
+    ],
+    "first_appearance_book_slug": "the-sea-of-monsters"
   },
   {
     "name": "Laistrygonian Giant",
@@ -303,8 +373,13 @@
     "books_appeared_in_slugs": [
       "the-son-of-neptune",
       "the-house-of-hades",
-      "the-blood-of-olympus"
-    ]
+      "the-blood-of-olympus",
+      "the-sea-of-monsters",
+      "the-battle-of-the-labyrinth",
+      "the-last-olympian",
+      "the-titans-curse"
+    ],
+    "first_appearance_book_slug": "the-sea-of-monsters"
   },
   {
     "name": "Empousa",
@@ -335,8 +410,11 @@
     ],
     "books_appeared_in_slugs": [
       "the-house-of-hades",
-      "the-blood-of-olympus"
-    ]
+      "the-blood-of-olympus",
+      "the-battle-of-the-labyrinth",
+      "the-last-olympian"
+    ],
+    "first_appearance_book_slug": "the-battle-of-the-labyrinth"
   },
   {
     "name": "Telekhine",
@@ -357,8 +435,12 @@
     "notable_members": [],
     "books_appeared_in_slugs": [
       "the-mark-of-athena",
-      "the-house-of-hades"
-    ]
+      "the-house-of-hades",
+      "the-battle-of-the-labyrinth",
+      "the-last-olympian",
+      "percy-jacksons-greek-gods"
+    ],
+    "first_appearance_book_slug": "the-battle-of-the-labyrinth"
   },
   {
     "name": "Gorgon",
@@ -384,8 +466,12 @@
       }
     ],
     "books_appeared_in_slugs": [
-      "the-son-of-neptune"
-    ]
+      "the-son-of-neptune",
+      "the-lightning-thief",
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes"
+    ],
+    "first_appearance_book_slug": "the-lightning-thief"
   },
   {
     "name": "Harpy",
@@ -410,8 +496,13 @@
       "the-son-of-neptune",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
-    ]
+      "the-blood-of-olympus",
+      "the-sea-of-monsters",
+      "the-last-olympian",
+      "percy-jacksons-greek-heroes",
+      "the-titans-curse"
+    ],
+    "first_appearance_book_slug": "the-sea-of-monsters"
   },
   {
     "name": "Siren",
@@ -429,7 +520,11 @@
     "weaknesses": [
       "earplugs / wax deafening neutralizes song effect"
     ],
-    "notable_members": []
+    "notable_members": [],
+    "books_appeared_in_slugs": [
+      "the-sea-of-monsters"
+    ],
+    "first_appearance_book_slug": "the-sea-of-monsters"
   },
   {
     "name": "Automaton",
@@ -469,8 +564,17 @@
       "leo-valdez-and-the-quest-for-buford",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
-    ]
+      "the-blood-of-olympus",
+      "the-lightning-thief",
+      "the-sea-of-monsters",
+      "the-titans-curse",
+      "the-battle-of-the-labyrinth",
+      "percy-jackson-and-the-bronze-dragon",
+      "the-last-olympian",
+      "percy-jackson-and-the-singer-of-apollo",
+      "percy-jacksons-greek-heroes"
+    ],
+    "first_appearance_book_slug": "the-lightning-thief"
   },
   {
     "name": "Myrmekes",
@@ -490,7 +594,11 @@
       "vulnerable to fire and intense heat",
       "easily distracted by gold and shiny metal objects"
     ],
-    "notable_members": []
+    "notable_members": [],
+    "books_appeared_in_slugs": [
+      "percy-jackson-and-the-bronze-dragon"
+    ],
+    "first_appearance_book_slug": "percy-jackson-and-the-bronze-dragon"
   },
   {
     "name": "Cretan Bull",
@@ -524,7 +632,9 @@
     "description": "Wild, frenzied female followers of Dionysus who roam in packs and attack anyone insulting or resisting their god.",
     "first_appearance_book_slug": "leo-valdez-and-the-quest-for-buford",
     "books_appeared_in_slugs": [
-      "leo-valdez-and-the-quest-for-buford"
+      "leo-valdez-and-the-quest-for-buford",
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes"
     ],
     "abilities": [],
     "weaknesses": []
@@ -563,7 +673,8 @@
       "the-lost-hero",
       "the-son-of-neptune",
       "the-house-of-hades",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "percy-jacksons-greek-heroes"
     ]
   },
   {

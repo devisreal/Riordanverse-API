@@ -75,7 +75,8 @@
     "first_appearance_book_slug": "the-lightning-thief",
     "books_appeared_in_slugs": [
       "the-lightning-thief",
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "percy-jacksons-greek-gods"
     ],
     "description": "The mortal Gorgon sister. Runs a statue emporium in New Jersey under the alias Aunty Em. Decapitated by Percy Jackson using his polished bronze cell phone reflection and Riptide. Her head is mailed to Olympus and later used by Sally Jackson to petrify Gabe Ugliano."
   },
@@ -114,8 +115,10 @@
     "first_appearance_book_slug": "the-lightning-thief",
     "books_appeared_in_slugs": [
       "the-lightning-thief",
-      "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "percy-jackson-and-the-sword-of-hades",
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes"
     ],
     "description": "Head of the three Furies and faithful lieutenant of Hades. Attacks Percy at the Metropolitan Museum in Chapter 1 of Book 1 disguised as Mrs. Dodds. Later escorting Percy and Nico in the Underworld in Book 5."
   },
@@ -150,7 +153,8 @@
     "disguise_form": "Overweight tourist woman carrying a Chihuahua bag",
     "first_appearance_book_slug": "the-lightning-thief",
     "books_appeared_in_slugs": [
-      "the-lightning-thief"
+      "the-lightning-thief",
+      "percy-jacksons-greek-gods"
     ],
     "description": "The Mother of Monsters, half-woman and half-snake. Accompanied by her child the Chimera, she attacked Percy Jackson at the Gateway Arch in St. Louis."
   },
@@ -259,7 +263,8 @@
     "books_appeared_in_slugs": [
       "the-lightning-thief",
       "percy-jacksons-greek-heroes",
-      "the-son-of-neptune"
+      "the-son-of-neptune",
+      "the-last-olympian"
     ],
     "description": "Massive three-headed guard dog of the Underworld who guards the entrance to Erebos. Befriended by Annabeth Chase with a red rubber ball."
   },
@@ -295,8 +300,7 @@
     "disguise_form": null,
     "first_appearance_book_slug": "the-sea-of-monsters",
     "books_appeared_in_slugs": [
-      "the-sea-of-monsters",
-      "percy-jacksons-greek-heroes"
+      "the-sea-of-monsters"
     ],
     "description": "Blind elder Cyclops son of Poseidon who guarded the Golden Fleece on his island in the Sea of Monsters."
   },
@@ -460,10 +464,11 @@
     "spoils_of_war": "Nemean Lion Pelt Coat",
     "parent_entity": "Orthrus and Chimera / Echidna",
     "disguise_form": null,
-    "first_appearance_book_slug": "the-titans-curse",
+    "first_appearance_book_slug": "the-lightning-thief",
     "books_appeared_in_slugs": [
       "the-titans-curse",
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "the-lightning-thief"
     ],
     "description": "Invulnerable lion deployed by Luke at the National Air and Space Museum. Defeated when Percy, Zoë, and Grover force astronaut freeze-dried food into its mouth, causing it to gag and exposing its soft throat to Percy's blade. Percy claims its pelt as a protective coat."
   },
@@ -600,7 +605,8 @@
     "disguise_form": null,
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth"
+      "the-battle-of-the-labyrinth",
+      "percy-jacksons-greek-gods"
     ],
     "description": "Fearsome ancient jailer of Tartarus guarding Briares in Alcatraz. Slain during the Battle of the Labyrinth when Briares crushes her under a barrage of boulders."
   },
@@ -704,7 +710,6 @@
     "disguise_form": null,
     "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth",
       "the-last-olympian",
       "percy-jacksons-greek-gods"
     ],
@@ -772,7 +777,6 @@
     "disguise_form": null,
     "first_appearance_book_slug": "percy-jackson-and-the-staff-of-hermes",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-heroes",
       "percy-jackson-and-the-staff-of-hermes"
     ],
     "description": "Fire-breathing giant who steals Hermes's caduceus in 'The Staff of Hermes'. Slain by Percy Jackson and Annabeth Chase."
@@ -825,7 +829,11 @@
     "weaknesses": [
       "the plug in its ankle that regulates its ichor"
     ],
-    "description": "A rogue prototype Talos automaton destroyed by Bianca di Angelo in the Junkyard of the Gods."
+    "description": "A rogue prototype Talos automaton destroyed by Bianca di Angelo in the Junkyard of the Gods.",
+    "books_appeared_in_slugs": [
+      "the-titans-curse"
+    ],
+    "first_appearance_book_slug": "the-titans-curse"
   },
   {
     "name": "Tammi",
@@ -844,7 +852,11 @@
       "celestial bronze",
       "illusions broken by insult or cold water"
     ],
-    "description": "An Empousa associated with Kelli and the forces of Kronos."
+    "description": "An Empousa associated with Kelli and the forces of Kronos.",
+    "books_appeared_in_slugs": [
+      "the-battle-of-the-labyrinth"
+    ],
+    "first_appearance_book_slug": "the-battle-of-the-labyrinth"
   },
   {
     "name": "Antaeus",
@@ -854,7 +866,8 @@
     "description": "Giant son of Poseidon and Gaea who gained invulnerability while touching the earth. He ran a gladiatorial arena in the Labyrinth where he forced demigods to fight to the death before being defeated by Percy Jackson.",
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth"
+      "the-battle-of-the-labyrinth",
+      "percy-jacksons-greek-heroes"
     ]
   },
   {
@@ -1073,7 +1086,8 @@
     "first_appearance_book_slug": "the-mark-of-athena",
     "books_appeared_in_slugs": [
       "the-mark-of-athena",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "percy-jacksons-greek-gods"
     ],
     "description": "One of the twin Giants born to oppose Dionysus, who captures Nico di Angelo in a bronze jar and is slain in the Colosseum by Bacchus, Percy, and Jason."
   },
@@ -1107,7 +1121,8 @@
     "first_appearance_book_slug": "the-mark-of-athena",
     "books_appeared_in_slugs": [
       "the-mark-of-athena",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "percy-jacksons-greek-gods"
     ],
     "description": "One of the twin Giants born to oppose Dionysus, known for his eccentric costumes, who is defeated alongside his brother Ephialtes in Rome and Athens."
   },
@@ -1207,9 +1222,10 @@
     "spoils_of_war": null,
     "parent_entity": "Gaea and Tartarus",
     "disguise_form": null,
-    "first_appearance_book_slug": "the-blood-of-olympus",
+    "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "percy-jacksons-greek-gods"
     ],
     "description": "The Giant hunter born to oppose Apollo and Artemis, who ruthlessly tracks Reyna, Nico, and the Athena Parthenos until Reyna strangles him with her cloak."
   },
@@ -1373,7 +1389,8 @@
     "first_appearance_book_slug": "the-mark-of-athena",
     "books_appeared_in_slugs": [
       "the-mark-of-athena",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "percy-jacksons-greek-gods"
     ],
     "description": "The giant spider monster who guards the Athena Parthenos in Rome, tricked into weaving her own trap by Annabeth Chase before dragging Percy and Annabeth into Tartarus."
   },
@@ -1554,7 +1571,8 @@
     "disguise_form": null,
     "first_appearance_book_slug": "the-house-of-hades",
     "books_appeared_in_slugs": [
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "percy-jacksons-greek-heroes"
     ],
     "description": "The twin dwarf thieves Akmon and Passalos, who rob the Argo II in Bologna."
   },

@@ -22,12 +22,12 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files",
       "the-lost-hero",
       "leo-valdez-and-the-quest-for-buford",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "percy-jackson-and-the-bronze-dragon"
     ],
     "first_appearance_book_slug": "the-lightning-thief",
     "first_appearance_locator": "Chapter 5",
@@ -56,7 +56,8 @@
       "the-lightning-thief",
       "the-titans-curse",
       "the-last-olympian",
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes"
     ],
     "first_appearance_book_slug": "the-lightning-thief",
     "first_appearance_locator": "Chapter 21",
@@ -86,9 +87,10 @@
       "the-lightning-thief",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files",
       "percy-jacksons-greek-gods",
-      "the-son-of-neptune"
+      "the-son-of-neptune",
+      "percy-jackson-and-the-sword-of-hades",
+      "percy-jacksons-greek-heroes"
     ],
     "first_appearance_book_slug": "the-lightning-thief",
     "first_appearance_locator": "Chapter 18",
@@ -116,7 +118,8 @@
     "books_appeared_in_slugs": [
       "the-battle-of-the-labyrinth",
       "the-house-of-hades",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "percy-jacksons-greek-heroes"
     ],
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "first_appearance_locator": "Chapter 4",
@@ -142,8 +145,7 @@
     "controlled_by_titan_slug": null,
     "controlled_by_character_slug": null,
     "books_appeared_in_slugs": [
-      "the-lightning-thief",
-      "the-titans-curse"
+      "the-lightning-thief"
     ],
     "first_appearance_book_slug": "the-lightning-thief",
     "first_appearance_locator": "Chapter 16",
@@ -168,7 +170,8 @@
     "controlled_by_titan_slug": null,
     "controlled_by_character_slug": null,
     "books_appeared_in_slugs": [
-      "the-lightning-thief"
+      "the-lightning-thief",
+      "the-last-olympian"
     ],
     "first_appearance_book_slug": "the-lightning-thief",
     "first_appearance_locator": "Chapter 13",
@@ -348,7 +351,9 @@
     "controlled_by_character_slug": null,
     "books_appeared_in_slugs": [
       "the-sea-of-monsters",
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-battle-of-the-labyrinth",
+      "the-titans-curse"
     ],
     "first_appearance_book_slug": "the-sea-of-monsters",
     "first_appearance_locator": "Chapter 9",
@@ -402,7 +407,9 @@
     "controlled_by_titan_slug": "atlas",
     "controlled_by_character_slug": null,
     "books_appeared_in_slugs": [
-      "the-titans-curse"
+      "the-titans-curse",
+      "the-battle-of-the-labyrinth",
+      "the-last-olympian"
     ],
     "first_appearance_book_slug": "the-titans-curse",
     "first_appearance_locator": "Chapter 15",
@@ -591,7 +598,12 @@
       "percy-jackson-and-the-singer-of-apollo",
       "percy-jackson-and-the-staff-of-hermes",
       "the-mark-of-athena",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "the-sea-of-monsters",
+      "the-titans-curse",
+      "the-battle-of-the-labyrinth",
+      "percy-jackson-and-the-stolen-chariot",
+      "percy-jackson-and-the-sword-of-hades"
     ],
     "first_appearance_book_slug": "the-lightning-thief",
     "first_appearance_locator": "Chapter 1",
@@ -618,9 +630,10 @@
     "controlled_by_character_slug": null,
     "books_appeared_in_slugs": [
       "the-lightning-thief",
-      "the-last-olympian",
       "percy-jacksons-greek-gods",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "the-battle-of-the-labyrinth",
+      "the-sea-of-monsters"
     ],
     "first_appearance_book_slug": "the-lightning-thief",
     "first_appearance_locator": "Chapter 19",
@@ -645,9 +658,11 @@
     "controlled_by_titan_slug": null,
     "controlled_by_character_slug": null,
     "books_appeared_in_slugs": [
-      "the-last-olympian"
+      "the-last-olympian",
+      "the-sea-of-monsters",
+      "percy-jacksons-greek-gods"
     ],
-    "first_appearance_book_slug": "the-last-olympian",
+    "first_appearance_book_slug": "the-sea-of-monsters",
     "first_appearance_locator": "Chapter 3",
     "earlier_mention_book_slug": "the-lightning-thief",
     "location_order": 250,
@@ -655,7 +670,7 @@
     "controlled_by_monster_slug": null
   },
   {
-    "name": "Brooklyn Zoo",
+    "name": "Staten Island Zoo",
     "expected_slug": "brooklyn-zoo",
     "wiki_url": null,
     "location_type": "mortal_city",
@@ -671,14 +686,13 @@
     "controlled_by_character_slug": null,
     "controlled_by_monster_slug": null,
     "books_appeared_in_slugs": [
-      "the-demigod-files",
       "percy-jackson-and-the-stolen-chariot"
     ],
     "first_appearance_book_slug": "percy-jackson-and-the-stolen-chariot",
     "first_appearance_locator": "Section 1",
     "earlier_mention_book_slug": null,
     "location_order": 260,
-    "description": "The mortal zoo in Prospect Park, Brooklyn, where Ares's sons Phobos and Deimos hid their father's stolen war chariot, ambushing Clarisse La Rue and Percy Jackson."
+    "description": "The small mortal zoo on Staten Island where Ares's sons Phobos and Deimos hid their father's stolen war chariot, ambushing Clarisse La Rue and Percy Jackson."
   },
   {
     "name": "Seriphos",
@@ -1892,9 +1906,10 @@
     "coordinates_approx": null,
     "notable_events": [],
     "description": "Home of Apollo and Artemis, where Leo, Frank, and Hazel get the last ingredient.",
-    "first_appearance_book_slug": "the-blood-of-olympus",
+    "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "percy-jacksons-greek-gods"
     ],
     "location_order": 389,
     "controlled_by_god_slug": null,
@@ -1942,9 +1957,11 @@
       "Battle of the Acropolis"
     ],
     "description": "Site of the Battle of the Acropolis.",
-    "first_appearance_book_slug": "the-blood-of-olympus",
+    "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes"
     ],
     "location_order": 391,
     "controlled_by_god_slug": null,
