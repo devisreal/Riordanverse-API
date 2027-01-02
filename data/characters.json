@@ -71,7 +71,10 @@
       "the-mark-of-athena",
       "the-house-of-hades",
       "the-blood-of-olympus",
-      "percy-jackson-and-the-staff-of-hermes"
+      "percy-jackson-and-the-staff-of-hermes",
+      "percy-jackson-and-the-stolen-chariot",
+      "percy-jackson-and-the-bronze-dragon",
+      "percy-jackson-and-the-sword-of-hades"
     ],
     "mortal_parent_name": "Sally Jackson"
   },
@@ -143,7 +146,8 @@
       "the-blood-of-olympus",
       "the-diary-of-luke-castellan",
       "percy-jackson-and-the-staff-of-hermes",
-      "the-son-of-neptune"
+      "the-son-of-neptune",
+      "percy-jackson-and-the-bronze-dragon"
     ],
     "mortal_parent_name": "Frederick Chase"
   },
@@ -340,16 +344,17 @@
     "quote": "I am Thalia, daughter of Zeus.",
     "description": "Daughter of Zeus. Sacrificed herself at Half-Blood Hill and was turned into a protective pine tree. Freed by the Golden Fleece, she joined the Hunters of Artemis.",
     "lore_notes": "Sufferer of extreme acrophobia (fear of heights) despite being Zeus's daughter.",
-    "first_appearance_book_slug": "the-sea-of-monsters",
+    "first_appearance_book_slug": "the-lightning-thief",
     "books_appeared_in_slugs": [
       "the-sea-of-monsters",
       "the-titans-curse",
       "the-last-olympian",
-      "the-demigod-files",
       "the-lost-hero",
       "the-blood-of-olympus",
       "the-diary-of-luke-castellan",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "the-lightning-thief",
+      "percy-jackson-and-the-sword-of-hades"
     ],
     "mortal_parent_name": "Ms. Grace"
   },
@@ -414,11 +419,11 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files",
       "the-son-of-neptune",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "percy-jackson-and-the-sword-of-hades"
     ],
     "mortal_parent_name": "Maria di Angelo"
   },
@@ -477,7 +482,8 @@
     "first_appearance_book_slug": "the-titans-curse",
     "books_appeared_in_slugs": [
       "the-titans-curse",
-      "the-battle-of-the-labyrinth"
+      "the-battle-of-the-labyrinth",
+      "the-last-olympian"
     ],
     "mortal_parent_name": "Maria di Angelo"
   },
@@ -606,12 +612,13 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files",
       "the-lost-hero",
       "the-blood-of-olympus",
       "the-mark-of-athena",
       "the-house-of-hades",
-      "leo-valdez-and-the-quest-for-buford"
+      "leo-valdez-and-the-quest-for-buford",
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes"
     ],
     "mortal_parent_name": null
   },
@@ -677,7 +684,8 @@
       "the-demigod-files",
       "the-blood-of-olympus",
       "the-lost-hero",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "percy-jackson-and-the-stolen-chariot"
     ],
     "mortal_parent_name": "Ms. La Rue"
   },
@@ -733,14 +741,13 @@
     "quote": "See ya, Percy.",
     "description": "Son of Hephaestus and head counselor of Cabin 9. Master blacksmith and boyfriend of Silena Beauregard.",
     "lore_notes": "Chosen for Elysium in Underworld judgment.",
-    "first_appearance_book_slug": "the-lightning-thief",
+    "first_appearance_book_slug": "the-sea-of-monsters",
     "books_appeared_in_slugs": [
-      "the-lightning-thief",
       "the-sea-of-monsters",
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files"
+      "percy-jackson-and-the-bronze-dragon"
     ],
     "mortal_parent_name": "Ms. Beckendorf"
   },
@@ -795,14 +802,13 @@
     "quote": "I was the spy. I'm sorry.",
     "description": "Daughter of Aphrodite and head counselor of Cabin 10. Girlfriend of Beckendorf. Redeemed herself by leading the charge against the Lydian Drakon.",
     "lore_notes": "Honored as a hero of Camp Half-Blood upon her death.",
-    "first_appearance_book_slug": "the-lightning-thief",
+    "first_appearance_book_slug": "the-sea-of-monsters",
     "books_appeared_in_slugs": [
-      "the-lightning-thief",
       "the-sea-of-monsters",
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files"
+      "percy-jackson-and-the-bronze-dragon"
     ],
     "mortal_parent_name": "Mr. Beauregard"
   },
@@ -861,7 +867,7 @@
     "books_appeared_in_slugs": [
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-demigod-files"
+      "percy-jackson-and-the-sword-of-hades"
     ],
     "mortal_parent_name": "Mr. Nakamura"
   },
@@ -1105,7 +1111,8 @@
     "lore_notes": "Gifted his 3D laptop of designs to Annabeth Chase.",
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth"
+      "the-battle-of-the-labyrinth",
+      "percy-jacksons-greek-heroes"
     ],
     "mortal_parent_name": "Metion"
   },
@@ -1164,7 +1171,6 @@
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
       "the-battle-of-the-labyrinth",
-      "the-last-olympian",
       "the-house-of-hades",
       "the-blood-of-olympus"
     ],
@@ -1227,7 +1233,9 @@
       "the-sea-of-monsters",
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes"
     ],
     "mortal_parent_name": null
   },
@@ -1389,9 +1397,11 @@
     "quote": "I go to Crete to slay the beast.",
     "description": "Ancient hero son of Poseidon who navigated Daedalus's Labyrinth using Ariadne's string and killed the Cretan Minotaur.",
     "lore_notes": "Forgot to change his ship's black sails to white, causing King Aegeus to jump to his death.",
-    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
+    "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "the-battle-of-the-labyrinth",
+      "percy-jacksons-greek-gods"
     ],
     "mortal_parent_name": "Aethra"
   },
@@ -1446,7 +1456,7 @@
     "quote": "Bring me another labor!",
     "description": "Greatest ancient Greek demigod who performed Twelve Labors, wore the Nemean Lion pelt, and was elevated to godhood.",
     "lore_notes": "Zoë Nightshade gave him Riptide, but Heracles took all the credit without mentioning her.",
-    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
+    "first_appearance_book_slug": "the-titans-curse",
     "books_appeared_in_slugs": [
       "percy-jacksons-greek-heroes",
       "the-titans-curse",
@@ -1566,7 +1576,8 @@
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
       "the-lost-hero",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-demigod-files"
     ],
     "mortal_parent_name": "Mrs. Stoll"
   },
@@ -1623,7 +1634,8 @@
       "the-titans-curse",
       "the-battle-of-the-labyrinth",
       "the-last-olympian",
-      "the-blood-of-olympus"
+      "the-blood-of-olympus",
+      "the-demigod-files"
     ],
     "mortal_parent_name": "Mrs. Stoll"
   },
@@ -1729,9 +1741,10 @@
     "quote": "I have Celestial Bronze bullets!",
     "description": "Mortal father of Annabeth Chase and professor of military history in San Francisco. Assists the demigods at Mount Tamalpais.",
     "lore_notes": "Reconciles with Annabeth in The Titan's Curse.",
-    "first_appearance_book_slug": "the-titans-curse",
+    "first_appearance_book_slug": "the-lightning-thief",
     "books_appeared_in_slugs": [
-      "the-titans-curse"
+      "the-titans-curse",
+      "the-lightning-thief"
     ],
     "mortal_parent_name": null
   },
@@ -1951,9 +1964,8 @@
     "quote": "Percy, drop the bridge!",
     "description": "Son of Apollo and head counselor of Cabin 7 after Lee Fletcher's death. Commands archers at Williamsburg Bridge.",
     "lore_notes": "Vanished into the East River when the bridge collapsed.",
-    "first_appearance_book_slug": "the-battle-of-the-labyrinth",
+    "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth",
       "the-last-olympian"
     ],
     "mortal_parent_name": "Mrs. Yew"
@@ -2007,9 +2019,8 @@
     "quote": "Apollo cabin, ready bows!",
     "description": "Demigod son of Apollo and head counselor of Cabin 7 who fought and died in the Battle of the Labyrinth.",
     "lore_notes": "Succeeded by Michael Yew.",
-    "first_appearance_book_slug": "the-lightning-thief",
+    "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
-      "the-lightning-thief",
       "the-battle-of-the-labyrinth"
     ],
     "mortal_parent_name": "Mrs. Fletcher"
@@ -2169,9 +2180,8 @@
     "quote": "Travis Stoll, get those chocolate bunnies off my roof!",
     "description": "Daughter of Demeter and head counselor of Cabin 4. Manages camp agriculture and fights with plants in Manhattan.",
     "lore_notes": "Frequently targeted by Travis and Connor Stoll's pranks.",
-    "first_appearance_book_slug": "the-lightning-thief",
+    "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
-      "the-lightning-thief",
       "the-last-olympian"
     ],
     "mortal_parent_name": "Mr. Gardner"
@@ -2337,7 +2347,8 @@
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
       "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-last-olympian",
+      "percy-jackson-and-the-singer-of-apollo"
     ],
     "mortal_parent_name": null
   },
@@ -2390,8 +2401,7 @@
     "lore_notes": "Tried to exile Grover Underwood in Book 4.",
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-battle-of-the-labyrinth"
     ],
     "mortal_parent_name": null
   },
@@ -2497,7 +2507,9 @@
     "lore_notes": "Forged boulders to hurl Kampê into the abyss.",
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth"
+      "the-battle-of-the-labyrinth",
+      "the-last-olympian",
+      "percy-jacksons-greek-gods"
     ],
     "mortal_parent_name": "Ouranos and Gaea"
   },
@@ -2552,7 +2564,8 @@
     "lore_notes": "Killed his son Pelops and fed him to the gods in myth.",
     "first_appearance_book_slug": "the-sea-of-monsters",
     "books_appeared_in_slugs": [
-      "the-sea-of-monsters"
+      "the-sea-of-monsters",
+      "percy-jacksons-greek-gods"
     ],
     "mortal_parent_name": "Plouto"
   },
@@ -2607,7 +2620,8 @@
     "lore_notes": "One of the three Judges of the Underworld.",
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth"
+      "the-battle-of-the-labyrinth",
+      "percy-jacksons-greek-heroes"
     ],
     "mortal_parent_name": "Europa"
   },
@@ -2715,7 +2729,8 @@
     "lore_notes": "Gives Percy the mechanical spider to guide them through the Labyrinth.",
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth"
+      "the-battle-of-the-labyrinth",
+      "percy-jacksons-greek-heroes"
     ],
     "mortal_parent_name": "Ms. Eurytion"
   },
@@ -2877,9 +2892,9 @@
     "quote": "Love cannot live where there is no trust.",
     "description": "Mortal princess whose beauty rivaled Aphrodite. Married Eros and achieved immortality after completing four trials.",
     "lore_notes": "Made the goddess of the soul by Zeus.",
-    "first_appearance_book_slug": "percy-jacksons-greek-gods",
+    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-heroes"
     ],
     "mortal_parent_name": "King of Anatolia"
   },
@@ -2931,9 +2946,9 @@
     "quote": "Watch me drive the sun!",
     "description": "Demigod son of Helios who insisted on driving the sun chariot, lost control, scorched Africa into a desert, and was struck down by Zeus.",
     "lore_notes": "Created the Sahara Desert when he drove the chariot too close to Earth.",
-    "first_appearance_book_slug": "percy-jacksons-greek-gods",
+    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-heroes"
     ],
     "mortal_parent_name": "Clymene"
   },
@@ -3152,11 +3167,8 @@
     "quote": "My name is Nobody.",
     "description": "Legendary King of Ithaca and Greek hero who engineered the Trojan Horse, blinded the Cyclops Polyphemus using the alias 'Nobody', and navigated the Sea of Monsters.",
     "lore_notes": "Great-grandson of Hermes. His blinding of Polyphemus created an enduring grudge among Cyclopes toward heroes using the name 'Nobody'.",
-    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
-    "books_appeared_in_slugs": [
-      "percy-jacksons-greek-heroes",
-      "the-sea-of-monsters"
-    ],
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": [],
     "mortal_parent_name": "Laertes and Anticlea"
   },
   {
@@ -3212,7 +3224,6 @@
     "first_appearance_book_slug": "the-titans-curse",
     "books_appeared_in_slugs": [
       "the-titans-curse",
-      "the-demigod-files",
       "the-lost-hero",
       "the-blood-of-olympus"
     ],
@@ -3265,8 +3276,7 @@
     "lore_notes": "Member of the Council of Cloven Elders that presided over Grover Underwood's search for Pan.",
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth",
-      "the-last-olympian"
+      "the-battle-of-the-labyrinth"
     ],
     "mortal_parent_name": null
   },
@@ -3592,8 +3602,13 @@
     "description": "Percy's loyal black Pegasus, able to communicate telepathically with Poseidon's children.",
     "books_appeared_in_slugs": [
       "the-blood-of-olympus",
-      "the-mark-of-athena"
-    ]
+      "the-mark-of-athena",
+      "the-sea-of-monsters",
+      "the-titans-curse",
+      "the-battle-of-the-labyrinth",
+      "the-last-olympian"
+    ],
+    "first_appearance_book_slug": "the-sea-of-monsters"
   },
   {
     "name": "Guido",
@@ -3607,8 +3622,12 @@
     "is_demigod": false,
     "description": "A named Pegasus and member of the Camp Half-Blood Pegasus herd.",
     "books_appeared_in_slugs": [
-      "the-blood-of-olympus"
-    ]
+      "the-blood-of-olympus",
+      "the-titans-curse",
+      "the-battle-of-the-labyrinth",
+      "the-last-olympian"
+    ],
+    "first_appearance_book_slug": "the-titans-curse"
   },
   {
     "name": "Porkpie",
@@ -3620,7 +3639,13 @@
     "status": "alive",
     "greek_or_roman": "greek",
     "is_demigod": false,
-    "description": "A named Pegasus and member of the Camp Half-Blood Pegasus herd."
+    "description": "A named Pegasus and member of the Camp Half-Blood Pegasus herd.",
+    "books_appeared_in_slugs": [
+      "the-titans-curse",
+      "the-battle-of-the-labyrinth",
+      "the-last-olympian"
+    ],
+    "first_appearance_book_slug": "the-titans-curse"
   },
   {
     "name": "Gleeson Hedge",
@@ -3654,8 +3679,12 @@
     "description": "A friendly hellhound who becomes a companion of Percy Jackson and Camp Half-Blood.",
     "books_appeared_in_slugs": [
       "the-son-of-neptune",
-      "the-mark-of-athena"
-    ]
+      "the-mark-of-athena",
+      "the-battle-of-the-labyrinth",
+      "percy-jackson-and-the-sword-of-hades",
+      "the-last-olympian"
+    ],
+    "first_appearance_book_slug": "the-battle-of-the-labyrinth"
   },
   {
     "name": "King Acrisius",
@@ -3696,9 +3725,8 @@
     "status": "immortal",
     "is_demigod": false,
     "description": "Queen of Crete, daughter of Helios, wife of King Minos, and mother of Ariadne, Phaedra, and the Minotaur.",
-    "first_appearance_book_slug": "the-battle-of-the-labyrinth",
+    "first_appearance_book_slug": "the-house-of-hades",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth",
       "percy-jacksons-greek-heroes",
       "the-house-of-hades"
     ],
@@ -3713,10 +3741,11 @@
     "status": "immortal",
     "is_demigod": false,
     "description": "Princess of Crete, daughter of King Minos and Pasiphaë, half-sister of the Minotaur. Helped Theseus navigate the Labyrinth before becoming the immortal wife of Dionysus.",
-    "first_appearance_book_slug": "the-battle-of-the-labyrinth",
+    "first_appearance_book_slug": "the-titans-curse",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth",
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-heroes",
+      "the-titans-curse",
+      "percy-jacksons-greek-gods"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/Ariadne"
   },
@@ -3773,9 +3802,8 @@
     "status": "deceased",
     "is_demigod": false,
     "description": "Mortal television actress and mother of Thalia Grace (by Zeus) and Jason Grace (by Jupiter).",
-    "first_appearance_book_slug": "the-titans-curse",
+    "first_appearance_book_slug": "the-blood-of-olympus",
     "books_appeared_in_slugs": [
-      "the-titans-curse",
       "the-blood-of-olympus"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/Beryl_Grace"
@@ -3789,9 +3817,8 @@
     "status": "deceased",
     "is_demigod": false,
     "description": "Mortal daughter of an Italian diplomat and mother of Nico and Bianca di Angelo by Hades.",
-    "first_appearance_book_slug": "the-titans-curse",
+    "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
-      "the-titans-curse",
       "the-last-olympian"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/Maria_di_Angelo"
@@ -3833,10 +3860,8 @@
     "status": "immortal",
     "is_demigod": false,
     "description": "Sea nymph daughter of Phorcys and Ceto, and mother of Polyphemus the Cyclops by Poseidon.",
-    "first_appearance_book_slug": "percy-jacksons-greek-gods",
-    "books_appeared_in_slugs": [
-      "percy-jacksons-greek-gods"
-    ]
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": []
   },
   {
     "name": "Europa",
@@ -3847,9 +3872,9 @@
     "status": "deceased",
     "is_demigod": false,
     "description": "Phoenician princess carried away by Zeus in the form of a white bull. Mother of King Minos, Rhadamanthys, and Sarpedon.",
-    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
+    "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-gods"
     ]
   },
   {
@@ -3905,9 +3930,9 @@
     "status": "deceased",
     "is_demigod": true,
     "description": "Son of Theseus and Hippolyta the Amazon queen.",
-    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
+    "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-gods"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/Hippolytus_%28legacy%29"
   },
@@ -3922,7 +3947,8 @@
     "description": "Son of Daedalus who flew too close to the sun on wings made of wax and feathers.",
     "first_appearance_book_slug": "the-battle-of-the-labyrinth",
     "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth"
+      "the-battle-of-the-labyrinth",
+      "percy-jacksons-greek-heroes"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/Icarus"
   },
@@ -3935,10 +3961,9 @@
     "status": "deceased",
     "is_demigod": true,
     "description": "Legendary musician son of Apollo and Calliope who traveled to the Underworld to retrieve Eurydice.",
-    "first_appearance_book_slug": "the-last-olympian",
+    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
     "books_appeared_in_slugs": [
-      "the-last-olympian",
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-heroes"
     ],
     "wiki_url": "https://riordan.fandom.com/wiki/Orpheus"
   },
@@ -3951,10 +3976,8 @@
     "status": "deceased",
     "is_demigod": true,
     "description": "Trojan hero son of Aphrodite and Anchises who founded the Roman lineage.",
-    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
-    "books_appeared_in_slugs": [
-      "percy-jacksons-greek-heroes"
-    ],
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": [],
     "wiki_url": "https://riordan.fandom.com/wiki/List_of_Mentioned_Characters#Aeneas"
   },
   {
@@ -3966,9 +3989,9 @@
     "status": "deceased",
     "is_demigod": false,
     "description": "Mortal Trojan prince and lover of Aphrodite, father of Aeneas.",
-    "first_appearance_book_slug": "percy-jacksons-greek-heroes",
+    "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-heroes"
+      "percy-jacksons-greek-gods"
     ],
     "wiki_url": null
   },
@@ -3978,10 +4001,8 @@
     "character_type": "nymph",
     "species": "naiad",
     "description": "Naiad daughter of Oceanus and mother of Geryon by Chrysaor.",
-    "first_appearance_book_slug": "the-battle-of-the-labyrinth",
-    "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth"
-    ]
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": []
   },
   {
     "name": "Philyra",
@@ -3989,10 +4010,8 @@
     "character_type": "nymph",
     "species": "nymph",
     "description": "Oceanid nymph and mother of Chiron the Centaur by Kronos.",
-    "first_appearance_book_slug": "percy-jacksons-greek-gods",
-    "books_appeared_in_slugs": [
-      "percy-jacksons-greek-gods"
-    ]
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": []
   },
   {
     "name": "Chariclo",
@@ -4000,10 +4019,8 @@
     "character_type": "nymph",
     "species": "nymph",
     "description": "Nymph wife of Chiron the Centaur.",
-    "first_appearance_book_slug": "the-lightning-thief",
-    "books_appeared_in_slugs": [
-      "the-lightning-thief"
-    ]
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": []
   },
   {
     "name": "Ms. La Rue",
@@ -4011,10 +4028,8 @@
     "character_type": "mortal",
     "species": "human",
     "description": "Mortal mother of Clarisse La Rue by Ares.",
-    "first_appearance_book_slug": "the-sea-of-monsters",
-    "books_appeared_in_slugs": [
-      "the-sea-of-monsters"
-    ]
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": []
   },
   {
     "name": "Ms. Beckendorf",
@@ -4022,10 +4037,8 @@
     "character_type": "mortal",
     "species": "human",
     "description": "Mortal mother of Charles Beckendorf by Hephaestus.",
-    "first_appearance_book_slug": "the-demigod-files",
-    "books_appeared_in_slugs": [
-      "the-demigod-files"
-    ]
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": []
   },
   {
     "name": "Ms. Mason",
@@ -4033,10 +4046,8 @@
     "character_type": "mortal",
     "species": "human",
     "description": "Mortal mother of Jake Mason by Hephaestus.",
-    "first_appearance_book_slug": "the-last-olympian",
-    "books_appeared_in_slugs": [
-      "the-last-olympian"
-    ]
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": []
   },
   {
     "name": "Ms. Beauregard",
@@ -4044,10 +4055,8 @@
     "character_type": "mortal",
     "species": "human",
     "description": "Mortal mother of Silena Beauregard by Aphrodite.",
-    "first_appearance_book_slug": "the-last-olympian",
-    "books_appeared_in_slugs": [
-      "the-last-olympian"
-    ]
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": []
   },
   {
     "name": "Ms. Rodriguez",
@@ -4055,10 +4064,8 @@
     "character_type": "mortal",
     "species": "human",
     "description": "Mortal mother of Chris Rodriguez by Hermes.",
-    "first_appearance_book_slug": "the-battle-of-the-labyrinth",
-    "books_appeared_in_slugs": [
-      "the-battle-of-the-labyrinth"
-    ]
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": []
   },
   {
     "name": "Ms. Stoll",
@@ -4066,10 +4073,8 @@
     "character_type": "mortal",
     "species": "human",
     "description": "Mortal mother of Travis and Connor Stoll by Hermes.",
-    "first_appearance_book_slug": "the-sea-of-monsters",
-    "books_appeared_in_slugs": [
-      "the-sea-of-monsters"
-    ]
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": []
   },
   {
     "name": "Reyna Avila Ramírez-Arellano",
@@ -4452,7 +4457,8 @@
     "lore_notes": "Granddaughter of Helios and daughter of Aeëtes, princess of Colchis who used charmspeak and potions against Jason, Piper, and Leo.",
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
-      "the-lost-hero"
+      "the-lost-hero",
+      "percy-jacksons-greek-heroes"
     ],
     "mortal_parent_name": null
   },
@@ -4506,7 +4512,8 @@
     "lore_notes": "Son of Poseidon gifted with prophecy who chose the deadly Gorgon blood vial when tricked by Percy Jackson.",
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune"
+      "the-son-of-neptune",
+      "percy-jacksons-greek-heroes"
     ],
     "mortal_parent_name": null
   },
@@ -4559,7 +4566,8 @@
     "lore_notes": "Daughter of Ares who founded the Amazons and was repeatedly defeated in ritual combat by Hylla Ramírez-Arellano.",
     "first_appearance_book_slug": "the-son-of-neptune",
     "books_appeared_in_slugs": [
-      "the-son-of-neptune"
+      "the-son-of-neptune",
+      "percy-jacksons-greek-heroes"
     ],
     "mortal_parent_name": null
   },
@@ -4612,7 +4620,8 @@
     "lore_notes": "Son of Poseidon outwitted by Hazel Levesque using Mist illusions, causing him to be kicked into his own turtle.",
     "first_appearance_book_slug": "the-house-of-hades",
     "books_appeared_in_slugs": [
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "percy-jacksons-greek-heroes"
     ],
     "mortal_parent_name": null
   },
@@ -5213,7 +5222,8 @@
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
       "the-lost-hero",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "percy-jacksons-greek-heroes"
     ],
     "mortal_parent_name": null
   },
@@ -5267,7 +5277,8 @@
     "first_appearance_book_slug": "the-lost-hero",
     "books_appeared_in_slugs": [
       "the-lost-hero",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "percy-jacksons-greek-heroes"
     ],
     "mortal_parent_name": null
   },
@@ -6009,9 +6020,10 @@
     "quote": null,
     "description": "A skeletal cat Bob finds in Tartarus and names after himself.",
     "lore_notes": "Skeletal cat companion of Bob and Percy/Annabeth in Tartarus.",
-    "first_appearance_book_slug": "the-house-of-hades",
+    "first_appearance_book_slug": "the-titans-curse",
     "books_appeared_in_slugs": [
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "the-titans-curse"
     ],
     "mortal_parent_name": null
   },

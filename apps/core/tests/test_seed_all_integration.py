@@ -48,11 +48,56 @@ class SeedAllIntegrationTests(TestCase):
         first_output = StringIO()
         call_command('seed_all', stdout=first_output, stderr=first_output)
         self.assertNotIn('[WARN]', first_output.getvalue())
+        from apps.bestiary.models import Creature, Monster
         from apps.characters.models import Character
-        from apps.divinities.models import DivineRelationship, God
+        from apps.divinities.models import DivineRelationship, God, Titan
         from apps.items.models import Weapon
+        from apps.locations.models import Location
         from apps.narrative.models import Book
         from apps.organizations.models import Faction
+
+        apollo_books = set(
+            God.objects.get(slug='apollo').books_appeared_in.values_list('slug', flat=True)
+        )
+        self.assertNotIn('the-lightning-thief', apollo_books)
+        hades_books = set(
+            God.objects.get(slug='hades').books_appeared_in.values_list('slug', flat=True)
+        )
+        self.assertIn('the-titans-curse', hades_books)
+        self.assertNotIn('the-battle-of-the-labyrinth', hades_books)
+        riptide_books = set(
+            Weapon.objects.get(slug='riptide').books_appeared_in.values_list('slug', flat=True)
+        )
+        self.assertTrue(
+            {
+                'percy-jackson-and-the-stolen-chariot',
+                'percy-jackson-and-the-bronze-dragon',
+                'percy-jackson-and-the-sword-of-hades',
+            }
+            <= riptide_books
+        )
+        self.assertNotIn('the-demigod-files', riptide_books)
+        self.assertIn(
+            'the-lightning-thief',
+            Creature.objects.get(slug='pegasus').books_appeared_in.values_list('slug', flat=True),
+        )
+        self.assertIn(
+            'the-titans-curse',
+            Character.objects.get(slug='phoebe-hunter').books_appeared_in.values_list(
+                'slug', flat=True
+            ),
+        )
+        self.assertEqual(
+            Monster.objects.get(slug='nemean-lion').first_appearance_book.slug,
+            'the-lightning-thief',
+        )
+        self.assertIsNone(God.objects.get(slug='hebe').first_appearance_book)
+        self.assertEqual(
+            Character.objects.get(slug='orpheus').first_appearance_book.slug,
+            'percy-jacksons-greek-heroes',
+        )
+        self.assertEqual(Titan.objects.get(slug='krios').status, 'deceased')
+        self.assertEqual(Location.objects.get(slug='brooklyn-zoo').name, 'Staten Island Zoo')
 
         octavian = Character.objects.get(slug='octavian')
         self.assertEqual(octavian.character_type, 'legacy')

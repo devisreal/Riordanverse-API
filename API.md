@@ -133,6 +133,8 @@ The Riordanverse API is an implemented, unofficial, read-only REST API serving c
 
 The actual supported scope is the canonical data present in `data/*.json`; the collection is broader than the original five-book planning scope but is not exhaustive. Missing or unresolved references are warned about and skipped by seed commands. Current record counts appear in Section 10.
 
+**What counts as an appearance.** A book is listed in `books_appeared_in` when the record is on the page there: in a scene, dream, vision or live Iris-message, or described or quoted by an eyewitness in the book. A record that is only mentioned or remembered is not listed. In the two myth anthologies, a record appears when it acts or speaks in a retold myth. `first_appearance_book` is the earliest-published book in the list.
+
 ### Version 2 — Expanded Universe
 
 - The Kane Chronicles (3 books) — Egyptian mythology system
@@ -272,7 +274,7 @@ The most complex and central model. Covers demigods, mortals, satyrs, nymphs, hu
 | `personality_traits` | string[] | Array of descriptive traits |
 | `quote` | string | Iconic quote from the character |
 | `description` | text | Full lore description |
-| `books_appeared_in` | FK[] → Book | Books this character appears in |
+| `books_appeared_in` | FK[] → Book | Books this character appears in (see *What counts as an appearance*, Section 2) |
 | `first_appearance_book` | FK → Book | First book they appear in |
 | `image_url` | string | Primary character image |
 | `image_alt` | string | Accessible image description |

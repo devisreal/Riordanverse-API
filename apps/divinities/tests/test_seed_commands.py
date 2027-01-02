@@ -51,7 +51,7 @@ class DivinitySeedCommandTests(TestCase):
         self.assertEqual(Titan.objects.get(slug='atlas').generation, 'elder_titan')
         self.assertEqual(Weapon.objects.count(), 72)
         spear = Weapon.objects.get(slug='iapetus-spear')
-        self.assertEqual(spear.first_appearance_book.slug, 'the-demigod-files')
+        self.assertEqual(spear.first_appearance_book.slug, 'percy-jackson-and-the-sword-of-hades')
         self.assertEqual(spear.owner_primary_titan.slug, 'iapetus')
         self.assertEqual(
             Titan.objects.get(slug='kronos').wiki_url,

@@ -62,7 +62,11 @@
     "description": "Elder Titan of Endurance and Astronomy. Father of Zoë Nightshade and Calypso. Condemned to hold up the sky.",
     "first_appearance_book_slug": "the-titans-curse",
     "books_appeared_in_slugs": [
-      "the-titans-curse"
+      "the-titans-curse",
+      "the-last-olympian",
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes",
+      "the-battle-of-the-labyrinth"
     ],
     "sacred_animals": [],
     "sacred_plants": [],
@@ -75,7 +79,7 @@
     "wiki_url": "https://riordan.fandom.com/wiki/Hyperion",
     "mythology": "greek",
     "generation": "elder_titan",
-    "status": "transformed",
+    "status": "deceased",
     "alignment": "kronos_army",
     "domains": [
       "light",
@@ -89,11 +93,12 @@
     ],
     "role_in_series": "Titan general who commands Kronos's vanguard forces during the Battle of Manhattan. Defeated by Percy and Grover's nature magic.",
     "prison_location": "Central Park (turned into a maple tree)",
-    "description": "Elder Titan of Light and the East. Encased in blazing golden armor; turned into a large maple tree by Grover Underwood's satyr song.",
+    "description": "Elder Titan of Light and the East. Encased in blazing golden armor; turned into a large maple tree by Grover Underwood's satyr song. He later re-forms in Tartarus, where the primordial Tartarus destroys him and Krios.",
     "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
       "the-last-olympian",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "percy-jacksons-greek-gods"
     ],
     "sacred_animals": [],
     "sacred_plants": [],
@@ -119,10 +124,11 @@
     "role_in_series": "Attacks Percy and Thalia in the Underworld in The Demigod Files. After falling into the River Lethe, loses his memory and becomes friendly janitor 'Bob'.",
     "prison_location": null,
     "description": "Elder Titan of Mortality ('The Piercer'). Memory-wiped by the River Lethe in The Demigod Files and renamed 'Bob'.",
-    "first_appearance_book_slug": "the-demigod-files",
+    "first_appearance_book_slug": "percy-jackson-and-the-sword-of-hades",
     "books_appeared_in_slugs": [
-      "the-demigod-files",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "percy-jackson-and-the-sword-of-hades",
+      "percy-jacksons-greek-gods"
     ],
     "sacred_animals": [],
     "sacred_plants": [],
@@ -150,7 +156,8 @@
     "description": "Elder Titan of the Ocean. Has a bull-horned head and fish-tail body. Retreated into the deep ocean after Kronos fell.",
     "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
-      "the-last-olympian"
+      "the-last-olympian",
+      "percy-jacksons-greek-gods"
     ],
     "sacred_animals": [],
     "sacred_plants": [],
@@ -180,7 +187,9 @@
     "description": "Younger Titan of Forethought who gave fire to mankind. Sided cautiously with Kronos in V1 as a diplomat.",
     "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
-      "the-last-olympian"
+      "the-last-olympian",
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes"
     ],
     "sacred_animals": [],
     "sacred_plants": [],
@@ -207,10 +216,10 @@
     "role_in_series": "Mentioned as escaping Tartarus during Kronos's rise.",
     "prison_location": "Tartarus",
     "description": "Elder Titan of Intellect and the North ('Polus'). Grandfather of Apollo and Artemis.",
-    "first_appearance_book_slug": "the-last-olympian",
+    "first_appearance_book_slug": "the-house-of-hades",
     "books_appeared_in_slugs": [
-      "the-last-olympian",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "percy-jacksons-greek-gods"
     ],
     "sacred_animals": [],
     "sacred_plants": [],
@@ -223,7 +232,7 @@
     "wiki_url": "https://riordan.fandom.com/wiki/Krios",
     "mythology": "greek",
     "generation": "elder_titan",
-    "status": "alive",
+    "status": "deceased",
     "alignment": "kronos_army",
     "domains": [
       "constellations",
@@ -239,7 +248,8 @@
     "first_appearance_book_slug": "the-last-olympian",
     "books_appeared_in_slugs": [
       "the-last-olympian",
-      "the-house-of-hades"
+      "the-house-of-hades",
+      "percy-jacksons-greek-gods"
     ],
     "sacred_animals": [],
     "sacred_plants": [],
@@ -581,8 +591,7 @@
     "description": "Titan of Afterthought and excuses. Brother of Prometheus and Atlas, husband of Pandora.",
     "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-gods",
-      "the-last-olympian"
+      "percy-jacksons-greek-gods"
     ],
     "weapon_slugs": []
   },
@@ -612,7 +621,8 @@
     "description": "Titaness of Dawn. Daughter of Hyperion and Theia, sister of Helios and Selene, and mother of the Four Winds.",
     "first_appearance_book_slug": "percy-jacksons-greek-gods",
     "books_appeared_in_slugs": [
-      "percy-jacksons-greek-gods"
+      "percy-jacksons-greek-gods",
+      "percy-jacksons-greek-heroes"
     ],
     "weapon_slugs": []
   },
@@ -648,10 +658,8 @@
     "expected_slug": "pleione",
     "display_order": 220,
     "description": "Oceanid nymph/Titaness, wife of Atlas, and mother of Zoë Nightshade and Calypso.",
-    "first_appearance_book_slug": "the-titans-curse",
-    "books_appeared_in_slugs": [
-      "the-titans-curse"
-    ],
+    "first_appearance_book_slug": null,
+    "books_appeared_in_slugs": [],
     "generation": "younger_titan",
     "alignment": "neutral",
     "status": "immortal",
